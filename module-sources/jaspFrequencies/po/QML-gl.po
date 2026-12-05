@@ -1,0 +1,2383 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Language: gl_ES\n"
+"X-Source-Language: C\n"
+"X-Qt-Contexts: true\n"
+
+msgctxt "RegressionLogLinear|"
+msgid "Model"
+msgstr "Modelo"
+
+msgctxt "RegressionLogLinear|"
+msgid "Components"
+msgstr "Compoñentes"
+
+msgctxt "RegressionLogLinear|"
+msgid "Factors"
+msgstr "Factores"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Descending"
+msgstr "Descendente"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Ascending"
+msgstr "Ascendente"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Posterior prob."
+msgstr "Probabilidade posterior"
+
+msgctxt "ContingencyTables|"
+msgid "Residuals"
+msgstr "Erros"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "Proportions"
+msgstr "Proporcións"
+
+msgctxt "ContingencyTables|"
+msgid "Eta"
+msgstr "Eta"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Row"
+msgstr "Fila"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Rows"
+msgstr "Filas"
+
+msgctxt "ContingencyTables|"
+msgid "χ²"
+msgstr "χ²"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Cells"
+msgstr "Celas"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Total"
+msgstr "Total"
+
+msgctxt "ContingencyTables|"
+msgid "Hide small counts"
+msgstr "Agochar as cantidades pequenas"
+
+msgctxt "ContingencyTables|"
+msgid "Kendall's tau-c"
+msgstr "Tau-c de Kendall"
+
+msgctxt "ContingencyTables|"
+msgid "Alt. Hypothesis (Fisher's exact test)"
+msgstr "Hipótese alternativa (Proba exacta de Fisher)"
+
+msgctxt "ContingencyTables|"
+msgid "Phi and Cramer's V"
+msgstr "Phi e V de Cramer"
+
+msgctxt "ContingencyTables|"
+msgid "Cochran's and Mantel-Haenszel statistics"
+msgstr "Estatísticos de Cochran e de Mantel-Haenszel"
+
+msgctxt "ContingencyTables|"
+msgid "Somers' d"
+msgstr "D de Somers"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Column"
+msgstr "Columna"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "Counts"
+msgstr "Recontos"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Group one > Group two"
+msgstr "Grupo 1 > Grupo 2"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Column Order"
+msgstr "Orde de columnas"
+
+msgctxt "ContingencyTables|"
+msgid "Adjust p-values"
+msgstr "Axustar os valores P"
+
+msgctxt "ContingencyTables|"
+msgid "Lambda"
+msgstr "Lambda"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Layers"
+msgstr "Estratos"
+
+msgctxt "ContingencyTables|"
+msgid "χ² continuity correction"
+msgstr "Corrección χ² de continuidade"
+
+msgctxt "ContingencyTables|"
+msgid "Z-Test"
+msgstr "Proba Z"
+
+msgctxt "ContingencyTables|"
+msgid "Compare column proportions"
+msgstr "Comparar as proporcións de columnas"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Group one < Group two"
+msgstr "Grupo 1 < Grupo 2"
+
+msgctxt "ContingencyTables|"
+msgid "Contingency coefficient"
+msgstr "Coeficiente de continxencia"
+
+msgctxt "ContingencyTables|"
+msgid "Test common odds ratio equals"
+msgstr "Probar a igualdade habitual da razón de probabilidades"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Row Order"
+msgstr "Orde de Filas"
+
+msgctxt "ContingencyTables|"
+msgid "Likelihood ratio"
+msgstr "Proporción de verosimilitudes"
+
+msgctxt "ContingencyTables|"
+msgid "Less than"
+msgstr "Menor que"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Columns"
+msgstr "Columnas"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Percentages"
+msgstr "Porcentaxes"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Log odds ratio (2x2 only)"
+msgstr "Logaritmo da razón de probabilidades (só 2x2)"
+
+msgctxt "ContingencyTables|"
+msgid "Uncertainty coefficient"
+msgstr "Coeficiente de incerteza"
+
+msgctxt "ContingencyTables|"
+msgid "Nominal By Interval"
+msgstr "Nominal por Intervalo"
+
+msgctxt "ContingencyTables|"
+msgid "Expected"
+msgstr "Agardado"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Group one ≠ Group two"
+msgstr "Grupo1 ≠ Grupo2"
+
+msgctxt "Description|"
+msgid "Frequencies"
+msgstr "Frecuencias"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Poisson"
+msgstr "Poisson"
+
+msgctxt "Description|"
+msgid "A/B Test"
+msgstr "Proba A/B"
+
+msgctxt "Description|"
+msgid "Bayesian Binomial Test"
+msgstr "Proba baiesiana Binomial"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "Factor"
+msgstr "Factor"
+
+msgctxt "Description|"
+msgid "Contingency Tables"
+msgstr "Táboas de continxencia"
+
+msgctxt "Description|"
+msgid "Bayesian Log-Linear Regression"
+msgstr "Regresión Baiesiana Log-linear"
+
+msgctxt "Description|"
+msgid "Classical"
+msgstr "Clásico"
+
+msgctxt "Description|"
+msgid "Bayesian"
+msgstr "Baiesiano"
+
+msgctxt "Description|"
+msgid "Bayesian Contingency Tables"
+msgstr "Táboas baiesianas de Continxencia"
+
+msgctxt "Description|"
+msgid "Bayesian A/B Test"
+msgstr "Proba baiesiana A/B"
+
+msgctxt "Description|"
+msgid "Log-Linear Regression"
+msgstr "Regresión Log-linear"
+
+msgctxt "Description|"
+msgid "Multinomial Test"
+msgstr "Proba Multinomial"
+
+msgctxt "Description|"
+msgid "Bayesian Multinomial Test"
+msgstr "Proba baiesiana Multinomial"
+
+msgctxt "Description|"
+msgid "Binomial Test"
+msgstr "Proba Binomial"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Shape"
+msgstr "Forma"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Indep. multinomial, rows fixed"
+msgstr "Indep. Multinomial, fixadas as filas"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Cramer's V"
+msgstr "V de Cramer"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Prior concentration"
+msgstr "Concentración previa"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Hypergeometric (2x2 only)"
+msgstr "Hiperxeométrico (só 2x2)"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Joint multinomial"
+msgstr "Multinomial conxunta"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Indep. multinomial, columns fixed"
+msgstr "Indep. Multinomial, fixadas as columnas"
+
+msgctxt "ABTestBayesian|"
+msgid "Successes Group 1"
+msgstr "Acertos Grupo 1"
+
+msgctxt "ABTestBayesian|"
+msgid "Successes Group 2"
+msgstr "Acertos Grupo 2"
+
+msgctxt "ABTestBayesian|"
+msgid "Sample Size Group 1"
+msgstr "Tamaño da mostra Grupo 1"
+
+msgctxt "ABTestBayesian|"
+msgid "Sample Size Group 2"
+msgstr "Tamaño da mostra Grupo 2"
+
+msgctxt "RegressionLogLinear|"
+msgid "Counts (optional)"
+msgstr "Recontos (opcional)"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "models"
+msgstr "modelos"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Samples"
+msgstr "Mostras"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Model Cut-offs"
+msgstr "Puntos de Corte do Modelo"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Submodel"
+msgstr "Submodelo"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Display best"
+msgstr "Presentar mellor"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "Descriptives plot"
+msgstr "Gráfica dos descritivos"
+
+msgctxt "BinomialTestBayesian|"
+msgid "Beta prior: parameter a"
+msgstr "Beta previa: parámetro a"
+
+msgctxt "BinomialTestBayesian|"
+msgid "Beta prior: parameter b"
+msgstr "Beta previa: parámetro b"
+
+msgctxt "RegressionLogLinear|"
+msgid "Regression Coefficient"
+msgstr "Coeficiente da Regresión"
+
+msgctxt "BinomialTest|"
+msgid "Additional Statisics"
+msgstr "Estatísticos Adicionais"
+
+msgctxt "BinomialTestBayesian|"
+msgid "Test value: "
+msgstr "Valor a probar: "
+
+msgctxt "BinomialTestBayesian|"
+msgid "Descriptives plots"
+msgstr "Gráficas descritivas"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "Expected Counts"
+msgstr "Cantidades agardadas"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "Test Values"
+msgstr "Probar valores"
+
+msgctxt "MultinomialTest|"
+msgid "Equal proportions (multinomial test)"
+msgstr "Proporcións iguais (Proba multinomial)"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "Equal proportions"
+msgstr "Proporcións iguais"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "No factor specified"
+msgstr "Non se especificou o factor"
+
+msgctxt "Description|"
+msgid "Analyses for count data"
+msgstr "Análises para datos de reconto"
+
+msgctxt "ABTestBayesian|"
+msgid "Normal Prior on Log Odds Ratio"
+msgstr "Distribución Previa Normal para o Logaritmo da Razón de Probabilidades"
+
+msgctxt "ABTestBayesian|"
+msgid "μ:"
+msgstr "μ:"
+
+msgctxt "ABTestBayesian|"
+msgid "σ:"
+msgstr "σ:"
+
+msgctxt "ABTestBayesian|"
+msgid "Descriptives"
+msgstr "Descritivos"
+
+msgctxt "ABTestBayesian|"
+msgid "Plots"
+msgstr "Gráficas"
+
+msgctxt "ABTestBayesian|"
+msgid "Prior and posterior"
+msgstr "Previa e Posterior"
+
+msgctxt "ABTestBayesian|"
+msgid "Sequential analysis"
+msgstr "Análise secuencial"
+
+msgctxt "ABTestBayesian|"
+msgid "Prior"
+msgstr "Previo"
+
+msgctxt "ABTestBayesian|"
+msgid "Bayes factor robustness check"
+msgstr "Comprobación da robustez do Factor de Bayes"
+
+msgctxt "ABTestBayesian|"
+msgid "Order"
+msgstr "Orde"
+
+msgctxt "ABTestBayesian|"
+msgid "Advanced Options"
+msgstr "Opcións Avanzadas"
+
+msgctxt "ABTestBayesian|"
+msgid "Prior Model Probability"
+msgstr "Probabilidade do Modelo Previo"
+
+msgctxt "ABTestBayesian|"
+msgid "Log odds ratio = 0"
+msgstr "Logaritmo da razón de probabilidades = 0"
+
+msgctxt "ABTestBayesian|"
+msgid "Log odds ratio > 0"
+msgstr "Logaritmo da razón de probabilidades > 0"
+
+msgctxt "ABTestBayesian|"
+msgid "Log odds ratio < 0"
+msgstr "Logaritmo da razón de probabilidades < 0"
+
+msgctxt "ABTestBayesian|"
+msgid "Log odds ratio ≠ 0"
+msgstr "Logaritmo da razón de probabilidades ≠ 0"
+
+msgctxt "ABTestBayesian|"
+msgid "Sampling"
+msgstr "Mostraxe"
+
+msgctxt "ABTestBayesian|"
+msgid "No. samples"
+msgstr "Nº mostras"
+
+msgctxt "ABTestBayesian|"
+msgid "Robustness Plot"
+msgstr "Gráfica de Robustez"
+
+msgctxt "ABTestBayesian|"
+msgid "No. Steps"
+msgstr "Número de Etapas"
+
+msgctxt "ABTestBayesian|"
+msgid "Step Range"
+msgstr "Rango de Paso"
+
+msgctxt "ABTestBayesian|"
+msgid "lower:"
+msgstr "Inferior:"
+
+msgctxt "ABTestBayesian|"
+msgid "upper:"
+msgstr "Superior:"
+
+msgctxt "BinomialTest|"
+msgid "Variables"
+msgstr "Variables"
+
+msgctxt "BinomialTest|"
+msgid "Test value: "
+msgstr "Valor a probar: "
+
+msgctxt "BinomialTest|"
+msgid "Alt. Hypothesis"
+msgstr "Hipótese alternativa"
+
+msgctxt "BinomialTest|"
+msgid "≠ Test value"
+msgstr "≠ Valor a probar"
+
+msgctxt "BinomialTest|"
+msgid "> Test value"
+msgstr "> Valor a probar"
+
+msgctxt "BinomialTest|"
+msgid "< Test value"
+msgstr "< Valor a probar"
+
+msgctxt "BinomialTest|"
+msgid "Confidence interval"
+msgstr "Intervalo de confianza do"
+
+msgctxt "BinomialTest|"
+msgid "Interval"
+msgstr "Intervalo do"
+
+msgctxt "BinomialTest|"
+msgid "Vovk-Sellke maximum p-ratio"
+msgstr "Cociente p máximo de Vovk-Sellke"
+
+msgctxt "BinomialTest|"
+msgid "Plots"
+msgstr "Gráficas"
+
+msgctxt "BinomialTest|"
+msgid "Descriptives plots"
+msgstr "Gráficas descritivas"
+
+msgctxt "BinomialTestBayesian|"
+msgid "Alt. Hypothesis"
+msgstr "Hipótese alternativa"
+
+msgctxt "BinomialTestBayesian|"
+msgid "≠ Test value"
+msgstr "≠ Valor a probar"
+
+msgctxt "BinomialTestBayesian|"
+msgid "> Test value"
+msgstr "> Valor a probar"
+
+msgctxt "BinomialTestBayesian|"
+msgid "< Test value"
+msgstr "< Valor a probar"
+
+msgctxt "BinomialTestBayesian|"
+msgid "Plots"
+msgstr "Gráficas"
+
+msgctxt "BinomialTestBayesian|"
+msgid "Prior and posterior"
+msgstr "Previa e Posterior"
+
+msgctxt "BinomialTestBayesian|"
+msgid "Additional info"
+msgstr "Información adicional"
+
+msgctxt "BinomialTestBayesian|"
+msgid "Sequential analysis"
+msgstr "Análise secuencial"
+
+msgctxt "BinomialTestBayesian|"
+msgid "Credible interval"
+msgstr "Intervalo de credibilidade"
+
+msgctxt "BinomialTestBayesian|"
+msgid "Prior"
+msgstr "Previo"
+
+msgctxt "ContingencyTables|"
+msgid "Rows"
+msgstr "Filas"
+
+msgctxt "ContingencyTables|"
+msgid "Columns"
+msgstr "Columnas"
+
+msgctxt "ContingencyTables|"
+msgid "Counts"
+msgstr "Recontos"
+
+msgctxt "ContingencyTables|"
+msgid "Layers"
+msgstr "Estratos"
+
+msgctxt "ContingencyTables|"
+msgid "Statistics"
+msgstr "Estatísticos"
+
+msgctxt "ContingencyTables|"
+msgid "Vovk-Sellke maximum p-ratio"
+msgstr "Cociente p máximo de Vovk-Sellke"
+
+msgctxt "ContingencyTables|"
+msgid "Odds ratio (2x2 only)"
+msgstr "Razón de probabilidades (só 2x2)"
+
+msgctxt "ContingencyTables|"
+msgid "Log Odds Ratio"
+msgstr "Logaritmo da Razón de Probabilidades"
+
+msgctxt "ContingencyTables|"
+msgid "Confidence interval"
+msgstr "Intervalo de confianza do"
+
+msgctxt "ContingencyTables|"
+msgid "Group one ≠ Group two"
+msgstr "Grupo1 ≠ Grupo2"
+
+msgctxt "ContingencyTables|"
+msgid "Group one > Group two"
+msgstr "Grupo 1 > Grupo 2"
+
+msgctxt "ContingencyTables|"
+msgid "Group one < Group two"
+msgstr "Grupo 1 < Grupo 2"
+
+msgctxt "ContingencyTables|"
+msgid "Nominal"
+msgstr "Nominal"
+
+msgctxt "ContingencyTables|"
+msgid "Ordinal"
+msgstr "Ordinal"
+
+msgctxt "ContingencyTables|"
+msgid "Gamma"
+msgstr "Gamma"
+
+msgctxt "ContingencyTables|"
+msgid "Kendall's tau-b"
+msgstr "Tau-b de Kendall"
+
+msgctxt "ContingencyTables|"
+msgid "Cells"
+msgstr "Celas"
+
+msgctxt "ContingencyTables|"
+msgid "Percentages"
+msgstr "Porcentaxes"
+
+msgctxt "ContingencyTables|"
+msgid "Row"
+msgstr "Fila"
+
+msgctxt "ContingencyTables|"
+msgid "Column"
+msgstr "Columna"
+
+msgctxt "ContingencyTables|"
+msgid "Total"
+msgstr "Total"
+
+msgctxt "ContingencyTables|"
+msgid "Unstandardized"
+msgstr "Non tipificado"
+
+msgctxt "ContingencyTables|"
+msgid "Options"
+msgstr "Opcións"
+
+msgctxt "ContingencyTables|"
+msgid "Row Order"
+msgstr "Orde de Filas"
+
+msgctxt "ContingencyTables|"
+msgid "Ascending"
+msgstr "Ascendente"
+
+msgctxt "ContingencyTables|"
+msgid "Descending"
+msgstr "Descendente"
+
+msgctxt "ContingencyTables|"
+msgid "Column Order"
+msgstr "Orde de Columnas"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Counts"
+msgstr "Recontos"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Statistics"
+msgstr "Estatísticos"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Sample"
+msgstr "Mostra"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Additional Statistics"
+msgstr "Estatísticos Adicionais"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Credible interval"
+msgstr "Intervalo de credibilidade do"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Alt. Hypothesis"
+msgstr "Hipótese alternativa"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Plots"
+msgstr "Gráficas"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Additional info"
+msgstr "Información adicional"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Prior"
+msgstr "Previo"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Options"
+msgstr "Opcións"
+
+msgctxt "MultinomialTest|"
+msgid "Factor"
+msgstr "Factor"
+
+msgctxt "MultinomialTest|"
+msgid "Counts"
+msgstr "Recontos"
+
+msgctxt "MultinomialTest|"
+msgid "Expected Counts"
+msgstr "Cantidades agardadas"
+
+msgctxt "MultinomialTest|"
+msgid "Test Values"
+msgstr "Probar Valores"
+
+msgctxt "MultinomialTest|"
+msgid "Additional Statistics"
+msgstr "Estatísticos Adicionais"
+
+msgctxt "MultinomialTest|"
+msgid "Descriptives"
+msgstr "Descritivos"
+
+msgctxt "MultinomialTest|"
+msgid "Confidence interval"
+msgstr "Intervalo de confianza do"
+
+msgctxt "MultinomialTest|"
+msgid "Vovk-Sellke maximum p-ratio"
+msgstr "Cociente p máximo de Vovk-Sellke"
+
+msgctxt "MultinomialTest|"
+msgid "Display"
+msgstr "Presentar"
+
+msgctxt "MultinomialTest|"
+msgid "Proportions"
+msgstr "Proporcións"
+
+msgctxt "MultinomialTest|"
+msgid "Plots"
+msgstr "Gráficas"
+
+msgctxt "MultinomialTest|"
+msgid "Descriptives plot"
+msgstr "Gráfica dos descritivos"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "Additional Statistics"
+msgstr "Estatísticos Adicionais"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "Descriptives"
+msgstr "Descritivos"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "Credible interval"
+msgstr "Intervalo de credibilidade"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "Display"
+msgstr "Presentar"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "Plots"
+msgstr "Gráficas"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "Prior"
+msgstr "Previo"
+
+msgctxt "RegressionLogLinear|"
+msgid "Model Terms"
+msgstr "Elementos do Modelo"
+
+msgctxt "RegressionLogLinear|"
+msgid "Statistics"
+msgstr "Estatísticos"
+
+msgctxt "RegressionLogLinear|"
+msgid "Estimates"
+msgstr "Estimacións"
+
+msgctxt "RegressionLogLinear|"
+msgid "Confidence intervals"
+msgstr "Intervalos de confianza do"
+
+msgctxt "RegressionLogLinear|"
+msgid "Interval"
+msgstr "Intervalo do"
+
+msgctxt "RegressionLogLinear|"
+msgid "Vovk-Sellke maximum p-ratio"
+msgstr "Cociente p máximo de Vovk-Sellke"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Counts (optional)"
+msgstr "Recontos (opcional)"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Factors"
+msgstr "Factores"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Prior"
+msgstr "Previo"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Scale"
+msgstr "Escala"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Model"
+msgstr "Modelo"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Components"
+msgstr "Compoñentes"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Model Terms"
+msgstr "Elementos do Modelo"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Statistics"
+msgstr "Estatísticos"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Regression Coefficients"
+msgstr "Coeficientes da Regresión"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Estimates"
+msgstr "Estimacións"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Credible intervals"
+msgstr "Intervalos de credibilidade do"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Interval"
+msgstr "Intervalo do"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Advanced"
+msgstr "Avanzado"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Auto"
+msgstr "Auto"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Manual"
+msgstr "Manual"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "No. samples"
+msgstr "Nº mostras"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "Level #"
+msgstr "Nivel #"
+
+msgctxt "BinomialTestBayesian|"
+msgid "Direction"
+msgstr "Dirección"
+
+msgctxt "ContingencyTables|"
+msgid "Pearson"
+msgstr "Pearson"
+
+msgctxt "ABTestBayesian|"
+msgid "Log Odds Ratio"
+msgstr "Logaritmo da Razón de Probabilidades"
+
+msgctxt "ABTestBayesian|"
+msgid "Odds Ratio"
+msgstr "Razón de probabilidades"
+
+msgctxt "ABTestBayesian|"
+msgid "Relative Risk"
+msgstr "Risco Relativo"
+
+msgctxt "ABTestBayesian|"
+msgid "Absolute Risk"
+msgstr "Risco Absoluto"
+
+msgctxt "ABTestBayesian|"
+msgid "p1 & p2"
+msgstr "p1 & p2"
+
+msgctxt "ABTestBayesian|"
+msgid "p1"
+msgstr "p1"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Expected"
+msgstr "Agardado"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Residuals"
+msgstr "Erros"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Unstandardized"
+msgstr "Non tipificado"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Pearson"
+msgstr "Pearson"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Standardized"
+msgstr "Tipificado"
+
+msgctxt "MultinomialTest|"
+msgid "Custom expected proportions (χ² test)"
+msgstr "Personalizar as proporcións agardadas (proba χ²)"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "Custom expected proportions"
+msgstr "Personalizar as proporcións agardadas"
+
+msgctxt "Description|"
+msgid "Informed Multinomial Test"
+msgstr "Proba Multinomial Informada"
+
+msgctxt "Description|"
+msgid "Informed Bayesian Multinomial Test"
+msgstr "Proba Multinomial Baiesiana Informada"
+
+msgctxt "Description|"
+msgid "Informed Multi-Binomial Test"
+msgstr "Proba Multi-Binomial Informada"
+
+msgctxt "Description|"
+msgid "Informed Bayesian Multi-Binomial Test"
+msgstr "Proba Multi-Binomial Baiesiana Informada"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Factor"
+msgstr "Factor"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Successes"
+msgstr "Acertos"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Sample Size"
+msgstr "Tamaño da mostra"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Bayes Factor Comparison"
+msgstr "Comparación do Factor de Bayes"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Encompassing"
+msgstr "Abarcamento"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Null"
+msgstr "Nula"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "vs."
+msgstr "vs."
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Table"
+msgstr "Táboa"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Plot"
+msgstr "Gráfica"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Display"
+msgstr "Presentar"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Counts"
+msgstr "Recontos"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Proportions"
+msgstr "Proporcións"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Posterior plot"
+msgstr "Gráfica posterior"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Credible interval"
+msgstr "Intervalo de credibilidade"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "No factor specified"
+msgstr "Non se especificou o factor"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Level #"
+msgstr "Nivel #"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Order Restricted Hypotheses"
+msgstr "Hipóteses de Restricións de Orde"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid ""
+"Enter each restriction of one hypothesis on a new line,\n"
+"e.g., Low <= Mid <= High\n"
+"where 'Low'/'Mid'/'High' are the factor level names.\n"
+"Click on the 'plus' icon to add more hypotheses. \n"
+"Click the information icon for more examples."
+msgstr ""
+"Introduce cada restrición de hipóteses nunha liña nova,\n"
+"p.e. Baixo <= Medio <= Alto\n"
+"onde 'Baixo'/'Medio'/'Alto' son os nomes de nivel do factor.\n"
+"Fai clic na icona 'máis' para engadir máis hipóteses. \n"
+"Fai clic na icona de información para obter máis exemplos."
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Click to learn more about the syntax for order restrictions."
+msgstr "Fai clic para saber máis sobre a sintaxe para as restricións de orde."
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Model 1"
+msgstr "Modelo 1"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid ""
+"Ctrl + Enter to apply. Click on the blue button above for help on the "
+"restriction syntax"
+msgstr ""
+"Ctrl + Intro para aplicar. Fai clic no botón azul de arriba para obter axuda "
+"sobre a sintaxe das restricións"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Advanced"
+msgstr "Avanzado"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Estimation settings"
+msgstr "Configuracións da estimación"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Burnin (MCMC)"
+msgstr "Quecemento (MCMC)"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Iterations (MCMC)"
+msgstr "Iteracións (MCMC)"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Maximum samples (bridgesampling)"
+msgstr "Mostras máximas (mostraxe ponte)"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Factor"
+msgstr "Factor"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Counts"
+msgstr "Recontos"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Bayes Factor Comparison"
+msgstr "Comparación do Factor de Bayes"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Encompassing"
+msgstr "Abarcamento"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Null"
+msgstr "Nula"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "vs."
+msgstr "vs."
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Table"
+msgstr "Táboa"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Plot"
+msgstr "Gráfica"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Display"
+msgstr "Presentar"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Proportions"
+msgstr "Proporcións"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Posterior plot"
+msgstr "Gráfica posterior"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Credible interval"
+msgstr "Intervalo de credibilidade"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "No factor specified"
+msgstr "Non se especificou o factor"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Level #"
+msgstr "Nivel #"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Order Restricted Hypotheses"
+msgstr "Hipóteses de Restricións de Orde"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid ""
+"Enter each restriction of one hypothesis on a new line,\n"
+"e.g., Low <= Mid <= High\n"
+"where 'Low'/'Mid'/'High' are the factor level names.\n"
+"Click on the 'plus' icon to add more hypotheses. \n"
+"Click the information icon for more examples."
+msgstr ""
+"Introduce cada restrición de hipóteses nunha liña nova,\n"
+"p.e. Baixo <= Medio <= Alto\n"
+"onde 'Baixo'/'Medio'/'Alto' son os nomes de nivel do factor.\n"
+"Fai clic na icona 'máis' para engadir máis hipóteses. \n"
+"Fai clic na icona de información para obter máis exemplos."
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Click to learn more about the syntax for order restrictions."
+msgstr "Fai clic para saber máis sobre a sintaxe para as restricións de orde."
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Model 1"
+msgstr "Modelo 1"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid ""
+"Ctrl + Enter to apply. Click on the blue button above for help on the "
+"restriction syntax"
+msgstr ""
+"Ctrl + Intro para aplicar. Fai clic no botón azul de arriba para obter axuda "
+"sobre a sintaxe das restricións"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Advanced"
+msgstr "Avanzado"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Estimation settings"
+msgstr "Configuracións da estimación"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Burnin (MCMC)"
+msgstr "Quecemento (MCMC)"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Iterations (MCMC)"
+msgstr "Iteracións (MCMC)"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Maximum samples (bridgesampling)"
+msgstr "Mostras máximas (mostraxe ponte)"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Sequential analysis plot"
+msgstr "Gráfica da Análise Secuencial"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Bayes factors"
+msgstr "Factores de Bayes"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Posterior probability"
+msgstr "Probabilidade posterior"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Prior Distribution"
+msgstr "Distribución previa"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Prior Model Probability"
+msgstr "Probabilidade do Modelo Previo"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Model"
+msgstr "Modelo"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Sequential analysis"
+msgstr "Análise secuencial"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Number of steps"
+msgstr "Número de pasos"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Include"
+msgstr "Incluír"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Null model"
+msgstr "Modelo nulo"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Encompassing model"
+msgstr "Modelo incluínte"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Sequential analysis plot"
+msgstr "Gráfica da Análise Secuencial"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Bayes factors"
+msgstr "Factores de Bayes"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Posterior probability"
+msgstr "Probabilidade posterior"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Prior Distribution"
+msgstr "Distribución previa"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Prior Model Probability"
+msgstr "Probabilidade do Modelo Previo"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Model"
+msgstr "Modelo"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Sequential analysis"
+msgstr "Análise secuencial"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Number of steps"
+msgstr "Número de pasos"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Include"
+msgstr "Incluír"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Null model"
+msgstr "Modelo nulo"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Encompassing model"
+msgstr "Modelo incluínte"
+
+msgctxt "ContingencyTables|"
+msgid "Observed"
+msgstr "Observado"
+
+msgctxt "ContingencyTables|"
+msgid "Margin"
+msgstr "Marxe"
+
+msgctxt "ContingencyTables|"
+msgid "Show totals"
+msgstr "Amosar totais"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Observed"
+msgstr "Observado"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Margin"
+msgstr "Marxe"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Show totals"
+msgstr "Amosar totais"
+
+msgctxt "BinomialTest|"
+msgid "Counts (optional)"
+msgstr "Recontos (opcional)"
+
+msgctxt "BinomialTestBayesian|"
+msgid "Variables"
+msgstr "Variables"
+
+msgctxt "BinomialTestBayesian|"
+msgid "Counts (optional)"
+msgstr "Recontos (opcional)"
+
+msgctxt "ContingencyTables|"
+msgid "Counts (optional)"
+msgstr "Recontos (opcional)"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Counts (optional)"
+msgstr "Recontos (opcional)"
+
+msgctxt "ABTestBayesian|"
+msgid ""
+"The Bayesian A/B test allows one to monitor the evidence for the hypotheses "
+"that an intervention or treatment has either a positive effect, a negative "
+"effect or no effect."
+msgstr ""
+"A proba baiesiana A/B permite supervisar a evidencia a favor das hipóteses "
+"de que unha intervención ou tratamento ten un efecto positivo, un efecto "
+"negativo ou ningún efecto."
+
+msgctxt "ABTestBayesian|"
+msgid ""
+"**Input**\n"
+"1. Each of the below elements needs to be an integer.\n"
+"2. A cumulative sequence of successes/trials can also be given as input."
+msgstr ""
+"**Entrada**\n"
+"1. Cada un dos elementos de abaixo necesita ser un enteiro.\n"
+"2. Como entrada, tamén pode indicarse unha secuencia acumulada de acertos/"
+"intentos."
+
+msgctxt "ABTestBayesian|"
+msgid "Number of successes in group 1 (control condition)."
+msgstr "Número de acertos no grupo 1 (condición de control)."
+
+msgctxt "ABTestBayesian|"
+msgid "Number of trials in group 1 (control condition)."
+msgstr "Número de intentos no grupo 1 (condición de control)."
+
+msgctxt "ABTestBayesian|"
+msgid "Number of successes in group 2 (experimental condition)."
+msgstr "Número de acertos no grupo 2 (condición do experimento)."
+
+msgctxt "ABTestBayesian|"
+msgid "Number of trials in group 2 (experimental condition)."
+msgstr "Número de intentos no grupo 2 (condición do experimento)."
+
+msgctxt "ABTestBayesian|"
+msgid ""
+"Specifies the mean for the normal prior on the test-relevant log odds ratio."
+msgstr ""
+"Especifica a media da previa Normal sobre o logaritmo da razón de "
+"probabilidades pertinente do test."
+
+msgctxt "ABTestBayesian|"
+msgid ""
+"Specifies the standard deviation for the normal prior on the test-relevant "
+"log odds ratio."
+msgstr ""
+"Especifica o desvío padrón da previa Normal sobre o logaritmo da razón de "
+"probabilidades pertinente do test."
+
+msgctxt "ABTestBayesian|"
+msgid "Displays the counts and proportion for each group."
+msgstr "Presenta os recontos e a proporción para cada grupo."
+
+msgctxt "ABTestBayesian|"
+msgid "Displays the prior and posterior density for the quantity of interest."
+msgstr ""
+"Presenta as densidades previa e posterior para a cantidade de interese."
+
+msgctxt "ABTestBayesian|"
+msgid ""
+"Displays the development of posterior probabilities as the data come in. The "
+"probability wheels visualize prior and posterior probabilities of the "
+"hypotheses."
+msgstr ""
+"Presenta o desenvolvemento das probabilidades posteriores a medida que "
+"entran datos. As ruletas de probabilidade visualizan as probabilidades "
+"previas e posteriores das hipóteses."
+
+msgctxt "ABTestBayesian|"
+msgid "Plots parameter prior distributions."
+msgstr "Debuxa as distribucións previas de parámetros."
+
+msgctxt "ABTestBayesian|"
+msgid "Displays the prior sensitivity analysis."
+msgstr "Presenta a análise de sensibilidade previa."
+
+msgctxt "ABTestBayesian|"
+msgid "Compares each model against the model selected"
+msgstr "Compara cada modelo co modelo seleccionado"
+
+msgctxt "ABTestBayesian|"
+msgid "Compare to best model."
+msgstr "Compara co mellor modelo."
+
+msgctxt "ABTestBayesian|"
+msgid "Compare to null model."
+msgstr "Compara co modelo nulo."
+
+msgctxt "ABTestBayesian|"
+msgid "Specifies the prior probabilities for the four hypotheses."
+msgstr "Especifica as probabilidades previas para as catro hipóteses."
+
+msgctxt "ABTestBayesian|"
+msgid ""
+"Specifies that the 'success' probability is identical (there is no effect)."
+msgstr ""
+"Especifica que a probabilidade de 'acerto' é idéntica (non hai efecto)."
+
+msgctxt "ABTestBayesian|"
+msgid ""
+"Specifies that the 'success' probability in the experimental condition is "
+"higher than in the control condition."
+msgstr ""
+"Especifica que a probabilidade de 'acerto' na condición do experimento é "
+"maior que na condición de control."
+
+msgctxt "ABTestBayesian|"
+msgid ""
+"Specifies that the 'success' probability in the experimental condition is "
+"lower than in the control condition."
+msgstr ""
+"Especifica que a probabilidade de 'acerto' na condición do experimento é "
+"menor que na condición de control."
+
+msgctxt "ABTestBayesian|"
+msgid ""
+"Specifies that the 'success' probability differs between the control and "
+"experimental condition, but does not specify which one is higher."
+msgstr ""
+"Especifica que a probabilidade de 'acerto' difire entre as condicións de "
+"control e do experimento, pero non especifica cal é maior."
+
+msgctxt "ABTestBayesian|"
+msgid ""
+"Specifies the number of importance samples for obtaining log marginal "
+"likelihood for (H+) and (H-) and the number of posterior samples."
+msgstr ""
+"Especifica o número de mostras de envergadura para obter o logaritmo da "
+"verosimilitude marxinal para (H+) e (H-), e o número de mostras posteriores."
+
+msgctxt "ABTestBayesian|"
+msgid "Specifies in how many discrete steps the μ step range is partitioned."
+msgstr "Especifica en cantos pasos discretos se parte o rango da etapa de μ."
+
+msgctxt "ABTestBayesian|"
+msgid "Specifies in how many discrete steps the σ step range is partitioned."
+msgstr "Especifica en cantos pasos discretos se parte o rango da etapa de σ."
+
+msgctxt "ABTestBayesian|"
+msgid "Specifies the range of μ and σ values to consider."
+msgstr "Especifica o rango dos valores de μ e σ a considerar."
+
+msgctxt "BinomialTest|"
+msgid ""
+"The binomial test allows the user to test whether a proportion of a "
+"dichotomous variable is equal to a test value (=presumed population value). "
+"The analysis returns a binomial test for each level of the dependent "
+"variable against all other levels, so it will also work for variables with "
+"more than two levels.\n"
+"## Assumptions\n"
+"- The variable should be a dichotomous scale.\n"
+"- Observations should be independent."
+msgstr ""
+"A proba Binomial permite ao usuario comprobar se unha proporción dunha "
+"variable dicotómica é igual a un valor de proba (=presunto valor "
+"poboacional). A análise devolve unha proba Binomial para cada nivel da "
+"variable dependente fronte a tódolos outros niveis, por iso tamén vai "
+"funcionar para variables con máis de dous niveis.\n"
+"## Supostos\n"
+"- A variable debe ser de escala dicotómica.\n"
+"- As observacións deben ser independentes."
+
+msgctxt "BinomialTest|"
+msgid ""
+"The proportion of the variable under the null hypothesis - the baseline for "
+"comparison."
+msgstr ""
+"A proporción da variable baixo a hipótese nula - o punto de referencia para "
+"a comparación."
+
+msgctxt "BinomialTest|"
+msgid ""
+"Two-sided alternative hypothesis that the proportion is not equal to test "
+"value."
+msgstr ""
+"Hipótese alternativa bilateral de que a proporción non é igual ao valor de "
+"proba."
+
+msgctxt "BinomialTest|"
+msgid ""
+"One-sided alternative hypothesis that the proportion is larger than the test "
+"value."
+msgstr ""
+"Hipótese alternativa unilateral de que a proporción é maior que o valor de "
+"proba."
+
+msgctxt "BinomialTest|"
+msgid ""
+"One-sided alternative hypothesis that the proportion is smaller than the "
+"test value."
+msgstr ""
+"Hipótese alternativa unilateral de que a proporción é menor que o valor de "
+"proba."
+
+msgctxt "BinomialTest|"
+msgid ""
+"Coverage of the confidence intervals in percentages. The default value is 95."
+msgstr ""
+"Cobertura dos intervalos de confianza, en porcentaxe. O valor predeterminado "
+"é 95."
+
+msgctxt "BinomialTest|"
+msgid ""
+"An upper bound on how much more likely a p-value is under the alternative "
+"hypothesis than under the null."
+msgstr ""
+"Un límite superior sobre canto é máis de probable un valor P baixo a "
+"hipótese alternativa, que baixo a nula."
+
+msgctxt "BinomialTest|"
+msgid ""
+"Visualises the proportion and confidence interval of the two different "
+"values of your dichotomous variable."
+msgstr ""
+"Visualiza a proporción e o intervalo de confianza dos dous valores distintos "
+"da túa variable dicotómica."
+
+msgctxt "BinomialTestBayesian|"
+msgid ""
+"The Bayesian binomial test allows you to test whether a proportion of a "
+"dichotomous variable is equal to a test value (presumed population value). "
+"The analysis returns a binomial test for each level of the dependent "
+"variable against all other levels, so it will also work for variables with "
+"more than two levels.\n"
+"## Assumptions\n"
+"- The variable should be a dichotomous scale.\n"
+"- Observations should be independent."
+msgstr ""
+"A proba Binomial baiesiana te permite comprobar se unha proporción dunha "
+"variable dicotómica é igual a un valor de proba (presunto valor "
+"poboacional). A análise devolve unha proba Binomial para cada nivel da "
+"variable dependente fronte a tódolos outro niveis, por iso tamén vai "
+"funcionar para variables con máis de dous niveis.\n"
+"## Supostos\n"
+"- A variable debe ser de escala dicotómica.\n"
+"- As observacións deben ser independentes."
+
+msgctxt "BinomialTestBayesian|"
+msgid ""
+"The proportion of the variable under the null hypothesis - the baseline for "
+"comparison."
+msgstr ""
+"A proporción da variable baixo a hipótese nula - o punto de referencia para "
+"a comparación."
+
+msgctxt "BinomialTestBayesian|"
+msgid ""
+"Two-sided alternative hypothesis that the proportion is not equal to test "
+"value."
+msgstr ""
+"Hipótese alternativa bilateral de que a proporción non é igual ao valor de "
+"proba."
+
+msgctxt "BinomialTestBayesian|"
+msgid ""
+"One-sided alternative hypothesis that the proportion is larger than the test "
+"value."
+msgstr ""
+"Hipótese alternativa unilateral de que a proporción é maior que o valor de "
+"proba."
+
+msgctxt "BinomialTestBayesian|"
+msgid ""
+"One-sided alternative hypothesis that the proportion is smaller than the "
+"test value."
+msgstr ""
+"Hipótese alternativa unilateral de que a proporción é menor que o valor de "
+"proba."
+
+msgctxt "BinomialTestBayesian|"
+msgid ""
+"Sets how much prior belief you have in success. When a = b = 1, this "
+"corresponds to a uniform prior distribution."
+msgstr ""
+"Establece ata que punto tes unha crenza previa no acerto. Cando a = b = 1, "
+"isto se corresponde cunha distribución previa uniforme."
+
+msgctxt "BinomialTestBayesian|"
+msgid ""
+"Sets how much prior belief you have in failure. When a = b = 1, this "
+"corresponds to a uniform prior distribution."
+msgstr ""
+"Establece ata que punto tes unha crenza previa no fallo. Cando a = b = 1, "
+"isto se corresponde cunha distribución previa uniforme."
+
+msgctxt "BinomialTestBayesian|"
+msgid ""
+"Displays the prior and posterior density of the population proportion under "
+"the alternative hypothesis."
+msgstr ""
+"Presenta as densidades previa e posterior da proporción poboacional baixo a "
+"hipótese alternativa."
+
+msgctxt "BinomialTestBayesian|"
+msgid ""
+"Shows the Bayes factor using the chosen prior, a probability wheel showing "
+"evidence for each hypothesis, and the median with 95% credible interval of "
+"the effect size."
+msgstr ""
+"Amosa o Factor de Bayes usando a previa elixida, a ruleta de probabilidade "
+"que indica a evidencia para cada hipótese, e a mediana da magnitude do "
+"efecto cun intervalo co 95% de credibilidade."
+
+msgctxt "BinomialTestBayesian|"
+msgid ""
+"Displays the development of the Bayes factor as the data come in using the "
+"user-defined prior."
+msgstr ""
+"Presenta o desenvolvemento do Factor de Bayes a medida que os datos pasan a "
+"usar a previa definida polo usuario."
+
+msgctxt "BinomialTestBayesian|"
+msgid "Display descriptives plots."
+msgstr "Presentar gráficas de descritivos."
+
+msgctxt "BinomialTestBayesian|"
+msgid ""
+"Display central credible intervals. A credible interval shows the "
+"probability that the true effect size lies within certain values. The "
+"default credible interval is set at 95%."
+msgstr ""
+"Presentar intervalos centrais de credibilidade. Un intervalo de "
+"credibilidade amosa a probabilidade de que a magnitude verdadeira do efecto "
+"estea entre determinados valores. O intervalo de credibilidade "
+"predeterminado está fixado no 95%."
+
+msgctxt "ContingencyTables|"
+msgid ""
+"Contingency tables allow the user to identify how the frequencies of one "
+"categorical variable relate to another, helping to determine associations "
+"between variables."
+msgstr ""
+"As táboas de continxencia permiten ao usuario identificar como se relacionan "
+"as frecuencias dunha variable con categorías con outras, axudando a "
+"determinar asociacións entre variables."
+
+msgctxt "ContingencyTables|"
+msgid "Pearson’s chi-squared test for independence."
+msgstr "Proba Khi-cadrado de Pearson sobre independencia."
+
+msgctxt "ContingencyTables|"
+msgid "Applies Yates’ correction for continuity (for 2×2 tables)."
+msgstr "Aplica a corrección de continuidade de Yates (para táboas 2x2)."
+
+msgctxt "ContingencyTables|"
+msgid ""
+"Calculates the likelihood of the data under the alternative hypothesis "
+"divided by the likelihood of the data under the null hypothesis."
+msgstr ""
+"Calcula a verosimilitude dos datos baixo a hipótese alternativa dividida "
+"pola a verosimilitude dos datos baixo a hipótese nula."
+
+msgctxt "ContingencyTables|"
+msgid ""
+"An upper bound on how much more likely a p-value is under the alternative "
+"hypothesis than under the null."
+msgstr ""
+"Un límite superior sobre canto é máis de probable un valor P baixo a "
+"hipótese alternativa, que baixo a nula."
+
+msgctxt "ContingencyTables|"
+msgid "Displays the odds ratio for 2×2 tables (ad/bc)."
+msgstr "Presenta a razón de probabilidades para táboas 2x2 (ad/bc)."
+
+msgctxt "ContingencyTables|"
+msgid "Shows the log-transformed odds ratio."
+msgstr "Amosa a razón de probabilidades transformadas con logaritmos."
+
+msgctxt "ContingencyTables|"
+msgid ""
+"Coverage of the confidence intervals in percentages. The default value is 95."
+msgstr ""
+"Cobertura dos intervalos de confianza, en porcentaxe. O valor predeterminado "
+"é 95."
+
+msgctxt "ContingencyTables|"
+msgid ""
+"Specify the direction of the alternative hypothesis for Fisher's exact test."
+msgstr ""
+"Especificar a dirección da hipótese alternativa para a proba exacta de "
+"Fisher."
+
+msgctxt "ContingencyTables|"
+msgid ""
+"Two-sided alternative hypothesis that the proportion of group 1 is not equal "
+"to the proportion of group 2."
+msgstr ""
+"Hipótese alternativa bilateral de que a proporción do grupo 1 non é igual á "
+"proporción do grupo 2."
+
+msgctxt "ContingencyTables|"
+msgid ""
+"One-sided alternative hypothesis that the proportion of group 1 is greater "
+"than the proportion of group 2."
+msgstr ""
+"Hipótese alternativa unilateral de que a proporción do grupo 1 é maior que a "
+"proporción do grupo 2."
+
+msgctxt "ContingencyTables|"
+msgid ""
+"One-sided alternative hypothesis that the proportion of group 1 is less than "
+"the proportion of group 2."
+msgstr ""
+"Hipótese alternativa unilateral de que a proporción do grupo 1 é menor que a "
+"proporción do grupo 2."
+
+msgctxt "ContingencyTables|"
+msgid "Measure of association for nominal variables (based on χ²)."
+msgstr "Medida de asociación para variables nominais (baseada en χ²)."
+
+msgctxt "ContingencyTables|"
+msgid ""
+"Effect size for nominal association; Phi (2×2), Cramer’s V (larger tables)."
+msgstr ""
+"Magnitude do efecto para asociación nominal; Phi (táboas 2×2), V de Cramer "
+"(táboas maiores)."
+
+msgctxt "ContingencyTables|"
+msgid "Proportion reduction in error measure for nominal data."
+msgstr "Redución da proporción na medida do erro para datos nominais."
+
+msgctxt "ContingencyTables|"
+msgid "Measure of ordinal association based on concordant/discordant pairs."
+msgstr ""
+"Medida de asociación ordinal baseada en parellas concordantes/"
+"disconcordantes."
+
+msgctxt "ContingencyTables|"
+msgid "Ordinal correlation adjusting for ties."
+msgstr "Axuste da correlación ordinal para vencellos."
+
+msgctxt "ContingencyTables|"
+msgid "Show actual counts from the data."
+msgstr "Amosar os recontos actuais dos datos."
+
+msgctxt "ContingencyTables|"
+msgid "Show counts expected under the null hypothesis."
+msgstr "Amosar os recontos agardados baixo a hipótese nula."
+
+msgctxt "ContingencyTables|"
+msgid "Computed by (observed - expected)."
+msgstr "Calculado mediante (observado - agardado)."
+
+msgctxt "ContingencyTables|"
+msgid ""
+"Standardized residuals; computed by (observed - expected) / √(expected)."
+msgstr ""
+"Erros tipificados; calculados mediante (observado - agardado) / √(agardado)."
+
+msgctxt "ContingencyTables|"
+msgid "Adjusted Pearson"
+msgstr "Pearson axustado"
+
+msgctxt "ContingencyTables|"
+msgid ""
+"Accounts for row/column totals; computed by (observed - expected) / "
+"√(expected × (1 - row marginal proportion) × (1 - column marginal "
+"proportion))."
+msgstr ""
+"Recontos de totais fila/columna; calculados mediante (observado - "
+"agardado) / √(agardado × (1 - proporción marxinal de fila) × (1 - proporción "
+"marxinal de columna))."
+
+msgctxt "ContingencyTables|"
+msgid "Shows row-wise percentages."
+msgstr "Amosa porcentaxes por filas."
+
+msgctxt "ContingencyTables|"
+msgid "Shows column-wise percentages."
+msgstr "Amosa porcentaxes por columnas."
+
+msgctxt "ContingencyTables|"
+msgid "Shows percentages of total."
+msgstr "Amosa porcentaxes do total."
+
+msgctxt "ContingencyTables|"
+msgid "Shows row and column totals."
+msgstr "Amosa totais de filas e columnas."
+
+msgctxt "ContingencyTables|"
+msgid "Rows sorted in numerical order."
+msgstr "Filas ordenadas en orde numérica."
+
+msgctxt "ContingencyTables|"
+msgid "Rows sorted in reverse numerical order."
+msgstr "Filas ordenadas en orde numérica inversa."
+
+msgctxt "ContingencyTables|"
+msgid "Columns sorted in numerical order."
+msgstr "Columnas ordenadas en orde numérica."
+
+msgctxt "ContingencyTables|"
+msgid "Columns sorted in reverse numerical order."
+msgstr "Columnas ordenadas en orde numérica inversa."
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Assumes independent Poisson-distributed counts for each cell."
+msgstr ""
+"Asume recontos independentes con distribución de Poisson para cada cela."
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Assumes all cell counts come from one multinomial distribution."
+msgstr ""
+"Asume que tódolos recontos das celas proceden dunha distribución Multinomial."
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Each row is a separate multinomial distribution; row totals are fixed."
+msgstr ""
+"Cada fila é unha distribución Multinomial distinta; os totais das filas son "
+"fixos."
+
+msgctxt "ContingencyTablesBayesian|"
+msgid ""
+"Each column is a separate multinomial distribution; column totals are fixed."
+msgstr ""
+"Cada columna é unha distribución Multinomial distinta; os totais das "
+"columnas son fixos."
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Assumes fixed row and column totals; suitable for exact tests."
+msgstr "Asume totais fixos de filas e columnas; axeitado para probas exactas."
+
+msgctxt "ContingencyTablesBayesian|"
+msgid ""
+"Displays the odds ratio for 2×2 tables (ad/bc) with a credible interval."
+msgstr ""
+"Presenta a razón de probabilidades para táboas 2x2 (ad/bc) cun intervalo de "
+"credibilidade."
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Range where the true log odds ratio likely falls, given the data."
+msgstr ""
+"Rango no que cae o logaritmo da razón verdadeira de probabilidades, dados os "
+"datos."
+
+msgctxt "ContingencyTablesBayesian|"
+msgid ""
+"Two-sided alternative hypothesis that the proportion of group 1 is not equal "
+"to the proportion of group 2."
+msgstr ""
+"Hipótese alternativa bilateral de que a proporción do grupo 1 non é igual á "
+"proporción do grupo 2."
+
+msgctxt "ContingencyTablesBayesian|"
+msgid ""
+"One-sided alternative hypothesis that the proportion of group 1 is greater "
+"than the proportion of group 2."
+msgstr ""
+"Hipótese alternativa unilateral de que a proporción do grupo 1 é maior que a "
+"proporción do grupo 2."
+
+msgctxt "ContingencyTablesBayesian|"
+msgid ""
+"One-sided alternative hypothesis that the proportion of group 1 is less than "
+"the proportion of group 2."
+msgstr ""
+"Hipótese alternativa unilateral de que a proporción do grupo 1 é menor que a "
+"proporción do grupo 2."
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Displays a graphical summary of the log odds ratio."
+msgstr "Presenta un resumo gráfico do logaritmo da razón de probabilidades."
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Controls how strongly the prior favours equal proportions."
+msgstr "Controla con que forza a previa favorece proporcións iguais."
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Show actual counts from the data."
+msgstr "Amosar os recontos actuais dos datos."
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Show counts expected under the null hypothesis."
+msgstr "Amosar os recontos agardados baixo a hipótese nula."
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Shows row-wise percentages."
+msgstr "Amosa porcentaxes por filas."
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Shows column-wise percentages."
+msgstr "Amosa porcentaxes por columnas."
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Shows percentages of total."
+msgstr "Amosa porcentaxes do total."
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Shows row and column totals."
+msgstr "Amosa totais de filas e columnas."
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Rows sorted in numerical order."
+msgstr "Filas ordenadas en orde numérica."
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Rows sorted in reverse numerical order."
+msgstr "Filas ordenadas en orde numérica inversa."
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Columns sorted in numerical order."
+msgstr "Columnas ordenadas en orde numérica."
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Columns sorted in reverse numerical order."
+msgstr "Columnas ordenadas en orde numérica inversa."
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid ""
+"Compares each model to an encompassing (broad) model that includes all "
+"others."
+msgstr ""
+"Compara cada modelo cun modelo que o engloba (amplo) e inclúe a tódolos "
+"outros."
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Compares each model to the null (equal proportions)."
+msgstr "Compara cada modelo co nulo (proporcións iguais)."
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Compares each model against a specific selected model."
+msgstr "Compara cada modelo fronte a un modelo concreto seleccionado."
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Displays a summary table of observed counts or proportions."
+msgstr "Presenta unha táboa resumo cos recontos ou proporcións observados."
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Shows a plot of observed counts or proportions."
+msgstr "Amosa unha gráfica cos recontos ou proporcións observados."
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Displays the descriptives as counts."
+msgstr "Presenta os descritivos como recontos."
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Displays the descriptives as a proportion."
+msgstr "Presenta os descritivos como unha proporción."
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Displays the posterior distribution with credible intervals."
+msgstr "Presenta a distribución posterior cos intervalos de credibilildade."
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid ""
+"Displays the development of the Bayes factor or posterior probability as the "
+"data come in."
+msgstr ""
+"Presenta o desenvolvemento do Factor de Bayes ou da probabilidade posterior, "
+"a medida que entran datos."
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Displays the progression of Bayes factor values."
+msgstr "Presenta a progresión dos valores do Factor de Bayes."
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Displays the progression of the posterior probability."
+msgstr "Presenta a progresión da probabilidade posterior."
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid ""
+"Number of initial MCMC samples to discard before analysis begins, allowing "
+"the chain to stabilize."
+msgstr ""
+"Número de mostras iniciais MCMC a descartar antes de comezar a análise, "
+"permitindo estabilizar a cadea."
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid ""
+"Total number of MCMC samples used for estimating the posterior after burn-in."
+msgstr ""
+"Número total de mostras MCMC utilizadas para estimar a posterior despois do "
+"quecemento."
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid ""
+"Max number of samples used to estimate marginal likelihoods for computing "
+"Bayes factors."
+msgstr ""
+"Número máximo de mostras utilizadas para estimar as verosimilitudes "
+"marxinais para calcular os Factores de Bayes."
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid ""
+"Number of data points at which the Bayes factor is updated during sequential "
+"analysis."
+msgstr ""
+"Número de puntos de datos nos que se actualiza o Factor de Bayes durante a "
+"análise secuencial."
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Compares each model to the null (equal proportions)."
+msgstr "Compara cada modelo co nulo (proporcións iguais)."
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid ""
+"Compares each model to an encompassing (broad) model that includes all "
+"others."
+msgstr ""
+"Compara cada modelo cun modelo que o engloba (amplo) e inclúe a tódolos "
+"outros."
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Compares each model against a specific selected model."
+msgstr "Compara cada modelo fronte a un modelo concreto seleccionado."
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Displays a summary table of observed counts or proportions."
+msgstr "Presenta unha táboa resumo cos recontos ou proporcións observados."
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Shows a plot of observed counts or proportions."
+msgstr "Amosa unha gráfica cos recontos ou proporcións observados."
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Displays the descriptives as counts."
+msgstr "Presenta os descritivos como recontos."
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Displays the descriptives as a proportion."
+msgstr "Presenta os descritivos como unha proporción."
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Displays the posterior distribution with credible intervals."
+msgstr "Presenta a distribución posterior cos intervalos de credibilildade."
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid ""
+"Displays the development of the Bayes factor or posterior probability as the "
+"data come in."
+msgstr ""
+"Presenta o desenvolvemento do Factor de Bayes ou da probabilidade posterior, "
+"a medida que entran datos."
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Displays the progression of Bayes factor values."
+msgstr "Presenta a progresión dos valores do Factor de Bayes."
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Displays the progression of the posterior probability."
+msgstr "Presenta a progresión da probabilidade posterior."
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid ""
+"Number of initial MCMC samples to discard before analysis begins, allowing "
+"the chain to stabilize."
+msgstr ""
+"Número de mostras iniciais MCMC a descartar antes de comezar a análise, "
+"permitindo estabilizar a cadea."
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid ""
+"Total number of MCMC samples used for estimating the posterior after burn-in."
+msgstr ""
+"Número total de mostras MCMC utilizadas para estimar a posterior despois do "
+"quecemento."
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid ""
+"Max number of samples used to estimate marginal likelihoods for computing "
+"Bayes factors."
+msgstr ""
+"Número máximo de mostras utilizadas para estimar as verosimilitudes "
+"marxinais para calcular os Factores de Bayes."
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid ""
+"Number of data points at which the Bayes factor is updated during sequential "
+"analysis."
+msgstr ""
+"Número de puntos de datos nos que se actualiza o Factor de Bayes durante a "
+"análise secuencial."
+
+msgctxt "MultinomialTest|"
+msgid ""
+"The multinomial test allows the user to test whether an observed "
+"distribution of cell counts corresponds to an expected distribution.\n"
+"## Assumptions\n"
+"- The variable of interest should be categorical."
+msgstr ""
+"A proba Multinomial permite ao usuario comprobar se unha distribución "
+"observada de recontos de celas se corresponde cunha distribución agardada.\n"
+"## Supostos\n"
+"- A variable de interese debe ser con categorías."
+
+msgctxt "MultinomialTest|"
+msgid "**Input**"
+msgstr "**Entrada**"
+
+msgctxt "MultinomialTest|"
+msgid "The categorical variable we are interested in."
+msgstr "A variable con categorías que nos interesa."
+
+msgctxt "MultinomialTest|"
+msgid "The variable that contains the count data."
+msgstr "A variable que contén os datos de recontos."
+
+msgctxt "MultinomialTest|"
+msgid ""
+"If the data includes a variable representing expected cell counts, enter it "
+"here; its values define the null hypothesis."
+msgstr ""
+"Se os datos inclúen unha variable que representa os recontos agardados de "
+"celas, introdúcese aquí; os seus valores definen a hipótese nula."
+
+msgctxt "MultinomialTest|"
+msgid ""
+"Checks if observed counts across categories are uniformly distributed. It "
+"compares observed counts to what we'd expect by chance using a chi-squared "
+"test. A significant difference suggests the categories aren't equally likely."
+msgstr ""
+"Comproba se os recontos observados a través das categorías teñen unha "
+"distribución Uniforme. Compara os recontos observados co que por azar sería "
+"de agardar, utilizando unha proba Khi-cadrado. Unha diferenza significativa "
+"suxire que as categorías non son igual de probables."
+
+msgctxt "MultinomialTest|"
+msgid ""
+"Checks if observed counts match a specific expected distribution. By "
+"default, it tests for a uniform distribution, but you can set your own "
+"expectations. A significant difference suggests the actual distribution "
+"doesn’t fit the expected one."
+msgstr ""
+"Comproba se os recontos observados coinciden cunha distribución concreta "
+"agardada. Por defecto, proba unha distribución Uniforme, pero podes fixar as "
+"túas propias expectativas. Unha diferenza significativa suxire que a "
+"distribución actual non se axusta á agardada."
+
+msgctxt "MultinomialTest|"
+msgid ""
+"Displays the descriptives of the observed and expected counts as well as the "
+"confidence intervals of the observed values."
+msgstr ""
+"Presenta os descritivos dos recontos observados e agardados, así como os "
+"intervalos de confianza dos valores observados."
+
+msgctxt "MultinomialTest|"
+msgid ""
+"Coverage of the confidence intervals in percentages. The default value is 95."
+msgstr ""
+"Cobertura dos intervalos de confianza, en porcentaxe. O valor predeterminado "
+"é 95."
+
+msgctxt "MultinomialTest|"
+msgid ""
+"An upper bound on how much more likely a p-value is under the alternative "
+"hypothesis than under the null."
+msgstr ""
+"Un límite superior sobre canto é máis de probable un valor P baixo a "
+"hipótese alternativa, que baixo a nula."
+
+msgctxt "MultinomialTest|"
+msgid "Displays the descriptives as counts."
+msgstr "Presenta os descritivos como recontos."
+
+msgctxt "MultinomialTest|"
+msgid "Displays the descriptives as a proportion."
+msgstr "Presenta os descritivos como unha proporción."
+
+msgctxt "MultinomialTest|"
+msgid ""
+"Plots the frequencies and the confidence intervals of the observed counts."
+msgstr ""
+"Debuxa as frecuencias e os intervalos de confianza dos recontos observados."
+
+msgctxt "MultinomialTestBayesian|"
+msgid ""
+"The Bayesian multinomial test allows the user to test whether an observed "
+"distribution of cell counts corresponds to an expected distribution.\n"
+"## Assumptions\n"
+"- The variable of interest should be categorical."
+msgstr ""
+"A proba Multinomial Baiesiana permite ao usuario comprobar se unha "
+"distribución observada de recontos de celas se corresponde cunha "
+"distribución agardada.\n"
+"## Supostos\n"
+"- A variable de interese debe ser con categorías."
+
+msgctxt "MultinomialTestBayesian|"
+msgid "**Input**"
+msgstr "**Entrada**"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "The categorical variable we are interested in."
+msgstr "A variable con categorías que nos interesa."
+
+msgctxt "MultinomialTestBayesian|"
+msgid "The variable that contains the count data."
+msgstr "A variable que contén os datos de recontos."
+
+msgctxt "MultinomialTestBayesian|"
+msgid ""
+"If the data includes a variable representing expected cell counts, enter it "
+"here; its values define the null hypothesis."
+msgstr ""
+"Se os datos inclúen unha variable que representa os recontos agardados de "
+"celas, introdúcese aquí; os seus valores definen a hipótese nula."
+
+msgctxt "MultinomialTestBayesian|"
+msgid ""
+"Checks if observed counts across categories are uniformly distributed (the "
+"null hypothesis). A significant difference suggests the categories aren't "
+"equally likely."
+msgstr ""
+"Comproba se os recontos observados a través das categorías teñen "
+"distribución Uniforme (a hipótese nula). Unha diferenza significativa suxire "
+"que as categorías non son igual de probables."
+
+msgctxt "MultinomialTestBayesian|"
+msgid ""
+"Checks if observed counts match a specific expected distribution (the null "
+"hypothesis). By default, it tests for a uniform distribution, but you can "
+"set your own expectations. A significant difference suggests the actual "
+"distribution doesn’t fit the expected one."
+msgstr ""
+"Comproba se os recontos observados coinciden cunha distribución agardada (a "
+"hipótese nula). Por defecto, proba unha distribución Uniforme, pero podes "
+"fixar as túas propias expectativas. Unha diferenza significativa suxire que "
+"a distribución actual non se axusta á agardada."
+
+msgctxt "MultinomialTestBayesian|"
+msgid ""
+"Displays a table containing the categories of interest, the observed values "
+"and the expected values under the specified hypotheses."
+msgstr ""
+"Presenta unha táboa que contén as categorías de interese, os valores "
+"observados e os valores agardados baixo as hipóteses especificadas."
+
+msgctxt "MultinomialTestBayesian|"
+msgid ""
+"Display central credible intervals. A credible interval shows the "
+"probability that the true effect size lies within certain values. The "
+"default credible interval is set at 95%."
+msgstr ""
+"Presentar intervalos centrais de credibilidade. Un intervalo de "
+"credibilidade amosa a probabilidade de que a magnitude verdadeira do efecto "
+"estea entre determinados valores. O intervalo de credibilidade "
+"predeterminado está fixado no 95%."
+
+msgctxt "MultinomialTestBayesian|"
+msgid "Displays the descriptives as counts."
+msgstr "Presenta os descritivos como recontos."
+
+msgctxt "MultinomialTestBayesian|"
+msgid "Displays the descriptives as a proportion."
+msgstr "Presenta os descritivos como unha proporción."
+
+msgctxt "MultinomialTestBayesian|"
+msgid ""
+"Displays the frequency of the reported counts and the corresponding credible "
+"intervals for every level of the variable of interest."
+msgstr ""
+"Presenta a frecuencia dos recontos reportados e os correspondentes "
+"intervalos de credibilidade para cada nivel da variable de interese."
+
+msgctxt "MultinomialTestBayesian|"
+msgid ""
+"A credible interval shows the probability that the true effect size lies "
+"within certain values. The default credible interval is set at 95%."
+msgstr ""
+"Un intervalo de credibilidade amosa a probabilidade de que a magnitude "
+"verdadeira do efecto estea dentro de determinados valores. O intervalo de "
+"credibilidade por defecto está fixado no 95%."
+
+msgctxt "MultinomialTestBayesian|"
+msgid ""
+"Option to adjust the prior distribution for the vector of cell probabilities."
+msgstr ""
+"Opción para axustar a distribución previa para o vector de probabilidades "
+"das celas."
+
+msgctxt "RegressionLogLinear|"
+msgid ""
+"Log-linear regression models the logarithm of the dependent variable as a "
+"linear combination of independent variables. It is useful for handling "
+"skewed data and multiplicative relationships."
+msgstr ""
+"A regresión log-linear modela o logaritmo da variable dependente como "
+"combinación linear de variables independentes. É útil para manexar datos "
+"asimétricos e relacións multiplicativas."
+
+msgctxt "RegressionLogLinear|"
+msgid ""
+"Displays estimates of the regression coefficients along with their standard "
+"errors, Z-values, and associated p-values."
+msgstr ""
+"Presenta estimacións dos coeficientes da regresión xunto cos seus erros "
+"padrón, valores Z, e valores P asociados."
+
+msgctxt "RegressionLogLinear|"
+msgid ""
+"Coverage of the confidence intervals in percentages. The default value is 95."
+msgstr ""
+"Cobertura dos intervalos de confianza, en porcentaxe. O valor predeterminado "
+"é 95."
+
+msgctxt "RegressionLogLinear|"
+msgid ""
+"An upper bound on how much more likely a p-value is under the alternative "
+"hypothesis than under the null."
+msgstr ""
+"Un límite superior sobre canto é máis de probable un valor P baixo a "
+"hipótese alternativa, que baixo a nula."
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Specifies the shape of the prior distribution on the effect size."
+msgstr "Especifica a forma da distribución previa sobre a magnitude do efecto."
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Controls how spread out the prior is; larger = more uncertainty."
+msgstr "Controla como é de dispersa a previa; canto maior = máis incerteza."
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Shows the top N models ranked by posterior probability."
+msgstr ""
+"Amosa os N mellores modelos, ordenados segundo a probabilidade posterior."
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Only models with posterior probability above this threshold are shown."
+msgstr ""
+"Só se amosan os modelos con probabilidade posterior por enriba deste "
+"lindeiro."
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Displays estimated regression coefficients for included terms."
+msgstr ""
+"Presenta os coeficientes estimados da regresión para os termos incluídos."
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Adds a credible interval for each coefficient estimate."
+msgstr ""
+"Engade un intervalo de credibilidade para cada estimación de coeficientes."
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Displays statistics for a specific model index."
+msgstr "Presenta estatísticos para un índice específico de modelos."
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Shows credible intervals for the selected submodel's coefficients."
+msgstr ""
+"Amosa intervalos de credibilidade para os coeficientes seleccionados do "
+"submodelo."
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Automatically chooses the number of samples for estimation."
+msgstr "Elixe automaticamente o número de mostras para a estimación."
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Allows you to set the number of posterior samples manually."
+msgstr "Te permite establecer manualmente o número de mostras posteriores."
+
+msgctxt "ContingencyTables|"
+msgid "McNemar's χ² test"
+msgstr "Proba χ² de McNemar"
+
+msgctxt "ContingencyTables|"
+msgid "Tests equality of two marginal proportions in paired nominal data."
+msgstr ""
+"Proba de igualdade de dúas proporcións marxinais en datos emparellados "
+"nominais."
+
+msgctxt "ContingencyTables|"
+msgid "McNemar's χ² continuity correction"
+msgstr "Corrección de continuidade da χ² de McNemar"
+
+msgctxt "ContingencyTables|"
+msgid ""
+"Corrects for error introduced when approximating a discrete distribution "
+"with a continuous one in McNemar's test."
+msgstr ""
+"Corrixe o erro introducido cando se aproxima unha distribución discreta con "
+"unha continua na proba de McNemar."
+
+msgctxt "BinomialTest|"
+msgid ""
+"Coverage of the confidence intervals in percentages. The default value is "
+"95. The interval is the Clopper-Pearson interval from stats::binom.test. For "
+"two-sided tests, the p-value uses the minimum-likelihood method (summing the "
+"probabilities of all outcomes that are no more likely than the observed "
+"one), whereas the interval places equal probability in each tail. Because "
+"the interval does not invert the same test, the p-value and the interval can "
+"occasionally disagree about whether the test value is plausible. This can "
+"only happen for two-sided tests with a test value other than 0.5, where the "
+"binomial distribution is asymmetric."
+msgstr ""
+"Cobertura dos intervalos de confianza en porcentaxes. O valor predeterminado "
+"é 95. O intervalo é o de Clopper-Pearson a partir de stats::binom.test. Para "
+"probas bilaterais, o valor P utiliza o método de mínima-verosimilitude "
+"(sumando as probabilidades de tódolos resultados que non son máis probables "
+"que o observado), considerando que o intervalo sitúa igual probabilidade en "
+"cada cola. Debido a que o intervalo non invirte a mesma proba, o valor P e o "
+"intervalo ocasionalmente poden discrepar sobre se o valor que se proba é "
+"plausible. Isto só pode ocorrer con probas bilaterais cun valor de proba "
+"distinto de 0.5, nos que a distribución Binomial é asimétrica."

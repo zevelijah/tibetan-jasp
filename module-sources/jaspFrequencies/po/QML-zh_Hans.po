@@ -1,0 +1,2203 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Language: zh_Hans\n"
+"X-Qt-Contexts: true\n"
+
+msgctxt "Description|"
+msgid "Frequencies"
+msgstr "频率"
+
+msgctxt "Description|"
+msgid "Analyses for count data"
+msgstr "计数数据的分析"
+
+msgctxt "Description|"
+msgid "Classical"
+msgstr "经典"
+
+msgctxt "Description|"
+msgid "Binomial Test"
+msgstr "二项式检验"
+
+msgctxt "Description|"
+msgid "Multinomial Test"
+msgstr "多项检验"
+
+msgctxt "Description|"
+msgid "Contingency Tables"
+msgstr "列联表"
+
+msgctxt "Description|"
+msgid "Log-Linear Regression"
+msgstr "对数线性回归"
+
+msgctxt "Description|"
+msgid "Bayesian"
+msgstr "贝叶斯"
+
+msgctxt "Description|"
+msgid "Bayesian Binomial Test"
+msgstr "贝叶斯二项式检验"
+
+msgctxt "Description|"
+msgid "A/B Test"
+msgstr "A/B 测试"
+
+msgctxt "Description|"
+msgid "Bayesian A/B Test"
+msgstr "贝叶斯 A/B 测试"
+
+msgctxt "Description|"
+msgid "Bayesian Multinomial Test"
+msgstr "贝叶斯多项式检验"
+
+msgctxt "Description|"
+msgid "Bayesian Contingency Tables"
+msgstr "贝叶斯列联表"
+
+msgctxt "Description|"
+msgid "Bayesian Log-Linear Regression"
+msgstr "贝叶斯对数线性回归"
+
+msgctxt "ABTestBayesian|"
+msgid "Successes Group 1"
+msgstr "成功组 1 (控制组)"
+
+msgctxt "ABTestBayesian|"
+msgid "Sample Size Group 1"
+msgstr "样本量组 1（试验次数）"
+
+msgctxt "ABTestBayesian|"
+msgid "Successes Group 2"
+msgstr "成功组 2（实验组）"
+
+msgctxt "ABTestBayesian|"
+msgid "Sample Size Group 2"
+msgstr "样本量组 2（试验次数）"
+
+msgctxt "ABTestBayesian|"
+msgid "Normal Prior on Log Odds Ratio"
+msgstr "对数优势比的正态先验"
+
+msgctxt "ABTestBayesian|"
+msgid "μ:"
+msgstr "μ:"
+
+msgctxt "ABTestBayesian|"
+msgid "σ:"
+msgstr "σ:"
+
+msgctxt "ABTestBayesian|"
+msgid "Descriptives"
+msgstr "描述"
+
+msgctxt "ABTestBayesian|"
+msgid "Plots"
+msgstr "绘图"
+
+msgctxt "ABTestBayesian|"
+msgid "Prior and posterior"
+msgstr "先验和后验"
+
+msgctxt "ABTestBayesian|"
+msgid "Sequential analysis"
+msgstr "序贯分析"
+
+msgctxt "ABTestBayesian|"
+msgid "Prior"
+msgstr "先验"
+
+msgctxt "ABTestBayesian|"
+msgid "Bayes factor robustness check"
+msgstr "贝叶斯因子稳健性检验"
+
+msgctxt "ABTestBayesian|"
+msgid "Order"
+msgstr "秩次(Order)"
+
+msgctxt "ABTestBayesian|"
+msgid "Advanced Options"
+msgstr "高级选项"
+
+msgctxt "ABTestBayesian|"
+msgid "Prior Model Probability"
+msgstr "先验模型概率"
+
+msgctxt "ABTestBayesian|"
+msgid "Log odds ratio = 0"
+msgstr "对数优势比 = 0"
+
+msgctxt "ABTestBayesian|"
+msgid "Log odds ratio > 0"
+msgstr "对数优势比 > 0"
+
+msgctxt "ABTestBayesian|"
+msgid "Log odds ratio < 0"
+msgstr "对数优势比 < 0"
+
+msgctxt "ABTestBayesian|"
+msgid "Log odds ratio ≠ 0"
+msgstr "对数优势比 ≠ 0"
+
+msgctxt "ABTestBayesian|"
+msgid "Sampling"
+msgstr "抽样"
+
+msgctxt "ABTestBayesian|"
+msgid "No. samples"
+msgstr "样本数量"
+
+msgctxt "ABTestBayesian|"
+msgid "Robustness Plot"
+msgstr "稳健性图"
+
+msgctxt "ABTestBayesian|"
+msgid "No. Steps"
+msgstr "步数"
+
+msgctxt "ABTestBayesian|"
+msgid "Step Range"
+msgstr "步长范围"
+
+msgctxt "ABTestBayesian|"
+msgid "lower:"
+msgstr "下界："
+
+msgctxt "ABTestBayesian|"
+msgid "upper:"
+msgstr "上界："
+
+msgctxt "BinomialTest|"
+msgid "Variables"
+msgstr "变量"
+
+msgctxt "BinomialTest|"
+msgid "Test value: "
+msgstr "检验值： "
+
+msgctxt "BinomialTest|"
+msgid "Alt. Hypothesis"
+msgstr "备择假设"
+
+msgctxt "BinomialTest|"
+msgid "≠ Test value"
+msgstr "≠ 检验值"
+
+msgctxt "BinomialTest|"
+msgid "> Test value"
+msgstr "> 检验值"
+
+msgctxt "BinomialTest|"
+msgid "< Test value"
+msgstr "< 检验值"
+
+msgctxt "BinomialTest|"
+msgid "Additional Statisics"
+msgstr "附加统计"
+
+msgctxt "BinomialTest|"
+msgid "Confidence interval"
+msgstr "置信区间"
+
+msgctxt "BinomialTest|"
+msgid "Interval"
+msgstr "间隔"
+
+msgctxt "BinomialTest|"
+msgid "Vovk-Sellke maximum p-ratio"
+msgstr "Vovk-Sellke 最大 p 比值"
+
+msgctxt "BinomialTest|"
+msgid "Plots"
+msgstr "绘图"
+
+msgctxt "BinomialTest|"
+msgid "Descriptives plots"
+msgstr "描述性绘图"
+
+msgctxt "BinomialTestBayesian|"
+msgid "Test value: "
+msgstr "检验值： "
+
+msgctxt "BinomialTestBayesian|"
+msgid "Alt. Hypothesis"
+msgstr "备择假设"
+
+msgctxt "BinomialTestBayesian|"
+msgid "≠ Test value"
+msgstr "≠ 检验值"
+
+msgctxt "BinomialTestBayesian|"
+msgid "> Test value"
+msgstr "> 检验值"
+
+msgctxt "BinomialTestBayesian|"
+msgid "< Test value"
+msgstr "< 检验值"
+
+msgctxt "BinomialTestBayesian|"
+msgid "Plots"
+msgstr "绘图"
+
+msgctxt "BinomialTestBayesian|"
+msgid "Prior and posterior"
+msgstr "先验和后验"
+
+msgctxt "BinomialTestBayesian|"
+msgid "Additional info"
+msgstr "附加信息"
+
+msgctxt "BinomialTestBayesian|"
+msgid "Sequential analysis"
+msgstr "序贯分析"
+
+msgctxt "BinomialTestBayesian|"
+msgid "Descriptives plots"
+msgstr "描述性绘图"
+
+msgctxt "BinomialTestBayesian|"
+msgid "Credible interval"
+msgstr "可信区间"
+
+msgctxt "BinomialTestBayesian|"
+msgid "Prior"
+msgstr "先验"
+
+msgctxt "BinomialTestBayesian|"
+msgid "Beta prior: parameter a"
+msgstr "Beta 先验: 参数 a"
+
+msgctxt "BinomialTestBayesian|"
+msgid "Beta prior: parameter b"
+msgstr "Beta 先验: 参数 b"
+
+msgctxt "ContingencyTables|"
+msgid "Rows"
+msgstr "行"
+
+msgctxt "ContingencyTables|"
+msgid "Columns"
+msgstr "列"
+
+msgctxt "ContingencyTables|"
+msgid "Counts"
+msgstr "计数"
+
+msgctxt "ContingencyTables|"
+msgid "Layers"
+msgstr "层"
+
+msgctxt "ContingencyTables|"
+msgid "Statistics"
+msgstr "统计量"
+
+msgctxt "ContingencyTables|"
+msgid "χ²"
+msgstr "χ²"
+
+msgctxt "ContingencyTables|"
+msgid "χ² continuity correction"
+msgstr "χ² 连续性校正"
+
+msgctxt "ContingencyTables|"
+msgid "Likelihood ratio"
+msgstr "似然比"
+
+msgctxt "ContingencyTables|"
+msgid "Vovk-Sellke maximum p-ratio"
+msgstr "Vovk-Sellke 最大 p 比值"
+
+msgctxt "ContingencyTables|"
+msgid "Odds ratio (2x2 only)"
+msgstr "优势比 ( 仅 2×2 )"
+
+msgctxt "ContingencyTables|"
+msgid "Log Odds Ratio"
+msgstr "对数优势比"
+
+msgctxt "ContingencyTables|"
+msgid "Confidence interval"
+msgstr "置信区间"
+
+msgctxt "ContingencyTables|"
+msgid "Alt. Hypothesis (Fisher's exact test)"
+msgstr "备择假设（Fisher 精确检验）"
+
+msgctxt "ContingencyTables|"
+msgid "Group one ≠ Group two"
+msgstr "组 1 ≠ 组 2"
+
+msgctxt "ContingencyTables|"
+msgid "Group one > Group two"
+msgstr "组 1 > 组 2"
+
+msgctxt "ContingencyTables|"
+msgid "Group one < Group two"
+msgstr "组 1 < 组 2"
+
+msgctxt "ContingencyTables|"
+msgid "Nominal"
+msgstr "名义"
+
+msgctxt "ContingencyTables|"
+msgid "Contingency coefficient"
+msgstr "列联系数"
+
+msgctxt "ContingencyTables|"
+msgid "Phi and Cramer's V"
+msgstr "Phi 和 Cramer's V"
+
+msgctxt "ContingencyTables|"
+msgid "Lambda"
+msgstr "λ（Lambda）"
+
+msgctxt "ContingencyTables|"
+msgid "Uncertainty coefficient"
+msgstr "不确定系数"
+
+msgctxt "ContingencyTables|"
+msgid "Ordinal"
+msgstr "有序"
+
+msgctxt "ContingencyTables|"
+msgid "Gamma"
+msgstr "伽马系数"
+
+msgctxt "ContingencyTables|"
+msgid "Somers' d"
+msgstr "Somers' d"
+
+msgctxt "ContingencyTables|"
+msgid "Kendall's tau-b"
+msgstr "Kendall's tau-b"
+
+msgctxt "ContingencyTables|"
+msgid "Kendall's tau-c"
+msgstr "Kendall's tau-c"
+
+msgctxt "ContingencyTables|"
+msgid "Nominal By Interval"
+msgstr "按间隔标示名义"
+
+msgctxt "ContingencyTables|"
+msgid "Eta"
+msgstr "Eta 系数"
+
+msgctxt "ContingencyTables|"
+msgid "Cochran's and Mantel-Haenszel statistics"
+msgstr "Cochran's and Mantel-Haenszel 统计量"
+
+msgctxt "ContingencyTables|"
+msgid "Test common odds ratio equals"
+msgstr "测试共同优势比等于"
+
+msgctxt "ContingencyTables|"
+msgid "Cells"
+msgstr "单元格"
+
+msgctxt "ContingencyTables|"
+msgid "Expected"
+msgstr "期望"
+
+msgctxt "ContingencyTables|"
+msgid "Hide small counts"
+msgstr "隐藏小计"
+
+msgctxt "ContingencyTables|"
+msgid "Less than"
+msgstr "少于"
+
+msgctxt "ContingencyTables|"
+msgid "Z-Test"
+msgstr "Z 检验"
+
+msgctxt "ContingencyTables|"
+msgid "Compare column proportions"
+msgstr "比较列比例"
+
+msgctxt "ContingencyTables|"
+msgid "Adjust p-values"
+msgstr "调整 p 值"
+
+msgctxt "ContingencyTables|"
+msgid "Percentages"
+msgstr "百分比"
+
+msgctxt "ContingencyTables|"
+msgid "Row"
+msgstr "行的百分比"
+
+msgctxt "ContingencyTables|"
+msgid "Column"
+msgstr "列的百分比"
+
+msgctxt "ContingencyTables|"
+msgid "Total"
+msgstr "总计百分比"
+
+msgctxt "ContingencyTables|"
+msgid "Residuals"
+msgstr "残差"
+
+msgctxt "ContingencyTables|"
+msgid "Unstandardized"
+msgstr "未标准化的"
+
+msgctxt "ContingencyTables|"
+msgid "Options"
+msgstr "选项"
+
+msgctxt "ContingencyTables|"
+msgid "Row Order"
+msgstr "行序排列"
+
+msgctxt "ContingencyTables|"
+msgid "Ascending"
+msgstr "升序"
+
+msgctxt "ContingencyTables|"
+msgid "Descending"
+msgstr "降序"
+
+msgctxt "ContingencyTables|"
+msgid "Column Order"
+msgstr "列序排列"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Rows"
+msgstr "行"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Columns"
+msgstr "列"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Counts"
+msgstr "计数"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Layers"
+msgstr "层"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Statistics"
+msgstr "统计量"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Sample"
+msgstr "样本"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Poisson"
+msgstr "泊松 (Poisson)"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Joint multinomial"
+msgstr "联合多项式(Joint multinomial)"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Indep. multinomial, rows fixed"
+msgstr "独立多项式，固定行"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Indep. multinomial, columns fixed"
+msgstr "独立多项式，固定列"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Hypergeometric (2x2 only)"
+msgstr "超几何（仅限 2x2）"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Additional Statistics"
+msgstr "附加统计"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Log odds ratio (2x2 only)"
+msgstr "对数优势比（仅限 2x2）"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Credible interval"
+msgstr "可信区间"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Cramer's V"
+msgstr "Cramer's V"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Alt. Hypothesis"
+msgstr "备择假设"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Group one ≠ Group two"
+msgstr "组 1 ≠ 组 2"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Group one > Group two"
+msgstr "组 1 > 组 2"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Group one < Group two"
+msgstr "组 1 < 组 2"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Plots"
+msgstr "绘图"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Additional info"
+msgstr "附加信息"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Prior"
+msgstr "先验"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Prior concentration"
+msgstr "先验集中度（ Prior concentration）"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Cells"
+msgstr "单元格"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Percentages"
+msgstr "百分比"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Row"
+msgstr "行"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Column"
+msgstr "列"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Total"
+msgstr "总计"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Options"
+msgstr "选项"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Row Order"
+msgstr "行序排列"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Ascending"
+msgstr "升序"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Descending"
+msgstr "降序"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Column Order"
+msgstr "列序排列"
+
+msgctxt "MultinomialTest|"
+msgid "Factor"
+msgstr "因子"
+
+msgctxt "MultinomialTest|"
+msgid "Counts"
+msgstr "计数"
+
+msgctxt "MultinomialTest|"
+msgid "Expected Counts"
+msgstr "期望计数"
+
+msgctxt "MultinomialTest|"
+msgid "Test Values"
+msgstr "检验值："
+
+msgctxt "MultinomialTest|"
+msgid "Equal proportions (multinomial test)"
+msgstr "等比例（多项检验）"
+
+msgctxt "MultinomialTest|"
+msgid "Additional Statistics"
+msgstr "附加统计"
+
+msgctxt "MultinomialTest|"
+msgid "Descriptives"
+msgstr "描述"
+
+msgctxt "MultinomialTest|"
+msgid "Confidence interval"
+msgstr "置信区间"
+
+msgctxt "MultinomialTest|"
+msgid "Vovk-Sellke maximum p-ratio"
+msgstr "Vovk-Sellke 最大 p 比值"
+
+msgctxt "MultinomialTest|"
+msgid "Display"
+msgstr "显示"
+
+msgctxt "MultinomialTest|"
+msgid "Proportions"
+msgstr "比例"
+
+msgctxt "MultinomialTest|"
+msgid "Plots"
+msgstr "绘图"
+
+msgctxt "MultinomialTest|"
+msgid "Descriptives plot"
+msgstr "描述性绘图"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "Factor"
+msgstr "因子"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "Counts"
+msgstr "计数"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "Expected Counts"
+msgstr "期望计数"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "Test Values"
+msgstr "检验值"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "Equal proportions"
+msgstr "等比例"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "Additional Statistics"
+msgstr "附加统计"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "Descriptives"
+msgstr "描述"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "Credible interval"
+msgstr "可信区间"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "Display"
+msgstr "显示"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "Proportions"
+msgstr "比例"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "Plots"
+msgstr "绘图"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "Descriptives plot"
+msgstr "描述性绘图"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "Prior"
+msgstr "先验"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "No factor specified"
+msgstr "未指定任何因子"
+
+msgctxt "RegressionLogLinear|"
+msgid "Counts (optional)"
+msgstr "计数（可选）"
+
+msgctxt "RegressionLogLinear|"
+msgid "Factors"
+msgstr "因子"
+
+msgctxt "RegressionLogLinear|"
+msgid "Model"
+msgstr "模型"
+
+msgctxt "RegressionLogLinear|"
+msgid "Components"
+msgstr "成分"
+
+msgctxt "RegressionLogLinear|"
+msgid "Model Terms"
+msgstr "模型项"
+
+msgctxt "RegressionLogLinear|"
+msgid "Statistics"
+msgstr "统计量"
+
+msgctxt "RegressionLogLinear|"
+msgid "Regression Coefficient"
+msgstr "回归系数"
+
+msgctxt "RegressionLogLinear|"
+msgid "Estimates"
+msgstr "估计"
+
+msgctxt "RegressionLogLinear|"
+msgid "Confidence intervals"
+msgstr "置信区间"
+
+msgctxt "RegressionLogLinear|"
+msgid "Interval"
+msgstr "区间"
+
+msgctxt "RegressionLogLinear|"
+msgid "Vovk-Sellke maximum p-ratio"
+msgstr "Vovk-Sellke 最大 p 比值"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Counts (optional)"
+msgstr "计数（可选）"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Factors"
+msgstr "因子"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Prior"
+msgstr "先验"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Shape"
+msgstr "形状"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Scale"
+msgstr "连续"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Model Cut-offs"
+msgstr "模型截断"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Display best"
+msgstr "显示最优"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "models"
+msgstr "模型"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Posterior prob."
+msgstr "后验概率"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Model"
+msgstr "模型"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Components"
+msgstr "成分"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Model Terms"
+msgstr "模型项"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Statistics"
+msgstr "统计量"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Regression Coefficients"
+msgstr "回归系数"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Estimates"
+msgstr "估计"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Credible intervals"
+msgstr "可信区间"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Interval"
+msgstr "区间"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Submodel"
+msgstr "子模型"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Advanced"
+msgstr "高级选项"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Samples"
+msgstr "样本"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Auto"
+msgstr "自动"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Manual"
+msgstr "手动"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "No. samples"
+msgstr "样本数量"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "Level #"
+msgstr "水平 #"
+
+msgctxt "BinomialTestBayesian|"
+msgid "Direction"
+msgstr "方向"
+
+msgctxt "ContingencyTables|"
+msgid "Pearson"
+msgstr "Pearson"
+
+msgctxt "ABTestBayesian|"
+msgid "Log Odds Ratio"
+msgstr "对数优势比"
+
+msgctxt "ABTestBayesian|"
+msgid "Odds Ratio"
+msgstr "优势比"
+
+msgctxt "ABTestBayesian|"
+msgid "Relative Risk"
+msgstr "相对风险"
+
+msgctxt "ABTestBayesian|"
+msgid "Absolute Risk"
+msgstr "绝对风险"
+
+msgctxt "ABTestBayesian|"
+msgid "p1 & p2"
+msgstr "p1 & p2"
+
+msgctxt "ABTestBayesian|"
+msgid "p1"
+msgstr "p1"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Expected"
+msgstr "期望"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Residuals"
+msgstr "残差"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Unstandardized"
+msgstr "未标准化的"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Pearson"
+msgstr "Pearson"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Standardized"
+msgstr "标准化的"
+
+msgctxt "MultinomialTest|"
+msgid "Custom expected proportions (χ² test)"
+msgstr "自定义期望比例（χ² 检验）"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "Custom expected proportions"
+msgstr "自定义期望比例"
+
+msgctxt "Description|"
+msgid "Informed Multinomial Test"
+msgstr ""
+
+msgctxt "Description|"
+msgid "Informed Bayesian Multinomial Test"
+msgstr ""
+
+msgctxt "Description|"
+msgid "Informed Multi-Binomial Test"
+msgstr ""
+
+msgctxt "Description|"
+msgid "Informed Bayesian Multi-Binomial Test"
+msgstr ""
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Factor"
+msgstr "因子"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Successes"
+msgstr "成功数"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Sample Size"
+msgstr "样本量"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Bayes Factor Comparison"
+msgstr "贝叶斯因子比较"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Encompassing"
+msgstr ""
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Null"
+msgstr "零模型"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "vs."
+msgstr "对比"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Table"
+msgstr "表格"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Plot"
+msgstr "绘图"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Display"
+msgstr "显示"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Counts"
+msgstr "计数"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Proportions"
+msgstr "比例"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Posterior plot"
+msgstr "后验图"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Credible interval"
+msgstr "可信区间"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "No factor specified"
+msgstr "未指定任何因子"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Level #"
+msgstr "水平 #"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Order Restricted Hypotheses"
+msgstr "序约束假设"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid ""
+"Enter each restriction of one hypothesis on a new line,\n"
+"e.g., Low <= Mid <= High\n"
+"where 'Low'/'Mid'/'High' are the factor level names.\n"
+"Click on the 'plus' icon to add more hypotheses. \n"
+"Click the information icon for more examples."
+msgstr ""
+"每行输入一个假设的约束，\n"
+"例如 Low <= Mid <= High\n"
+"其中“Low”/“Mid”/“High”是因子水平名称。\n"
+"点击“加号”图标可添加更多假设。\n"
+"点击信息图标查看更多示例。"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Click to learn more about the syntax for order restrictions."
+msgstr "点击了解更多关于序约束语法的信息。"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Model 1"
+msgstr "模型 1"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid ""
+"Ctrl + Enter to apply. Click on the blue button above for help on the "
+"restriction syntax"
+msgstr "按 Ctrl + Enter 应用。点击上方的蓝色按钮获取约束语法帮助"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Advanced"
+msgstr "高级"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Estimation settings"
+msgstr "估计设置"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Burnin (MCMC)"
+msgstr "预热（MCMC）"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Iterations (MCMC)"
+msgstr "迭代次数（MCMC）"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Maximum samples (bridgesampling)"
+msgstr "最大样本数（桥接采样）"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Factor"
+msgstr "因子"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Counts"
+msgstr "计数"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Bayes Factor Comparison"
+msgstr "贝叶斯因子比较"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Encompassing"
+msgstr ""
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Null"
+msgstr "零模型"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "vs."
+msgstr "对比"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Table"
+msgstr "表格"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Plot"
+msgstr "绘图"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Display"
+msgstr "显示"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Proportions"
+msgstr "比例"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Posterior plot"
+msgstr "后验图"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Credible interval"
+msgstr "可信区间"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "No factor specified"
+msgstr "未指定任何因子"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Level #"
+msgstr "水平 #"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Order Restricted Hypotheses"
+msgstr "序约束假设"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid ""
+"Enter each restriction of one hypothesis on a new line,\n"
+"e.g., Low <= Mid <= High\n"
+"where 'Low'/'Mid'/'High' are the factor level names.\n"
+"Click on the 'plus' icon to add more hypotheses. \n"
+"Click the information icon for more examples."
+msgstr ""
+"每行输入一个假设的约束，\n"
+"例如 Low <= Mid <= High\n"
+"其中“Low”/“Mid”/“High”是因子水平名称。\n"
+"点击“加号”图标可添加更多假设。\n"
+"点击信息图标查看更多示例。"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Click to learn more about the syntax for order restrictions."
+msgstr "点击了解更多关于序约束语法的信息。"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Model 1"
+msgstr "模型 1"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid ""
+"Ctrl + Enter to apply. Click on the blue button above for help on the "
+"restriction syntax"
+msgstr "按 Ctrl + Enter 应用。点击上方的蓝色按钮获取约束语法帮助"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Advanced"
+msgstr "高级"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Estimation settings"
+msgstr "估计设置"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Burnin (MCMC)"
+msgstr "预热（MCMC）"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Iterations (MCMC)"
+msgstr "迭代次数（MCMC）"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Maximum samples (bridgesampling)"
+msgstr "最大样本数（桥接采样）"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Sequential analysis plot"
+msgstr "序贯分析图"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Bayes factors"
+msgstr "贝叶斯因子"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Posterior probability"
+msgstr "后验概率"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Prior Distribution"
+msgstr "先验分布"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Prior Model Probability"
+msgstr "先验模型概率"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Model"
+msgstr "模型"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Sequential analysis"
+msgstr "序贯分析"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Number of steps"
+msgstr "步数"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Include"
+msgstr "包含"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Null model"
+msgstr "零模型"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Encompassing model"
+msgstr ""
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Sequential analysis plot"
+msgstr "序贯分析图"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Bayes factors"
+msgstr "贝叶斯因子"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Posterior probability"
+msgstr "后验概率"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Prior Distribution"
+msgstr "先验分布"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Prior Model Probability"
+msgstr "先验模型概率"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Model"
+msgstr "模型"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Sequential analysis"
+msgstr "序贯分析"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Number of steps"
+msgstr "步数"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Include"
+msgstr "包含"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Null model"
+msgstr "零模型"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Encompassing model"
+msgstr ""
+
+msgctxt "ContingencyTables|"
+msgid "Observed"
+msgstr "观测频数"
+
+msgctxt "ContingencyTables|"
+msgid "Margin"
+msgstr "边际"
+
+msgctxt "ContingencyTables|"
+msgid "Show totals"
+msgstr "显示总计"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Observed"
+msgstr "观测频数"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Margin"
+msgstr "边际"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Show totals"
+msgstr "显示总计"
+
+msgctxt "BinomialTest|"
+msgid "Counts (optional)"
+msgstr "计数（可选）"
+
+msgctxt "BinomialTestBayesian|"
+msgid "Variables"
+msgstr "变量"
+
+msgctxt "BinomialTestBayesian|"
+msgid "Counts (optional)"
+msgstr "计数（可选）"
+
+msgctxt "ContingencyTables|"
+msgid "Counts (optional)"
+msgstr "计数（可选）"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Counts (optional)"
+msgstr "计数（可选）"
+
+msgctxt "ABTestBayesian|"
+msgid ""
+"The Bayesian A/B test allows one to monitor the evidence for the hypotheses "
+"that an intervention or treatment has either a positive effect, a negative "
+"effect or no effect."
+msgstr ""
+"贝叶斯 A/B 检验可用于监测以下假设的证据：干预或处理具有正效应、负效应或无效"
+"应。"
+
+msgctxt "ABTestBayesian|"
+msgid ""
+"**Input**\n"
+"1. Each of the below elements needs to be an integer.\n"
+"2. A cumulative sequence of successes/trials can also be given as input."
+msgstr ""
+"**输入**\n"
+"1. 以下每个元素都必须为整数。\n"
+"2. 也可以输入成功/试验的累积序列。"
+
+msgctxt "ABTestBayesian|"
+msgid "Number of successes in group 1 (control condition)."
+msgstr "第 1 组（对照条件）的成功数。"
+
+msgctxt "ABTestBayesian|"
+msgid "Number of trials in group 1 (control condition)."
+msgstr "第 1 组（对照条件）的试验数。"
+
+msgctxt "ABTestBayesian|"
+msgid "Number of successes in group 2 (experimental condition)."
+msgstr "第 2 组（实验条件）的成功数。"
+
+msgctxt "ABTestBayesian|"
+msgid "Number of trials in group 2 (experimental condition)."
+msgstr "第 2 组（实验条件）的试验数。"
+
+msgctxt "ABTestBayesian|"
+msgid ""
+"Specifies the mean for the normal prior on the test-relevant log odds ratio."
+msgstr "指定检验相关对数优势比的正态先验均值。"
+
+msgctxt "ABTestBayesian|"
+msgid ""
+"Specifies the standard deviation for the normal prior on the test-relevant "
+"log odds ratio."
+msgstr "指定检验相关对数优势比的正态先验标准差。"
+
+msgctxt "ABTestBayesian|"
+msgid "Displays the counts and proportion for each group."
+msgstr "显示每组的计数和比例。"
+
+msgctxt "ABTestBayesian|"
+msgid "Displays the prior and posterior density for the quantity of interest."
+msgstr "显示目标量的先验和后验密度。"
+
+msgctxt "ABTestBayesian|"
+msgid ""
+"Displays the development of posterior probabilities as the data come in. The "
+"probability wheels visualize prior and posterior probabilities of the "
+"hypotheses."
+msgstr ""
+"显示后验概率随数据积累的变化过程。概率轮盘可视化各假设的先验和后验概率。"
+
+msgctxt "ABTestBayesian|"
+msgid "Plots parameter prior distributions."
+msgstr "绘制参数的先验分布。"
+
+msgctxt "ABTestBayesian|"
+msgid "Displays the prior sensitivity analysis."
+msgstr "显示先验敏感性分析。"
+
+msgctxt "ABTestBayesian|"
+msgid "Compares each model against the model selected"
+msgstr "将每个模型与所选模型进行比较"
+
+msgctxt "ABTestBayesian|"
+msgid "Compare to best model."
+msgstr "与最佳模型比较。"
+
+msgctxt "ABTestBayesian|"
+msgid "Compare to null model."
+msgstr "与零模型比较。"
+
+msgctxt "ABTestBayesian|"
+msgid "Specifies the prior probabilities for the four hypotheses."
+msgstr "指定四个假设的先验概率。"
+
+msgctxt "ABTestBayesian|"
+msgid ""
+"Specifies that the 'success' probability is identical (there is no effect)."
+msgstr "指定“成功”概率相同（无效应）。"
+
+msgctxt "ABTestBayesian|"
+msgid ""
+"Specifies that the 'success' probability in the experimental condition is "
+"higher than in the control condition."
+msgstr "指定实验条件下的“成功”概率高于对照条件。"
+
+msgctxt "ABTestBayesian|"
+msgid ""
+"Specifies that the 'success' probability in the experimental condition is "
+"lower than in the control condition."
+msgstr "指定实验条件下的“成功”概率低于对照条件。"
+
+msgctxt "ABTestBayesian|"
+msgid ""
+"Specifies that the 'success' probability differs between the control and "
+"experimental condition, but does not specify which one is higher."
+msgstr "指定实验条件与对照条件的“成功”概率不同，但不指定哪一个更高。"
+
+msgctxt "ABTestBayesian|"
+msgid ""
+"Specifies the number of importance samples for obtaining log marginal "
+"likelihood for (H+) and (H-) and the number of posterior samples."
+msgstr "指定用于获得 (H+) 和 (H-) 对数边际似然的重要性样本数以及后验样本数。"
+
+msgctxt "ABTestBayesian|"
+msgid "Specifies in how many discrete steps the μ step range is partitioned."
+msgstr "指定将 μ 步进范围划分为多少个离散步。"
+
+msgctxt "ABTestBayesian|"
+msgid "Specifies in how many discrete steps the σ step range is partitioned."
+msgstr "指定将 σ 步进范围划分为多少个离散步。"
+
+msgctxt "ABTestBayesian|"
+msgid "Specifies the range of μ and σ values to consider."
+msgstr "指定要考虑的 μ 和 σ 值范围。"
+
+msgctxt "BinomialTest|"
+msgid ""
+"The binomial test allows the user to test whether a proportion of a "
+"dichotomous variable is equal to a test value (=presumed population value). "
+"The analysis returns a binomial test for each level of the dependent "
+"variable against all other levels, so it will also work for variables with "
+"more than two levels.\n"
+"## Assumptions\n"
+"- The variable should be a dichotomous scale.\n"
+"- Observations should be independent."
+msgstr ""
+"二项检验允许用户检验二分类变量的比例是否等于检验值（=假定的总体值）。该分析针"
+"对因变量的每个水平与所有其他水平进行二项检验，因此也适用于具有两个以上水平的"
+"变量。\n"
+"## 假设\n"
+"- 变量应为二分类尺度。\n"
+"- 观测应相互独立。"
+
+msgctxt "BinomialTest|"
+msgid ""
+"The proportion of the variable under the null hypothesis - the baseline for "
+"comparison."
+msgstr "零假设下变量的比例——用于比较的基线。"
+
+msgctxt "BinomialTest|"
+msgid ""
+"Two-sided alternative hypothesis that the proportion is not equal to test "
+"value."
+msgstr "双侧备择假设：比例不等于检验值。"
+
+msgctxt "BinomialTest|"
+msgid ""
+"One-sided alternative hypothesis that the proportion is larger than the test "
+"value."
+msgstr "单侧备择假设：比例大于检验值。"
+
+msgctxt "BinomialTest|"
+msgid ""
+"One-sided alternative hypothesis that the proportion is smaller than the "
+"test value."
+msgstr "单侧备择假设：比例小于检验值。"
+
+msgctxt "BinomialTest|"
+msgid ""
+"Coverage of the confidence intervals in percentages. The default value is 95."
+msgstr "置信区间的覆盖百分比。默认值为 95。"
+
+msgctxt "BinomialTest|"
+msgid ""
+"An upper bound on how much more likely a p-value is under the alternative "
+"hypothesis than under the null."
+msgstr "p 值在备择假设下比在零假设下更可能出现的程度的上界。"
+
+msgctxt "BinomialTest|"
+msgid ""
+"Visualises the proportion and confidence interval of the two different "
+"values of your dichotomous variable."
+msgstr "可视化二分类变量两个不同取值的比例和置信区间。"
+
+msgctxt "BinomialTestBayesian|"
+msgid ""
+"The Bayesian binomial test allows you to test whether a proportion of a "
+"dichotomous variable is equal to a test value (presumed population value). "
+"The analysis returns a binomial test for each level of the dependent "
+"variable against all other levels, so it will also work for variables with "
+"more than two levels.\n"
+"## Assumptions\n"
+"- The variable should be a dichotomous scale.\n"
+"- Observations should be independent."
+msgstr ""
+"贝叶斯二项检验允许您检验二分类变量的比例是否等于检验值（假定的总体值）。该分"
+"析针对因变量的每个水平与所有其他水平进行二项检验，因此也适用于具有两个以上水"
+"平的变量。\n"
+"## 假设\n"
+"- 变量应为二分类尺度。\n"
+"- 观测应相互独立。"
+
+msgctxt "BinomialTestBayesian|"
+msgid ""
+"The proportion of the variable under the null hypothesis - the baseline for "
+"comparison."
+msgstr "零假设下变量的比例——用于比较的基线。"
+
+msgctxt "BinomialTestBayesian|"
+msgid ""
+"Two-sided alternative hypothesis that the proportion is not equal to test "
+"value."
+msgstr "双侧备择假设：比例不等于检验值。"
+
+msgctxt "BinomialTestBayesian|"
+msgid ""
+"One-sided alternative hypothesis that the proportion is larger than the test "
+"value."
+msgstr "单侧备择假设：比例大于检验值。"
+
+msgctxt "BinomialTestBayesian|"
+msgid ""
+"One-sided alternative hypothesis that the proportion is smaller than the "
+"test value."
+msgstr "单侧备择假设：比例小于检验值。"
+
+msgctxt "BinomialTestBayesian|"
+msgid ""
+"Sets how much prior belief you have in success. When a = b = 1, this "
+"corresponds to a uniform prior distribution."
+msgstr "设置您对成功的先验信念程度。当 a = b = 1 时，对应于均匀先验分布。"
+
+msgctxt "BinomialTestBayesian|"
+msgid ""
+"Sets how much prior belief you have in failure. When a = b = 1, this "
+"corresponds to a uniform prior distribution."
+msgstr "设置您对失败的先验信念程度。当 a = b = 1 时，对应于均匀先验分布。"
+
+msgctxt "BinomialTestBayesian|"
+msgid ""
+"Displays the prior and posterior density of the population proportion under "
+"the alternative hypothesis."
+msgstr "显示备择假设下总体比例的先验和后验密度。"
+
+msgctxt "BinomialTestBayesian|"
+msgid ""
+"Shows the Bayes factor using the chosen prior, a probability wheel showing "
+"evidence for each hypothesis, and the median with 95% credible interval of "
+"the effect size."
+msgstr ""
+"显示使用所选先验的贝叶斯因子、显示各假设证据的概率轮盘，以及效应量的中位数及"
+"其 95% 可信区间。"
+
+msgctxt "BinomialTestBayesian|"
+msgid ""
+"Displays the development of the Bayes factor as the data come in using the "
+"user-defined prior."
+msgstr "显示使用用户定义先验时贝叶斯因子随数据积累的变化过程。"
+
+msgctxt "BinomialTestBayesian|"
+msgid "Display descriptives plots."
+msgstr "显示描述统计图。"
+
+msgctxt "BinomialTestBayesian|"
+msgid ""
+"Display central credible intervals. A credible interval shows the "
+"probability that the true effect size lies within certain values. The "
+"default credible interval is set at 95%."
+msgstr ""
+"显示中心可信区间。可信区间表示真实效应量落在特定值范围内的概率。默认可信区间"
+"设为 95%。"
+
+msgctxt "ContingencyTables|"
+msgid ""
+"Contingency tables allow the user to identify how the frequencies of one "
+"categorical variable relate to another, helping to determine associations "
+"between variables."
+msgstr ""
+"列联表允许用户识别一个分类变量的频数与另一个分类变量的关系，有助于确定变量之"
+"间的关联。"
+
+msgctxt "ContingencyTables|"
+msgid "Pearson’s chi-squared test for independence."
+msgstr "Pearson 独立性卡方检验。"
+
+msgctxt "ContingencyTables|"
+msgid "Applies Yates’ correction for continuity (for 2×2 tables)."
+msgstr "应用 Yates 连续性校正（用于 2×2 表）。"
+
+msgctxt "ContingencyTables|"
+msgid ""
+"Calculates the likelihood of the data under the alternative hypothesis "
+"divided by the likelihood of the data under the null hypothesis."
+msgstr "计算备择假设下数据的似然除以零假设下数据的似然。"
+
+msgctxt "ContingencyTables|"
+msgid ""
+"An upper bound on how much more likely a p-value is under the alternative "
+"hypothesis than under the null."
+msgstr "p 值在备择假设下比在零假设下更可能出现的程度的上界。"
+
+msgctxt "ContingencyTables|"
+msgid "Displays the odds ratio for 2×2 tables (ad/bc)."
+msgstr "显示 2×2 表的优势比（ad/bc）。"
+
+msgctxt "ContingencyTables|"
+msgid "Shows the log-transformed odds ratio."
+msgstr "显示对数转换后的优势比。"
+
+msgctxt "ContingencyTables|"
+msgid ""
+"Coverage of the confidence intervals in percentages. The default value is 95."
+msgstr "置信区间的覆盖百分比。默认值为 95。"
+
+msgctxt "ContingencyTables|"
+msgid ""
+"Specify the direction of the alternative hypothesis for Fisher's exact test."
+msgstr "指定 Fisher 精确检验备择假设的方向。"
+
+msgctxt "ContingencyTables|"
+msgid ""
+"Two-sided alternative hypothesis that the proportion of group 1 is not equal "
+"to the proportion of group 2."
+msgstr "双侧备择假设：第 1 组的比例不等于第 2 组的比例。"
+
+msgctxt "ContingencyTables|"
+msgid ""
+"One-sided alternative hypothesis that the proportion of group 1 is greater "
+"than the proportion of group 2."
+msgstr "单侧备择假设：第 1 组的比例大于第 2 组的比例。"
+
+msgctxt "ContingencyTables|"
+msgid ""
+"One-sided alternative hypothesis that the proportion of group 1 is less than "
+"the proportion of group 2."
+msgstr "单侧备择假设：第 1 组的比例小于第 2 组的比例。"
+
+msgctxt "ContingencyTables|"
+msgid "Measure of association for nominal variables (based on χ²)."
+msgstr "名义变量的关联度量（基于 χ²）。"
+
+msgctxt "ContingencyTables|"
+msgid ""
+"Effect size for nominal association; Phi (2×2), Cramer’s V (larger tables)."
+msgstr "名义关联的效应量；Phi（2×2）、Cramer's V（更大的表）。"
+
+msgctxt "ContingencyTables|"
+msgid "Proportion reduction in error measure for nominal data."
+msgstr "名义数据的误差比例削减度量。"
+
+msgctxt "ContingencyTables|"
+msgid "Measure of ordinal association based on concordant/discordant pairs."
+msgstr "基于一致/不一致对的有序关联度量。"
+
+msgctxt "ContingencyTables|"
+msgid "Ordinal correlation adjusting for ties."
+msgstr "校正并列的有序相关。"
+
+msgctxt "ContingencyTables|"
+msgid "Show actual counts from the data."
+msgstr "显示数据中的实际计数。"
+
+msgctxt "ContingencyTables|"
+msgid "Show counts expected under the null hypothesis."
+msgstr "显示零假设下的期望计数。"
+
+msgctxt "ContingencyTables|"
+msgid "Computed by (observed - expected)."
+msgstr "按（观测值 - 期望值）计算。"
+
+msgctxt "ContingencyTables|"
+msgid ""
+"Standardized residuals; computed by (observed - expected) / √(expected)."
+msgstr "标准化残差；按（观测值 - 期望值）/ √(期望值) 计算。"
+
+msgctxt "ContingencyTables|"
+msgid "Adjusted Pearson"
+msgstr "校正 Pearson 残差"
+
+msgctxt "ContingencyTables|"
+msgid ""
+"Accounts for row/column totals; computed by (observed - expected) / "
+"√(expected × (1 - row marginal proportion) × (1 - column marginal "
+"proportion))."
+msgstr ""
+"考虑行/列总计；按（观测值 - 期望值）/ √(期望值 × (1 - 行边际比例) × (1 - 列边"
+"际比例)) 计算。"
+
+msgctxt "ContingencyTables|"
+msgid "Shows row-wise percentages."
+msgstr "显示行百分比。"
+
+msgctxt "ContingencyTables|"
+msgid "Shows column-wise percentages."
+msgstr "显示列百分比。"
+
+msgctxt "ContingencyTables|"
+msgid "Shows percentages of total."
+msgstr "显示占总计的百分比。"
+
+msgctxt "ContingencyTables|"
+msgid "Shows row and column totals."
+msgstr "显示行和列总计。"
+
+msgctxt "ContingencyTables|"
+msgid "Rows sorted in numerical order."
+msgstr "行按数值顺序排序。"
+
+msgctxt "ContingencyTables|"
+msgid "Rows sorted in reverse numerical order."
+msgstr "行按数值逆序排序。"
+
+msgctxt "ContingencyTables|"
+msgid "Columns sorted in numerical order."
+msgstr "列按数值顺序排序。"
+
+msgctxt "ContingencyTables|"
+msgid "Columns sorted in reverse numerical order."
+msgstr "列按数值逆序排序。"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Assumes independent Poisson-distributed counts for each cell."
+msgstr "假定每个单元的计数独立且服从泊松分布。"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Assumes all cell counts come from one multinomial distribution."
+msgstr "假定所有单元计数来自一个多项分布。"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Each row is a separate multinomial distribution; row totals are fixed."
+msgstr "每行是一个独立的多项分布；行总计固定。"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid ""
+"Each column is a separate multinomial distribution; column totals are fixed."
+msgstr "每列是一个独立的多项分布；列总计固定。"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Assumes fixed row and column totals; suitable for exact tests."
+msgstr "假定行和列总计固定；适用于精确检验。"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid ""
+"Displays the odds ratio for 2×2 tables (ad/bc) with a credible interval."
+msgstr "显示 2×2 表的优势比（ad/bc）及其可信区间。"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Range where the true log odds ratio likely falls, given the data."
+msgstr "给定数据时，真实对数优势比可能落入的范围。"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid ""
+"Two-sided alternative hypothesis that the proportion of group 1 is not equal "
+"to the proportion of group 2."
+msgstr "双侧备择假设：第 1 组的比例不等于第 2 组的比例。"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid ""
+"One-sided alternative hypothesis that the proportion of group 1 is greater "
+"than the proportion of group 2."
+msgstr "单侧备择假设：第 1 组的比例大于第 2 组的比例。"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid ""
+"One-sided alternative hypothesis that the proportion of group 1 is less than "
+"the proportion of group 2."
+msgstr "单侧备择假设：第 1 组的比例小于第 2 组的比例。"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Displays a graphical summary of the log odds ratio."
+msgstr "显示对数优势比的图形摘要。"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Controls how strongly the prior favours equal proportions."
+msgstr "控制先验偏向相等比例的强度。"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Show actual counts from the data."
+msgstr "显示数据中的实际计数。"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Show counts expected under the null hypothesis."
+msgstr "显示零假设下的期望计数。"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Shows row-wise percentages."
+msgstr "显示行百分比。"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Shows column-wise percentages."
+msgstr "显示列百分比。"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Shows percentages of total."
+msgstr "显示占总计的百分比。"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Shows row and column totals."
+msgstr "显示行和列总计。"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Rows sorted in numerical order."
+msgstr "行按数值顺序排序。"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Rows sorted in reverse numerical order."
+msgstr "行按数值逆序排序。"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Columns sorted in numerical order."
+msgstr "列按数值顺序排序。"
+
+msgctxt "ContingencyTablesBayesian|"
+msgid "Columns sorted in reverse numerical order."
+msgstr "列按数值逆序排序。"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid ""
+"Compares each model to an encompassing (broad) model that includes all "
+"others."
+msgstr ""
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Compares each model to the null (equal proportions)."
+msgstr "将每个模型与零模型（比例相等）进行比较。"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Compares each model against a specific selected model."
+msgstr "将每个模型与特定的所选模型进行比较。"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Displays a summary table of observed counts or proportions."
+msgstr "显示观测计数或比例的汇总表。"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Shows a plot of observed counts or proportions."
+msgstr "显示观测计数或比例的图。"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Displays the descriptives as counts."
+msgstr "将描述统计显示为计数。"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Displays the descriptives as a proportion."
+msgstr "将描述统计显示为比例。"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Displays the posterior distribution with credible intervals."
+msgstr "显示带可信区间的后验分布。"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid ""
+"Displays the development of the Bayes factor or posterior probability as the "
+"data come in."
+msgstr "显示贝叶斯因子或后验概率随数据积累的变化过程。"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Displays the progression of Bayes factor values."
+msgstr "显示贝叶斯因子值的演变。"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid "Displays the progression of the posterior probability."
+msgstr "显示后验概率的演变。"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid ""
+"Number of initial MCMC samples to discard before analysis begins, allowing "
+"the chain to stabilize."
+msgstr "分析开始前丢弃的初始 MCMC 样本数，以便链达到稳定。"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid ""
+"Total number of MCMC samples used for estimating the posterior after burn-in."
+msgstr "预热后用于估计后验的 MCMC 样本总数。"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid ""
+"Max number of samples used to estimate marginal likelihoods for computing "
+"Bayes factors."
+msgstr "用于估计边际似然以计算贝叶斯因子的最大样本数。"
+
+msgctxt "InformedBinomialTestBayesian|"
+msgid ""
+"Number of data points at which the Bayes factor is updated during sequential "
+"analysis."
+msgstr "序贯分析中更新贝叶斯因子的数据点数量。"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Compares each model to the null (equal proportions)."
+msgstr "将每个模型与零模型（比例相等）进行比较。"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid ""
+"Compares each model to an encompassing (broad) model that includes all "
+"others."
+msgstr ""
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Compares each model against a specific selected model."
+msgstr "将每个模型与特定的所选模型进行比较。"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Displays a summary table of observed counts or proportions."
+msgstr "显示观测计数或比例的汇总表。"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Shows a plot of observed counts or proportions."
+msgstr "显示观测计数或比例的图。"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Displays the descriptives as counts."
+msgstr "将描述统计显示为计数。"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Displays the descriptives as a proportion."
+msgstr "将描述统计显示为比例。"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Displays the posterior distribution with credible intervals."
+msgstr "显示带可信区间的后验分布。"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid ""
+"Displays the development of the Bayes factor or posterior probability as the "
+"data come in."
+msgstr "显示贝叶斯因子或后验概率随数据积累的变化过程。"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Displays the progression of Bayes factor values."
+msgstr "显示贝叶斯因子值的演变。"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid "Displays the progression of the posterior probability."
+msgstr "显示后验概率的演变。"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid ""
+"Number of initial MCMC samples to discard before analysis begins, allowing "
+"the chain to stabilize."
+msgstr "分析开始前丢弃的初始 MCMC 样本数，以便链达到稳定。"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid ""
+"Total number of MCMC samples used for estimating the posterior after burn-in."
+msgstr "预热后用于估计后验的 MCMC 样本总数。"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid ""
+"Max number of samples used to estimate marginal likelihoods for computing "
+"Bayes factors."
+msgstr "用于估计边际似然以计算贝叶斯因子的最大样本数。"
+
+msgctxt "InformedMultinomialTestBayesian|"
+msgid ""
+"Number of data points at which the Bayes factor is updated during sequential "
+"analysis."
+msgstr "序贯分析中更新贝叶斯因子的数据点数量。"
+
+msgctxt "MultinomialTest|"
+msgid ""
+"The multinomial test allows the user to test whether an observed "
+"distribution of cell counts corresponds to an expected distribution.\n"
+"## Assumptions\n"
+"- The variable of interest should be categorical."
+msgstr ""
+"多项检验允许用户检验观测到的单元计数分布是否对应于期望分布。\n"
+"## 假设\n"
+"- 感兴趣的变量应为分类变量。"
+
+msgctxt "MultinomialTest|"
+msgid "**Input**"
+msgstr "**输入**"
+
+msgctxt "MultinomialTest|"
+msgid "The categorical variable we are interested in."
+msgstr "我们感兴趣的分类变量。"
+
+msgctxt "MultinomialTest|"
+msgid "The variable that contains the count data."
+msgstr "包含计数数据的变量。"
+
+msgctxt "MultinomialTest|"
+msgid ""
+"If the data includes a variable representing expected cell counts, enter it "
+"here; its values define the null hypothesis."
+msgstr "如果数据包含表示期望单元计数的变量，请在此输入；其值定义零假设。"
+
+msgctxt "MultinomialTest|"
+msgid ""
+"Checks if observed counts across categories are uniformly distributed. It "
+"compares observed counts to what we'd expect by chance using a chi-squared "
+"test. A significant difference suggests the categories aren't equally likely."
+msgstr ""
+"检验各观测计数在类别间是否均匀分布。它使用卡方检验将观测计数与随机情况下的期"
+"望计数进行比较。显著差异表明各类别的可能性不相等。"
+
+msgctxt "MultinomialTest|"
+msgid ""
+"Checks if observed counts match a specific expected distribution. By "
+"default, it tests for a uniform distribution, but you can set your own "
+"expectations. A significant difference suggests the actual distribution "
+"doesn’t fit the expected one."
+msgstr ""
+"检验观测计数是否符合特定的期望分布。默认检验均匀分布，但您可以设置自己的期"
+"望。显著差异表明实际分布与期望分布不符。"
+
+msgctxt "MultinomialTest|"
+msgid ""
+"Displays the descriptives of the observed and expected counts as well as the "
+"confidence intervals of the observed values."
+msgstr "显示观测计数和期望计数的描述统计，以及观测值的置信区间。"
+
+msgctxt "MultinomialTest|"
+msgid ""
+"Coverage of the confidence intervals in percentages. The default value is 95."
+msgstr "置信区间的覆盖百分比。默认值为 95。"
+
+msgctxt "MultinomialTest|"
+msgid ""
+"An upper bound on how much more likely a p-value is under the alternative "
+"hypothesis than under the null."
+msgstr "p 值在备择假设下比在零假设下更可能出现的程度的上界。"
+
+msgctxt "MultinomialTest|"
+msgid "Displays the descriptives as counts."
+msgstr "将描述统计显示为计数。"
+
+msgctxt "MultinomialTest|"
+msgid "Displays the descriptives as a proportion."
+msgstr "将描述统计显示为比例。"
+
+msgctxt "MultinomialTest|"
+msgid ""
+"Plots the frequencies and the confidence intervals of the observed counts."
+msgstr "绘制观测计数的频数和置信区间。"
+
+msgctxt "MultinomialTestBayesian|"
+msgid ""
+"The Bayesian multinomial test allows the user to test whether an observed "
+"distribution of cell counts corresponds to an expected distribution.\n"
+"## Assumptions\n"
+"- The variable of interest should be categorical."
+msgstr ""
+"贝叶斯多项检验允许用户检验观测到的单元计数分布是否对应于期望分布。\n"
+"## 假设\n"
+"- 感兴趣的变量应为分类变量。"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "**Input**"
+msgstr "**输入**"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "The categorical variable we are interested in."
+msgstr "我们感兴趣的分类变量。"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "The variable that contains the count data."
+msgstr "包含计数数据的变量。"
+
+msgctxt "MultinomialTestBayesian|"
+msgid ""
+"If the data includes a variable representing expected cell counts, enter it "
+"here; its values define the null hypothesis."
+msgstr "如果数据包含表示期望单元计数的变量，请在此输入；其值定义零假设。"
+
+msgctxt "MultinomialTestBayesian|"
+msgid ""
+"Checks if observed counts across categories are uniformly distributed (the "
+"null hypothesis). A significant difference suggests the categories aren't "
+"equally likely."
+msgstr ""
+"检验各类别的观测计数是否均匀分布（零假设）。显著差异表明各类别的可能性不相"
+"等。"
+
+msgctxt "MultinomialTestBayesian|"
+msgid ""
+"Checks if observed counts match a specific expected distribution (the null "
+"hypothesis). By default, it tests for a uniform distribution, but you can "
+"set your own expectations. A significant difference suggests the actual "
+"distribution doesn’t fit the expected one."
+msgstr ""
+"检验观测计数是否符合特定的期望分布（零假设）。默认检验均匀分布，但您可以设置"
+"自己的期望。显著差异表明实际分布与期望分布不符。"
+
+msgctxt "MultinomialTestBayesian|"
+msgid ""
+"Displays a table containing the categories of interest, the observed values "
+"and the expected values under the specified hypotheses."
+msgstr "显示包含感兴趣类别、观测值以及指定假设下期望值的表格。"
+
+msgctxt "MultinomialTestBayesian|"
+msgid ""
+"Display central credible intervals. A credible interval shows the "
+"probability that the true effect size lies within certain values. The "
+"default credible interval is set at 95%."
+msgstr ""
+"显示中心可信区间。可信区间表示真实效应量落在特定值范围内的概率。默认可信区间"
+"设为 95%。"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "Displays the descriptives as counts."
+msgstr "将描述统计显示为计数。"
+
+msgctxt "MultinomialTestBayesian|"
+msgid "Displays the descriptives as a proportion."
+msgstr "将描述统计显示为比例。"
+
+msgctxt "MultinomialTestBayesian|"
+msgid ""
+"Displays the frequency of the reported counts and the corresponding credible "
+"intervals for every level of the variable of interest."
+msgstr "显示感兴趣变量每个水平的报告计数频数及相应的可信区间。"
+
+msgctxt "MultinomialTestBayesian|"
+msgid ""
+"A credible interval shows the probability that the true effect size lies "
+"within certain values. The default credible interval is set at 95%."
+msgstr "可信区间表示真实效应量落在特定值范围内的概率。默认可信区间设为 95%。"
+
+msgctxt "MultinomialTestBayesian|"
+msgid ""
+"Option to adjust the prior distribution for the vector of cell probabilities."
+msgstr "用于调整单元概率向量先验分布的选项。"
+
+msgctxt "RegressionLogLinear|"
+msgid ""
+"Log-linear regression models the logarithm of the dependent variable as a "
+"linear combination of independent variables. It is useful for handling "
+"skewed data and multiplicative relationships."
+msgstr ""
+"对数线性回归将因变量的对数建模为自变量的线性组合。它适用于处理偏态数据和乘法"
+"关系。"
+
+msgctxt "RegressionLogLinear|"
+msgid ""
+"Displays estimates of the regression coefficients along with their standard "
+"errors, Z-values, and associated p-values."
+msgstr "显示回归系数的估计值及其标准误、Z 值和相应的 p 值。"
+
+msgctxt "RegressionLogLinear|"
+msgid ""
+"Coverage of the confidence intervals in percentages. The default value is 95."
+msgstr "置信区间的覆盖百分比。默认值为 95。"
+
+msgctxt "RegressionLogLinear|"
+msgid ""
+"An upper bound on how much more likely a p-value is under the alternative "
+"hypothesis than under the null."
+msgstr "p 值在备择假设下比在零假设下更可能出现的程度的上界。"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Specifies the shape of the prior distribution on the effect size."
+msgstr "指定效应量先验分布的形状。"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Controls how spread out the prior is; larger = more uncertainty."
+msgstr "控制先验的分散程度；值越大表示不确定性越高。"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Shows the top N models ranked by posterior probability."
+msgstr "显示按后验概率排序的前 N 个模型。"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Only models with posterior probability above this threshold are shown."
+msgstr "仅显示后验概率高于此阈值的模型。"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Displays estimated regression coefficients for included terms."
+msgstr "显示纳入项的估计回归系数。"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Adds a credible interval for each coefficient estimate."
+msgstr "为每个系数估计添加可信区间。"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Displays statistics for a specific model index."
+msgstr "显示特定模型索引的统计量。"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Shows credible intervals for the selected submodel's coefficients."
+msgstr "显示所选子模型系数的可信区间。"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Automatically chooses the number of samples for estimation."
+msgstr "自动选择用于估计的样本数。"
+
+msgctxt "RegressionLogLinearBayesian|"
+msgid "Allows you to set the number of posterior samples manually."
+msgstr "允许您手动设置后验样本数。"
+
+msgctxt "ContingencyTables|"
+msgid "McNemar's χ² test"
+msgstr "McNemar χ² 检验"
+
+msgctxt "ContingencyTables|"
+msgid "Tests equality of two marginal proportions in paired nominal data."
+msgstr "检验配对名义数据中两个边际比例是否相等。"
+
+msgctxt "ContingencyTables|"
+msgid "McNemar's χ² continuity correction"
+msgstr "McNemar χ² 连续性校正"
+
+msgctxt "ContingencyTables|"
+msgid ""
+"Corrects for error introduced when approximating a discrete distribution "
+"with a continuous one in McNemar's test."
+msgstr "校正 McNemar 检验中用连续分布近似离散分布时引入的误差。"
+
+msgctxt "BinomialTest|"
+msgid ""
+"Coverage of the confidence intervals in percentages. The default value is "
+"95. The interval is the Clopper-Pearson interval from stats::binom.test. For "
+"two-sided tests, the p-value uses the minimum-likelihood method (summing the "
+"probabilities of all outcomes that are no more likely than the observed "
+"one), whereas the interval places equal probability in each tail. Because "
+"the interval does not invert the same test, the p-value and the interval can "
+"occasionally disagree about whether the test value is plausible. This can "
+"only happen for two-sided tests with a test value other than 0.5, where the "
+"binomial distribution is asymmetric."
+msgstr ""
