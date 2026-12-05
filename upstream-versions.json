@@ -1,0 +1,37 @@
+{
+  "importedOn": "2026-12-05",
+  "method": "git subtree --squash",
+  "compatibility": "Imported local clone HEADs; build/runtime compatibility not yet validated.",
+  "modules": [
+    {
+      "name": "jaspDescriptives",
+      "path": "module-sources/jaspDescriptives",
+      "upstream": "https://github.com/jasp-stats/jaspDescriptives.git",
+      "commit": "10fd637572a2c60268425a15859cd901981168b6"
+    },
+    {
+      "name": "jaspTTests",
+      "path": "module-sources/jaspTTests",
+      "upstream": "https://github.com/jasp-stats/jaspTTests.git",
+      "commit": "3b6d13da3d5c95f9548716097c81f92398db622b"
+    },
+    {
+      "name": "jaspRegression",
+      "path": "module-sources/jaspRegression",
+      "upstream": "https://github.com/jasp-stats/jaspRegression.git",
+      "commit": "763ca3f302f83aa0dc4349ef22c3cb18fb11c026"
+    },
+    {
+      "name": "jaspAnova",
+      "path": "module-sources/jaspAnova",
+      "upstream": "https://github.com/jasp-stats/jaspAnova.git",
+      "commit": "3f40d73b4c4ff7f313fcf39cafa31d8a8a7b2c5c"
+    },
+    {
+      "name": "jaspFrequencies",
+      "path": "module-sources/jaspFrequencies",
+      "upstream": "https://github.com/jasp-stats/jaspFrequencies.git",
+      "commit": "b1f92ef010b55195cb3e4c508163b689fc146d46"
+    }
+  ]
+}

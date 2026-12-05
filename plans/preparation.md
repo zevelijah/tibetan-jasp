@@ -8,7 +8,7 @@ CSV import, data editing, and saving/reopening `.jasp` projects already have imp
 
 ## Module acquisition list
 
-Checked against upstream GitHub sources on 2026-12-05. All five modules are already in `Modules/modules-settings.json` under `common`, but their source trees are absent here. An installed JASP can obtain them as bundles; absence of local source does not mean the feature is absent upstream.
+Checked against upstream GitHub sources on 2026-12-05. All five modules are already in `Modules/modules-settings.json` under `common`, and their source trees are now imported under `module-sources/` (see `upstream-versions.json`). An installed JASP can obtain them as bundles; absence of local source does not mean the feature is absent upstream.
 
 | Step-one feature | Repository to acquire | Upstream evidence |
 | --- | --- | --- |
@@ -26,7 +26,7 @@ Use Git subtrees if the module files should be ordinary tracked files in the par
 
 Use a case-distinct path such as `module-sources/`, rather than `modules/` alongside the existing `Modules/`: those two names collide on typical macOS and Windows filesystems.
 
-`git subtree` is not currently available in this environment. Once installed, import each repository using this pattern, replacing the revision placeholder with an actual compatible commit:
+`git subtree` is installed at `~/.local/bin/git-subtree`, from Git v2.56.1. All five local clones have been imported with `--squash` at their current HEAD revisions. The imported file trees were verified against the originals. For additional imports, use this pattern, replacing the revision placeholder with an actual compatible commit:
 
 ```bash
 git subtree add --prefix=module-sources/jaspDescriptives https://github.com/jasp-stats/jaspDescriptives.git <compatible-commit> --squash
@@ -38,7 +38,7 @@ Later, import a reviewed upstream revision:
 git subtree pull --prefix=module-sources/jaspDescriptives https://github.com/jasp-stats/jaspDescriptives.git <new-compatible-commit> --squash
 ```
 
-Repeat for the other four repositories. Record imported revisions and retain licenses. No imports or clones have been performed as part of this preparation.
+Repeat for the other four repositories. Record imported revisions and retain licenses. All five imports are complete; the original sibling clones were left unchanged. Build/runtime compatibility remains to be validated.
 
 If separate clones are preferable for initial inspection, clone into an external modules tree first; import into the monorepo later with subtrees. Git submodules are another option, but keep separate repository histories and require recursive cloning rather than storing all module source directly in the parent.
 
