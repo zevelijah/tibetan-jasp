@@ -1,0 +1,44 @@
+Package: jaspRegression
+Type: Package
+Title: Regression Module for JASP
+Version: 0.96.5
+Date: 2022-10-05
+Author: JASP Team
+Website: jasp-stats.org
+Maintainer: JASP Team <info@jasp-stats.org>
+Description: Evaluate the association between variables
+License: GPL (>= 2)
+Encoding: UTF-8
+Imports:
+  BAS,
+  boot,
+  bstats,
+  combinat,
+  emmeans,
+  ggplot2,
+  ggrepel,
+  jaspAnova,
+  jaspBase,
+  jaspDescriptives,
+  jaspGraphs,
+  jaspTTests,
+  lmtest,
+  logistf,
+  MASS,
+  matrixStats,
+  mdscore,
+  ppcor,
+  purrr,
+  Rcpp,
+  statmod,
+  VGAM
+Remotes:
+  AlexanderLyNL/bstats,
+  jasp-stats/jaspAnova,
+  jasp-stats/jaspBase,
+  jasp-stats/jaspDescriptives,
+  jasp-stats/jaspGraphs,
+  jasp-stats/jaspTTests,
+  vandenman/jaspTools
+LinkingTo:
+  Rcpp
