@@ -1,0 +1,27 @@
+Package: jaspFrequencies
+Type: Package
+Title: Frequencies Module for JASP
+Version: 0.96.5
+Date: 2026-03-19
+Author: JASP Team
+Website: jasp-stats.org
+Maintainer: JASP Team <info@jasp-stats.org>
+Description: Analyses for count data
+License: GPL (>= 2)
+Encoding: UTF-8
+Imports:
+  abtest (>= 0.2.1),
+  BayesFactor,
+  bridgesampling,
+  conting,
+  multibridge,
+  ggplot2,
+  jaspBase,
+  jaspGraphs,
+  plyr,
+  stringr,
+  vcd
+Remotes:
+  jasp-stats/jaspBase,
+  jasp-stats/jaspGraphs,
+  vandenman/conting
