@@ -1,0 +1,40 @@
+Package: jaspAnova
+Type: Package
+Title: ANOVA Module for JASP
+Version: 0.96.9
+Date: 2026-11-19
+Author: JASP Team
+Website: jasp-stats.org
+Maintainer: JASP Team <info@jasp-stats.org>
+Description: Evaluate the difference between multiple means
+License: GPL (>= 2)
+Encoding: UTF-8
+Imports:
+  afex,
+  BayesFactor,
+  boot,
+  car,
+  colorspace,
+  emmeans (>= 1.7.4),
+  effectsize,
+  ggplot2,
+  jaspBase,
+  jaspDescriptives,
+  jaspGraphs,
+  jaspTTests,
+  KernSmooth,
+  matrixStats,
+  multcomp,
+  multcompView,
+  mvShapiroTest,
+  onewaytests,
+  plyr,
+  stringi,
+  stringr,
+  restriktor
+Remotes:
+  jasp-stats/jaspBase,
+  jasp-stats/jaspDescriptives,
+  jasp-stats/jaspGraphs,
+  jasp-stats/jaspTTests
+RoxygenNote: 7.3.2
