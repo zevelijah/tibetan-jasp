@@ -1,0 +1,1584 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: R 3.6.1\n"
+"Report-Msgid-Bugs-To: github.com/jasp-stats/jasp-issues/issues\n"
+"POT-Creation-Date: 2026-10-10 02:57\n"
+"PO-Revision-Date: 2026-10-14 02:51+0000\n"
+"Last-Translator: Johannes Keyser <jokeyser@users.noreply.hosted.weblate.org>"
+"\n"
+"Language-Team: German <https://hosted.weblate.org/projects/jasp/"
+"jaspregression-r/de/>\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n==0 ? 0 : n==1 ? 0 : 1;\n"
+"X-Generator: Weblate 2026.11.dev0\n"
+
+msgid ""
+"For all tests, the alternative hypothesis specifies that the %s is positive."
+msgstr ""
+"Für alle Tests gibt die Alternativhypothese an, dass der %s positiv ist."
+
+msgid ""
+"For all tests, the alternative hypothesis specifies that the %s is negative."
+msgstr ""
+"Für alle Tests gibt die Alternativhypothese an, dass der %s negativ ist."
+
+msgid "Scatterplot"
+msgstr "Streudiagramm"
+
+msgid "Prior and Posterior"
+msgstr "Prior und Posterior"
+
+msgid "Bayes Factor Robustness Check"
+msgstr "Bayesfaktor-Robustheitsprüfung"
+
+msgid "Sequential Analysis"
+msgstr "Sequenzielle Analyse"
+
+msgid "Bayesian Pearson Correlations"
+msgstr "Bayessche Pearson-Korrelationen"
+
+msgid "Bayesian Kendall's Tau Correlations"
+msgstr "Bayessche Kendalls-Tau-Korrelationen"
+
+msgid "Bayesian Spearman Correlations"
+msgstr "Bayessche Spearman-Korrelationen"
+
+msgid "Bayesian Correlation Table"
+msgstr "Bayessche Korrelationstabelle"
+
+msgid "Pearson Correlations"
+msgstr "Pearson-Korrelationen"
+
+msgid "Kendall's Tau Correlations"
+msgstr "Kendalls-Tau-Korrelationen"
+
+msgid "Spearman Correlations"
+msgstr "Spearman-Korrelationen"
+
+msgid "Correlation Table"
+msgstr "Korrelationstabelle"
+
+msgid "Pearson's r"
+msgstr "Pearsons r"
+
+msgid "Spearman's rho"
+msgstr "Spearmans Rho"
+
+msgid "Kendall's tau B"
+msgstr "Kendalls Tau B"
+
+msgid "Pearson"
+msgstr "Pearson"
+
+msgid "Spearman"
+msgstr "Spearman"
+
+msgid "Kendall"
+msgstr "Kendall"
+
+msgid "Density"
+msgstr "Dichte"
+
+msgid "Plotting not possible: Number of observations is < 3"
+msgstr "Abbilden nicht möglich: Anzahl Beobachtungen ist < 3"
+
+msgid "Plotting not possible: Infinite value(s)"
+msgstr "Abbilden nicht möglich: Unendliche(r) Wert(e)"
+
+msgid "rho"
+msgstr "Rho"
+
+msgid "tau"
+msgstr "Tau"
+
+msgid "rho[s]"
+msgstr "Rho[s]"
+
+msgid "Pearson's"
+msgstr "Pearsons"
+
+msgid "Spearman's"
+msgstr "Spearmans"
+
+msgid "Kendall's"
+msgstr "Kendalls"
+
+msgid "Kendall's tau"
+msgstr "Kendalls Tau"
+
+msgid "n"
+msgstr "n"
+
+msgid "Upper %s%% CI"
+msgstr "Obergrenze %s%%-KI"
+
+msgid "Lower %s%% CI"
+msgstr "Untergrenze %s%%-KI"
+
+msgid "Ranks of %s"
+msgstr "Rang von %s"
+
+msgid ""
+"The full model could not be fitted to the data, with the following error "
+"message: '%s'"
+msgstr ""
+"Das vollständige Modell konnte nicht an die Daten angepasst werden, mit "
+"folgender Fehlermeldung: '%s'"
+
+msgid ""
+"The null model could not be fitted to the data, with the following error "
+"message: '%s'"
+msgstr ""
+"Das Nullmodell konnte nicht an die Daten angepasst werden, mit folgender "
+"Fehlermeldung: '%s'"
+
+msgid ""
+"Could not find valid starting values. Check feasibility of the model to fit "
+"the data."
+msgstr ""
+"Es konnten keine gültigen Startwerte gefunden werden. Überprüfen Sie die "
+"Umsetzbarkeit des Modells, die Daten anzupassen."
+
+msgid "Plotting is not possible: %s"
+msgstr "Abbilden ist nicht möglich: %s"
+
+msgid "Q-Q Plots"
+msgstr "Q-Q-Diagramme"
+
+msgid "Q-Q plot: Standardized %1s residuals"
+msgstr "Q-Q-Diagramm: Standardisierte %1s Residuen"
+
+msgid "There are no predictors to test for multicollinearity"
+msgstr "Es gibt keine Prädiktoren um auf Multikollinearität zu testen"
+
+msgid "P-values correspond to test of null hypothesis against %s."
+msgstr "P-Werte entsprechen dem Test der Nullhypothese gegen %s."
+
+msgid "Results are averaged over the levels of: %s."
+msgstr "Ergebnisse sind gemittelt über die Stufen von: %s."
+
+msgid "P-values are not adjusted."
+msgstr "P-Werte sind nicht korrigiert."
+
+msgid "Holm"
+msgstr "Holm"
+
+msgid "Homel"
+msgstr "Homel"
+
+msgid "Hochberg"
+msgstr "Hochberg"
+
+msgid "Multivariate-t"
+msgstr "Multivariat-t"
+
+msgid "Tukey"
+msgstr "Tukey"
+
+msgid "Benjamini-Hochberg"
+msgstr "Benjamini-Hochberg"
+
+msgid "Benjamini-Yekutieli"
+msgstr "Benjamini-Yekutieli"
+
+msgid "Scheffé"
+msgstr "Scheffé"
+
+msgid "Sidak"
+msgstr "Sidak"
+
+msgid "Dunnett"
+msgstr "Dunnett"
+
+msgid "Bonferroni"
+msgstr "Bonferroni"
+
+msgid "P-values are adjusted using %s adjustment."
+msgstr "P-Werte sind korrigiert mit %s-Korrektur."
+
+msgid "Predicted"
+msgstr "Vorhergesagt"
+
+msgid "(Intercept)"
+msgstr "(Konstante)"
+
+msgid "Influential Cases"
+msgstr "Einflussreiche Fälle"
+
+msgid "Std. Residual"
+msgstr "Std. Residuum"
+
+msgid "Predicted Value"
+msgstr "Vorhergesagter Wert"
+
+msgid "Residual"
+msgstr "Residuum"
+
+msgid "DFBETAS_%1s"
+msgstr "DFBETAS_%1s"
+
+msgid "DFBETAS:Intercept"
+msgstr "DFBETAS:Konstante"
+
+msgid "DFBETAS:%1s"
+msgstr "DFBETAS:%1s"
+
+msgid "Mahalanobis distance cannot be computed for the intercept only model."
+msgstr ""
+"Mahalanobis-Distanz kann nicht für das Nur-Konstanten-Modell berechnet "
+"werden."
+
+msgid "No influential cases found."
+msgstr "Keine einflussreichen Fälle gefunden."
+
+msgid ""
+"Potentially influential case, according to the selected influence measure."
+msgstr ""
+"Möglicherweise einflussreicher Fall, nach dem ausgewählten Einflussmaß."
+
+msgid ""
+"Influence measures could not be computed for some cases due to extreme "
+"values, try another measure."
+msgstr ""
+"Einflussmaße konnten für einige Fälle aufgrund extremer Werte nicht "
+"berechnet werden, versuchen Sie ein anderes Maß."
+
+msgid "VS-MPR%s"
+msgstr "VS-MPQ%s"
+
+msgid ""
+"Vovk-Sellke Maximum <em>p</em>-Ratio: Based on the <em>p</em>-value,\n"
+"  the maximum possible odds in favor of H%1$s over H%2$s equals\n"
+"  1/(-e <em>p</em> log(<em>p</em>)) for <em>p</em> %3$s .37\n"
+"  (Sellke, Bayarri, & Berger, 2001)."
+msgstr ""
+"Vovk-Sellke-Maximum-<em>p</em>-Quotient: Basierend auf dem <em>p</em>-Wert\n"
+"  ist der maximalen Quotient zugungsten der H%1$s relativ zur H%2$s gegeben "
+"durch \n"
+"  1/(-e <em>p</em> log(<em>p</em>)) für <em>p</em> %3$s .37\n"
+"  (Sellke, Bayarri, & Berger, 2001)."
+
+msgid "Computing Durbin-Watson Statistics"
+msgstr "Berechnung Durbin-Watson-Statistiken"
+
+msgid "Kendall's Tau"
+msgstr "Kendalls Tau"
+
+msgid "Partial Correlation Table"
+msgstr "Tabelle Partialkorrelation"
+
+msgid "%s Correlations"
+msgstr "%s Korrelationen"
+
+msgid "%s Partial Correlations"
+msgstr "%s Partialkorrelationen"
+
+msgid "All tests one-tailed, for positive correlation."
+msgstr "Alle Tests einseitig, für positive Korrelation."
+
+msgid ", one-tailed"
+msgstr ", einseitig"
+
+msgid "All tests one-tailed, for negative correlation."
+msgstr "Alle Tests einseitig, für negative Korrelation."
+
+msgid "p < .05, ** p < .01, *** p < .001%s"
+msgstr "p < .05, ** p < .01, *** p < .001%s"
+
+msgid "Conditioned on variables: %s."
+msgstr "Kontrolliert durch die Variablen: %s."
+
+msgid ""
+"Standard error of effect size (Fisher's z) is currently unavailable for non-"
+"parametric partial correlations."
+msgstr ""
+"Der Standardfehler der Effektstärke (Fishers z) ist derzeit für nicht-"
+"parametrische Partialkorrelationen nicht verfügbar."
+
+msgid ""
+"Analytic confidence intervals for partial correlations are not yet "
+"available, but can be obtained using bootstrapping instead."
+msgstr ""
+"Analytische Konfidenzintervalle für Partialkorrelationen sind noch nicht "
+"verfügbar, können aber stattdessen durch Bootstrapping ermittelt werden."
+
+msgid "Confidence intervals based on %i bootstrap replicates."
+msgstr "Konfidenzintervalle basierend auf %i Bootstrap-Wiederholungen."
+
+msgid "p"
+msgstr "p"
+
+msgid "VS-MPR"
+msgstr "VS-MPV"
+
+msgid "Effect size (Fisher's z)"
+msgstr "Effektstärke (Fishers z)"
+
+msgid "SE Effect size"
+msgstr "SE Effektstärke"
+
+msgid "Covariance"
+msgstr "Kovarianz"
+
+msgid "r"
+msgstr "r"
+
+msgid "tau B"
+msgstr "Tau B"
+
+msgid "Variable"
+msgstr "Variable"
+
+msgid "Kendall's Tau B"
+msgstr "Kendalls Tau B"
+
+msgid "p-value"
+msgstr "p-Wert"
+
+msgid "Number of observations is < %s."
+msgstr "Anzahl der Beobachtungen ist < %s."
+
+msgid "Bootstrapping"
+msgstr "Bootstrapping"
+
+msgid ""
+"Partial correlation cannot be computed: covariance matrix is computationally "
+"singular."
+msgstr ""
+"Partielle Korrelation kann nicht berechnet werden: die Kovarianzmatrix ist "
+"rechnerisch singulär."
+
+msgid "Assumption checks"
+msgstr "Annahmeprüfungen"
+
+msgid "Shapiro-Wilk Test for Multivariate Normality"
+msgstr "Shapiro-Wilk-Test auf multivariate Normalverteilung"
+
+msgid "Shapiro-Wilk"
+msgstr "Shapiro-Wilk"
+
+msgid "Variables"
+msgstr "Variablen"
+
+msgid "Shapiro-Wilk Test for Bivariate Normality"
+msgstr "Shapiro-Wilk-Test auf bivariate Normalverteilung"
+
+msgid "Scatter Plots"
+msgstr "Streudiagramme"
+
+msgid "Correlation plot"
+msgstr "Streudiagramm"
+
+msgid "Correlation undefined: %s"
+msgstr "Korrelation undefiniert: %s"
+
+msgid "%1$s%% CI: [%2$s, %3$s]"
+msgstr "%1$s%% GI: [%2$s, %3$s]"
+
+msgid ""
+"Plotting not possible:\n"
+" Number of observations is < 3"
+msgstr ""
+"Abbilden nicht möglich: \n"
+" Anzahl der Beobachtungen ist < 3"
+
+msgid ""
+"Plotting not possible:\n"
+" Number of observations is < 2"
+msgstr ""
+"Abbilden nicht möglich: \n"
+" Anzahl der Beobachtungen ist < 2"
+
+msgid "Plotting not possible: %s"
+msgstr "Abbilden nicht möglich: %s"
+
+msgid "Partial Pearson's r"
+msgstr "Partielles Pearsons r"
+
+msgid "Partial Spearman's rho"
+msgstr "Partielles Spearmans Rho"
+
+msgid "Partial Kendall's tau B"
+msgstr "Partielles Kendalls Tau B"
+
+msgid "%s heatmap"
+msgstr "%s Heatmap"
+
+msgid "Heatmaps"
+msgstr "Heatmaps"
+
+msgid "%1$d%% CI: [%2$d, %3$d]"
+msgstr "%1$d%% KI: [%2$d, %3$d]"
+
+msgid ""
+"Vovk-Sellke Maximum <em>p</em>-Ratio: Based on the <em>p</em>-value, the "
+"maximum possible odds in favor of H%1$s over H%2$s equals 1/(-e <em>p</em> "
+"log(<em>p</em>)) for <em>p</em> %3$s .37 (Sellke, Bayarri, & Berger, 2001)."
+msgstr ""
+"Vovk-Sellke-Maximum-<em>p</em>-Quotient: Basierend auf dem <em>p</em>-Wert "
+"ist der maximale Quotient zugunsten der H%1$s relativ zur H%2$s gegeben "
+"durch 1/(-e <em>p</em> log(<em>p</em>)) für <em>p</em> %3$s .37 (Sellke, "
+"Bayarri, & Berger, 2001)."
+
+msgid ""
+"Effect size (Fisher's z): For large correlation coeffiecients (> 0.9) and "
+"small sample sizes (< 10), approximation by Fisher's z transformation "
+"becomes less accurate"
+msgstr ""
+"Effektstärke (Fishers z): Bei großen Korrelationskoeffizienten (> 0,9) und "
+"kleinen Stichprobengrößen (< 10) wird die Annäherung durch Fishers z-"
+"Transformation weniger genau"
+
+msgid ""
+"Sellke, T., Bayarri, M. J., & Berger, J. O. (2001). Calibration of p Values "
+"for Testing Precise Null Hypotheses. The American Statistician, 55(1), p. "
+"62-71."
+msgstr ""
+"Sellke, T., Bayarri, M. J., & Berger, J. O. (2001). Calibration of p Values "
+"for Testing Precise Null Hypotheses. The American Statistician, 55(1), p. "
+"62-71."
+
+msgid "Posterior is too peaked"
+msgstr "Posterior ist zu spitz"
+
+msgid "Bayesian Correlation Matrix Plot"
+msgstr "Diagramm Bayessche Korrelationsmatrix"
+
+msgid "Could not compute the posteriors"
+msgstr "Konnte die Posterior nicht berechnen"
+
+msgid "Prior"
+msgstr "Prior"
+
+msgid "Posterior"
+msgstr "Posterior"
+
+msgid "%s%% CI:"
+msgstr "%s%% GI:"
+
+msgid "Bayesian Correlation Pairwise Plots"
+msgstr "Bayessche Korrelation Paarweise Diagramme"
+
+msgid "max %s"
+msgstr "max %s"
+
+msgid "%1$s at kappa==%2$s"
+msgstr "%1$s bei kappa==%2$s"
+
+msgid "user prior"
+msgstr "benutzerdefinierter Prior"
+
+msgid "Stretched beta prior width"
+msgstr "Breite des gestreckten Beta-Priors"
+
+msgid "Linearity Test"
+msgstr "Linearitäts-Test"
+
+msgid "Pair"
+msgstr "Paar"
+
+msgid ""
+"For each pair A - B, tests if A is better predicted as a linear function of "
+"B, i.e., l := A ~ 1 + B, or a quadratic function of B, i.e., q := A ~ 1 + B "
+"+ B^2.\n"
+"    Uses the default settings for Bayesian regression, i.e., a JZS-prior "
+"with alpha set to 0.354 and for the model prior a beta binomial distribution "
+"with alpha = 1 and beta = 1. Note that since only two models are considered "
+"the model prior is equivalent to a uniform model prior."
+msgstr ""
+"Für jedes Paar A - B wird getestet, ob A besser als lineare Funktion von B, "
+"d.h. l := A ~ 1 + B, oder als quadratische Funktion von B, d.h. q := A ~ 1 + "
+"B + B^2 vorhergesagt wird.\n"
+"Verwendet die Standardeinstellungen für Bayesssche Regression, d.h. einen "
+"JZS-Prior mit Alpha gesetzt auf 0,354 und für den Modell-Prior eine Beta-"
+"Binomiale Verteilung mit Alpha = 1 und Beta = 1. Beachten Sie, dass weil nur "
+"zwei Modelle betrachtet werden, der Modell-Prior einer Gleichverteilung "
+"entspricht."
+
+msgid ""
+"Evidence shown in favor of a linear model (l) against a quadratic model (q)."
+msgstr ""
+"Evidenz zugunsten eines linearen Modells (l) gegenüber einem quadratischen "
+"Modell (q)."
+
+msgid ""
+"Evidence shown in favor of a quadratic model (q) against a linear model (l)."
+msgstr ""
+"Evidenz zugunsten eines quadratischen Modells (q) gegenüber einem linearen "
+"Modell (l)."
+
+msgid ""
+"The Bernoulli family requires the dependent variable to be a factor with 2 "
+"levels."
+msgstr ""
+"Bei der Bernoulli-Familie muss die abhängige Variable ein Faktor mit 2 "
+"Stufen sein."
+
+msgid ""
+"The Binomial family requires the weights variable (i.e. total number of "
+"trials) to be non-zero."
+msgstr ""
+"Die Binomial-Familie erfordert, dass die Gewichtungsvariable (d. h. die "
+"Gesamtzahl der Versuche) nicht Null sein darf."
+
+msgid ""
+"The Binomial family requires the dependent variable (i.e. proportion of "
+"successes) to be between 0 and 1 (inclusive)."
+msgstr ""
+"Bei der Binomial-Familie muss die abhängige Variable (d. h. der Anteil der "
+"Erfolge) zwischen 0 und 1 (einschließlich) liegen."
+
+msgid ""
+"The Binomial family requires the weights variable (i.e. total number of "
+"trials) to be an integer."
+msgstr ""
+"Bei der Binomial-Familie muss die Gewichtungsvariable (d. h. die Gesamtzahl "
+"der Versuche) eine ganze Zahl sein."
+
+msgid ""
+"The Gamma family and the Inverse Gaussian family require the dependent "
+"variable to be positive."
+msgstr ""
+"Bei der Gamma-Familie und der inversen Gauß-Familie muss die abhängige "
+"Variable positiv sein."
+
+msgid "The Poisson family requires the dependent variable to be an integer."
+msgstr ""
+"Bei der Poisson-Familie muss die abhängige Variable eine ganze Zahl sein."
+
+msgid ""
+"The Gaussian family with the log link requires the dependent variable to be "
+"positive."
+msgstr ""
+"Bei der Gauß-Familie mit Log-Link-Funktion muss die abhängige Variable "
+"positiv sein."
+
+msgid ""
+"The Gaussian family requires the dependent variable to be a numerical "
+"variable."
+msgstr ""
+"Bei der Gauß-Familie muss die abhängige Variable eine numerische Variable "
+"sein."
+
+msgid ""
+"Multinomial logistic regression requires the dependent variable to be a "
+"factor with at least 3 levels."
+msgstr ""
+"Multinomiale logistische Regression erfordert, dass die abhängige Variable "
+"ein Faktor mit mindestens 3 Stufen ist."
+
+msgid ""
+"Ordinal logistic regression requires the dependent variable to be a factor "
+"with at least 3 levels."
+msgstr ""
+"Ordinale logistische Regression erfordert, dass die abhängige Variable ein "
+"Faktor mit mindestens 3 Stufen ist."
+
+msgid ""
+"Firth logistic regression requires the dependent variable to be a factor "
+"with 2 levels."
+msgstr ""
+"Firths logistische Regression erfordert, dass die abhängige Variable ein "
+"Faktor mit 2 Stufen ist."
+
+msgid "Model Summary"
+msgstr "Modellzusammenfassung"
+
+msgid "Model Summary - %s"
+msgstr "Modell-Zusammenfassung - %s"
+
+msgid "Model"
+msgstr "Modell"
+
+msgid "Deviance"
+msgstr "Devianz"
+
+msgid "Residual df"
+msgstr "Residuelle df"
+
+msgid "AIC"
+msgstr "AIC"
+
+msgid "BIC"
+msgstr "BIC"
+
+msgid "F"
+msgstr "F"
+
+msgid "df"
+msgstr "df"
+
+msgid "Null model contains nuisance parameters: %s."
+msgstr "Nullmodell enthält Störparameter: %s."
+
+msgid "The F-test uses df and the residual df of %s as its degrees of freedom."
+msgstr ""
+"Der F-Test verwendet df und die residuellen df von %s als seine "
+"Freiheitsgrade."
+
+msgid "Model Fit"
+msgstr "Modell-Anpassung"
+
+msgid "Statistic"
+msgstr "Statistik"
+
+msgid "Coefficients"
+msgstr "Koeffizienten"
+
+msgid "Estimate"
+msgstr "Schätzung"
+
+msgid "Standard Error"
+msgstr "Standardfehler"
+
+msgid "Lower Bound"
+msgstr "Untere Grenze"
+
+msgid "Upper Bound"
+msgstr "Obere Grenze"
+
+msgid "%1$s level '%2$s' coded as class 1."
+msgstr "%1$s Stufe '%2$s' kodiert als Klasse 1."
+
+msgid "%1$s levels: %2$s. '%3$s' is the reference level."
+msgstr "%1$s Stufen: %2$s. '%3$s' ist die Referenz-Stufe."
+
+msgid "%1$s levels: %2$s. Linear predictors: %3$s."
+msgstr "%1$s Stufen: %2$s. Lineare Prädiktoren: %3$s."
+
+msgid "Diagnostics"
+msgstr "Diagnostiken"
+
+msgid "Residuals vs. Fitted Plots"
+msgstr "Residuen vs. Anpassung Diagramme"
+
+msgid "Standardized %1s residuals vs. fitted values"
+msgstr "Standardisierte %1s-Residuen vs. angepasste Werte"
+
+msgid "Standardized %1s residual"
+msgstr "Standardisierte %1s Residuen"
+
+msgid "%1s Residuals vs. Predictor Plots"
+msgstr "%1s Residuen vs. Prädiktor Diagramme"
+
+msgid "Standardized %1$s residuals vs. %2$s"
+msgstr "Standardisierte %1$s Residuen vs. %2$s"
+
+msgid "Partial Residual Plots"
+msgstr "Partielle Residuen Diagramm"
+
+msgid "Partial residual plot for %1s"
+msgstr "Partielle Residuen Diagramm für %1s"
+
+msgid "Partial residual for %1s"
+msgstr "Partielle Residuen für %1s"
+
+msgid "Plot: Working responses vs. linear predictor"
+msgstr "Diagramm: Arbeits-Reaktionen vs. linearer Prädiktor"
+
+msgid "Working responses, z"
+msgstr "Arbeits-Reaktionen, z"
+
+msgid "Outliers Tables"
+msgstr "Ausreißer-Tabellen"
+
+msgid "Table: Top n outliers based on %1s residuals"
+msgstr "Tabelle: Top-n Ausreißer basierend auf %1s Residuen"
+
+msgid "Case Number"
+msgstr "Fallnummer"
+
+msgid "Multicollinearity Diagnostics"
+msgstr "Multikollinearitätsdiagnostiken"
+
+msgid "Tolerance"
+msgstr "Toleranz"
+
+msgid "VIF"
+msgstr "VIF"
+
+msgid "Estimated Marginal Means and Contrast Analysis"
+msgstr "Geschätzte Randmittelwerte und Kontrastanalyse"
+
+msgid "Estimated Marginal Means"
+msgstr "Geschätzte Randmittelwerte"
+
+msgid "SE"
+msgstr "Standardfehler"
+
+msgid "Lower"
+msgstr "Untergrenze"
+
+msgid "%s%% CI"
+msgstr "%s%% KI"
+
+msgid "Upper"
+msgstr "Obergrenze"
+
+msgid "t"
+msgstr "t"
+
+msgid "z"
+msgstr "z"
+
+msgid "Results are on the response scale."
+msgstr "Ergebnisse sind auf der Antwortskala."
+
+msgid "Results are not on the response scale and might be misleading."
+msgstr ""
+"Ergebnisse sind nicht auf der Antwortskala und könnten irreführend sein."
+
+msgid "Contrasts"
+msgstr "Kontraste"
+
+msgid "Odds Ratio"
+msgstr "Chancenverhältnis"
+
+msgid "Ratio"
+msgstr "Verhältnis"
+
+msgid "ROC curve of %s mostly lying under the diagonal. Switching scores."
+msgstr ""
+"ROC-Kurve von %s liegt meist unter der Diagonale. Scores werden gewechselt."
+
+msgid "trying + %s"
+msgstr "probiere + %s"
+
+msgid "F test assumes 'quasi%s' family"
+msgstr "F-Test setzt 'quasi%s' Familie voraus"
+
+msgid ""
+"Stepwise procedures are not supported for models containing factors with "
+"more than 2 levels; retry the analysis using dummy variables"
+msgstr ""
+"Schrittweise Verfahren werden nicht für Modelle unterstützt, die Faktoren "
+"mit mehr als 2 Stufen enthalten; wiederholen Sie die Analyse mit Dummy-"
+"Variablen"
+
+msgid ""
+"Stepwise procedures are not supported for interactions containing more than "
+"1 factor"
+msgstr ""
+"Schrittweise Verfahren werden nicht für Interaktionen mit mehr als 1 Faktor "
+"unterstützt"
+
+msgid ""
+"Error in Stepping Method Criteria: Entry p-value needs to be smaller than "
+"removal p-value"
+msgstr ""
+"Fehler bei den Kriterien der schrittweisen Methode: Der Aufnahme-p-Wert muss "
+"kleiner als der Entfernungs-p-Wert sein"
+
+msgid ""
+"Error in Stepping Method Criteria: Entry F-value needs to be larger than "
+"removal F-value"
+msgstr ""
+"Fehler bei den Kriterien der schrittweisen Methode: Der Aufnahme F-Wert muss "
+"kleiner als der Entfernungs-F-Wert sein"
+
+msgid "R"
+msgstr "R"
+
+msgid "R%s"
+msgstr "R%s"
+
+msgid "Adjusted R%s"
+msgstr "Korrigiertes R%s"
+
+msgid "RMSE"
+msgstr "RMSE"
+
+msgid "R%s Change"
+msgstr "R%s Änderung"
+
+msgid "F Change"
+msgstr "F Änderung"
+
+msgid "df1"
+msgstr "df1"
+
+msgid "df2"
+msgstr "df2"
+
+msgid "Autocorrelation"
+msgstr "Autokorrelation"
+
+msgid "Durbin-Watson"
+msgstr "Durbin-Watson"
+
+msgid "p-value for Durbin-Watson test is unavailable for weighted regression."
+msgstr ""
+"Ein p-Wert für den Durbin-Watson-Test ist für die gewichtete Regression "
+"nicht verfügbar."
+
+msgid "No covariate could be entered in the model"
+msgstr "Es konnte keine Kovariate in das Modell eingefügt werden"
+
+msgid "ANOVA"
+msgstr "ANOVA"
+
+msgid "Sum of Squares"
+msgstr "Quadratsumme"
+
+msgid "Mean Square"
+msgstr "Mittlere Quadratsumme"
+
+msgid "Regression"
+msgstr "Regression"
+
+msgid "Total"
+msgstr "Gesamt"
+
+msgid "Unstandardized"
+msgstr "Unstandardisiert"
+
+msgid "Standardized"
+msgstr "Standardisiert"
+
+msgid "%.0f%% CI"
+msgstr "%.0f%% KI"
+
+msgid "Collinearity Statistics"
+msgstr "Kollineare Statistik"
+
+msgid ""
+"Standardized coefficients can only be computed for continuous, linear "
+"predictors."
+msgstr ""
+"Standardisierte Koeffizienten können nur für kontinuierliche, lineare "
+"Prädiktoren berechnet werden."
+
+msgid ""
+"Standardized coefficients can only be computed for continuous predictors."
+msgstr ""
+"Standardisierte Koeffizienten können nur für kontinuierliche Prädiktoren "
+"berechnet werden."
+
+msgid ""
+"Missing coefficients are undefined because of singularities. Check the data "
+"for anything out of order!"
+msgstr ""
+"Fehlende Koeffizienten sind aufgrund von Singularitäten undefiniert. Prüfe "
+"die Daten auf Unstimmigkeiten!"
+
+msgid "Bootstrap Coefficients"
+msgstr "Bootstrap-Koeffizienten"
+
+msgid "Bias"
+msgstr "Bias"
+
+msgid "%s%% CI*"
+msgstr "%s%% KI*"
+
+msgid "Bootstrapping based on %i replicates."
+msgstr "Bootstrap basiert auf %i Wiederholungen."
+
+msgid ""
+"Coefficient estimate is based on the median of the bootstrap distribution."
+msgstr "Koeffizientenschätung basiert auf dem Median der Bootstrapverteilung."
+
+msgid "Bias corrected accelerated."
+msgstr "beschleunigte Bias-/Verzerrungs-Korrektur."
+
+msgid "Some bootstrap results could not be computed."
+msgstr "Manche Bootstrap-Ergebnisse konnten nicht berechnet werden."
+
+msgid "expecting both arguments to be data.frames"
+msgstr "erwarte dass beide Argumente data.frames sind"
+
+msgid "Regression Equations"
+msgstr "Regressionsgleichungen"
+
+msgid "Equation"
+msgstr "Gleichung"
+
+msgid "Part And Partial Correlations"
+msgstr "Semipartielle und partielle Korrelationen"
+
+msgid "Partial"
+msgstr "Partiell"
+
+msgid "Part"
+msgstr "Teil"
+
+msgid "Coefficients Covariance Matrix"
+msgstr "Koeffizienten-Kovarianzmatrix"
+
+msgid "Collinearity Diagnostics"
+msgstr "Kollinearitäts-Diagnostiken"
+
+msgid "Dimension"
+msgstr "Dimension"
+
+msgid "Eigenvalue"
+msgstr "Eigenwert"
+
+msgid "Condition Index"
+msgstr "Zustands-Index"
+
+msgid "Variance Proportions"
+msgstr "Varianzanteile"
+
+msgid ""
+"Some collinearity diagnostics could not be computed. This is expected if the "
+"model contains singularities."
+msgstr ""
+"Einige Kollinearitätsdiagnosen konnten nicht berechnet werden. Dies ist zu "
+"erwarten, wenn das Modell Singularitäten enthält."
+
+msgid "Residuals Statistics"
+msgstr "Residuen-Statistiken"
+
+msgid "Minimum"
+msgstr "Minimum"
+
+msgid "Maximum"
+msgstr "Maximum"
+
+msgid "Mean"
+msgstr "Mittelwert"
+
+msgid "SD"
+msgstr "SD"
+
+msgid "N"
+msgstr "N"
+
+msgid "Residuals vs. Dependent"
+msgstr "Residuen vs. Abhängige"
+
+msgid "Residuals"
+msgstr "Residuen"
+
+msgid "Residuals vs. Covariates"
+msgstr "Residuen vs. Kovariaten"
+
+msgid "Residuals vs. %s"
+msgstr "Residuen vs. %s"
+
+msgid "Cannot plot residuals versus an interaction with a factor."
+msgstr ""
+"Residuen können nicht gegen eine Interaktion mit einem Faktor aufgetragen "
+"werden."
+
+msgid "Residuals vs. Predicted"
+msgstr "Residuen vs. Vorhersage"
+
+msgid "Predicted Values"
+msgstr "Vorhergesagte Werte"
+
+msgid "Residuals Histogram"
+msgstr "Histogramm der Residuen"
+
+msgid "Standardized %s"
+msgstr "Standardisierte %s"
+
+msgid "Q-Q Plot Standardized Residuals"
+msgstr "Q-Q-Diagramm der standardisierten Residuen"
+
+msgid "Partial plots are not supported for models containing interaction terms"
+msgstr ""
+"Diagramme partieller Korrelationen werden für Modelle mit Interaktionstermen "
+"nicht unterstützt"
+
+msgid "%1$s vs. %2$s"
+msgstr "%1$s vs. %2$s"
+
+msgid "Partial plots are not supported for factors"
+msgstr "Partielle Plots werden für Faktoren nicht unterstützt"
+
+msgid "Residuals %s"
+msgstr "Residuen %s"
+
+msgid "Descriptives"
+msgstr "Deskriptive Statistiken"
+
+msgid "M%s"
+msgstr "M%s"
+
+msgid "Std. Predicted Value"
+msgstr "Std. Vorhergesagter Wert"
+
+msgid "Standardized Residuals"
+msgstr "Standardisierte Residuen"
+
+msgid "%1$s includes %2$s"
+msgstr "%1$s schließt %2$s ein"
+
+msgid ""
+"Vovk-Sellke Maximum <em>p</em>-Ratio: Based on the <em>p</em>-value, the "
+"maximum\n"
+"        possible odds in favor of H%1$s over H%2$s equals 1/(-e <em>p</em> "
+"log(<em>p</em>)) for <em>p</em> %3$s .37 (Sellke, Bayarri, & Berger, 2001)."
+msgstr ""
+"Vovk-Sellke Maximum <em>p</em>-Verhältnis: Basierend auf dem <em>p</em>-"
+"Wert, der maximal\n"
+"        möglichen Chancen zu Gunsten der H%1$s über der H%2$s gleich 1/(-e "
+"<em>p</em> log(<em>p</em>)) for <em>p</em> %3$s .37 (Sellke, Bayarri, & "
+"Berger, 2001)."
+
+msgid ""
+"The intercept model is omitted, as no meaningful information can be shown."
+msgstr ""
+"Das konstante Modell wurde ausgelassen, da keine bedeutsame Information "
+"angezeigt werden kann."
+
+msgid ""
+"There is only an intercept model, no meaningful information can be shown."
+msgstr ""
+"Es gibt nur ein konstantes Modell, es kann keine bedeutsame Information "
+"gezeigt werden."
+
+msgid "Marginal Effects Plots"
+msgstr "Diagramme Marginaler Effekte"
+
+msgid "Marginal effect of %1$s on %2$s"
+msgstr "Marginaler Effekt von %1$s auf %2$s"
+
+msgid "Response Optimizer"
+msgstr "Antwort-Optimierer"
+
+msgid "Response Optimizer Settings"
+msgstr "Einstellungen des Antwort-Optimierers"
+
+msgid "Response"
+msgstr "Antwort"
+
+msgid "Goal"
+msgstr "Ziel"
+
+msgid "Target"
+msgstr "Ziel"
+
+msgid "Weight"
+msgstr "Gewicht"
+
+msgid "lower and upper bounds and target are"
+msgstr "untere und obere Grenzen und Ziel sind"
+
+msgid "lower and upper bounds are"
+msgstr "untere und obere Grenzen sind"
+
+msgid "target is"
+msgstr "Ziel ist"
+
+msgid "The %s estimated from data."
+msgstr "%s geschätzt aus Daten."
+
+msgid "Response Optimizer Solution"
+msgstr "Lösung des Antwort-Optimierers"
+
+#, fuzzy
+msgid "Desirability"
+msgstr "Erwünschtheit"
+
+msgid "%s fit"
+msgstr "%s Anpassung"
+
+msgid "Optimization Plot"
+msgstr "Optimierungsdiagramm"
+
+msgid ""
+"Enter values for all predictors to create an optimization plot with manual "
+"input parameters."
+msgstr ""
+"Geben Sie Werte für alle Prädiktoren ein, um ein Optimierungsdiagramm mit "
+"manuell eingegebenen Parametern zu erstellen."
+
+msgid "Enter plausible numeric values for all continuous predictors."
+msgstr ""
+"Geben Sie für alle kontinuierlichen Prädiktoren plausible Zahlenwerte ein."
+
+msgid ""
+"Value '%1$s' is not a valid level for factor '%2$s'. Allowed values: %3$s."
+msgstr ""
+"Wert '%1$s' ist keine gültige Stufe für Faktor '%2$s'. Erlaubte Werte: %3$s."
+
+msgid "Optimization Plot Summary (Manual Predictor Values)"
+msgstr "Optimierungsdiagramm Zusammenfassung (manuelle Prädiktorwerte)"
+
+msgid "Optimization Plot Summary"
+msgstr "Optimierungsdiagramm Zusammenfassung"
+
+msgid ""
+"One or more input parameters for continuous predictors are outside of the "
+"design space. Extrapolation beyond the design space might not be valid."
+msgstr ""
+"Ein oder mehrere Eingabeparameter für kontinuierliche Prädiktoren liegen "
+"außerhalb des Designraums. Eine Extrapolation über den Designraum hinaus ist "
+"möglicherweise nicht gültig."
+
+msgid "Descriptives Plots"
+msgstr "Deskriptive Diagramme"
+
+msgid "All effects are specified as nuisance"
+msgstr "Alle Effekte sind als Störfaktoren spezifiziert"
+
+msgid "There are nonpositive weights"
+msgstr "Es gibt nicht-positive Gewichte"
+
+msgid "Posterior Summary"
+msgstr "Posterior-Zusammenfassung"
+
+msgid "Model Comparison"
+msgstr "Modellvergleich"
+
+msgid "Model Comparison - %s"
+msgstr "Modellvergleich - %s"
+
+msgid ""
+"The Wilson model prior corresponds to a beta binomial prior with %1$s = 1 "
+"and %2$s = p * %3$s and \n"
+"corresponds to an approximate penalization equal to log(%3$s + 1) in log-"
+"odds scale for each additional \n"
+"covariate added to the model (Consonni et al., 2018; Wilson et al., 2010)."
+msgstr ""
+"Der Wilson-Modell-Prior entspricht einem Beta-Binomial-Prior mit %1$s = 1 "
+"und %2$s = p * %3$s und \n"
+"entspricht einer annähernden Bestrafung gleich log(%3$s + 1) in log-odds-"
+"Skala für jede zusätzliche \n"
+"Kovariate, die dem Modell hinzugefügt wird (Consonni et al., 2018; Wilson et "
+"al., 2010)."
+
+msgid ""
+"The Castillo model prior corresponds to a beta binomial prior with %1$s = 1 "
+"and %2$s = p^u and is suitable \n"
+"for sparse regression when there are more covariates than observations "
+"(Castillo et al., 2015)."
+msgstr ""
+"Der Castillo-Modell-Prior entspricht einem Beta-Binomial-Prior mit %1$s = 1 "
+"und %2$s = p^u und ist geeignet \n"
+"für sparse Regression, wenn es mehr Kovariate als Beobachtungen gibt "
+"(Castillo et al., 2015)."
+
+msgid "B denotes the best model."
+msgstr "B bezeichnet das beste Modell."
+
+msgid "Models"
+msgstr "Modelle"
+
+msgid "P(M)"
+msgstr "P(M)"
+
+msgid "P(M|data)"
+msgstr "P(M|Daten)"
+
+msgid "BF<sub>M</sub>"
+msgstr "BF<sub>M</sub>"
+
+msgid "All models include %s."
+msgstr "Alle Modelle beinhalten %s."
+
+msgid ""
+"%sTable displays only a subset of models; to see all models, select \"No\" "
+"under \"Limit No. Models Shown\"."
+msgstr ""
+"%sTabelle zeigt nur eine Teilmenge von Modellen an; um alle Modelle zu "
+"sehen, wähle \"Nein\" unter \"Anzahl gezeigter Modelle einschränken\"."
+
+msgid "Null model"
+msgstr "Nullmodell"
+
+msgid "Null model (incl. %s)"
+msgstr "Nullmodell (inkl. %s)"
+
+msgid "Posterior Summaries of Coefficients"
+msgstr "Posterior-Zusammenfassungen der Koeffizienten"
+
+msgid "BF<sub>inclusion</sub>"
+msgstr "BF<sub>inklusion</sub>"
+
+msgid "Log(BF<sub>inclusion</sub>)"
+msgstr "Log(BF<sub>inklusion</sub>)"
+
+msgid "%s%% Credible Interval"
+msgstr "%s%% Glaubwürdigkeitsintervall"
+
+msgid "Coefficient"
+msgstr "Koeffizient"
+
+msgid "P(incl)"
+msgstr "P(inkl)"
+
+msgid "P(excl)"
+msgstr "P(excl)"
+
+msgid "P(incl|data)"
+msgstr "P(inkl|Daten)"
+
+msgid "P(excl|data)"
+msgstr "P(exkl|Daten)"
+
+msgid "<em>Warning.</em>"
+msgstr "<em>Warnung.</em>"
+
+msgid "Posterior Coefficients with %s%% Credible Interval"
+msgstr "Posterior-Koeffizienten mit %s%% Glaubwürdigkeitsintervall"
+
+msgid "Posterior Log Odds"
+msgstr "Posterior-Log-Odds"
+
+msgid "Cannot display Posterior Log Odds when sampling method is MCMC."
+msgstr "Kann Posterior-Log-Chancen bei MCMC-Stichproben nicht anzeigen."
+
+msgid "Residuals vs Fitted"
+msgstr "Residuen vs Anpassung"
+
+msgid "Predictions under BMA"
+msgstr "Vorhersagen unter BMA"
+
+msgid "Model Probabilities"
+msgstr "Modellwahrscheinlichkeiten"
+
+msgid "Cumulative Probability"
+msgstr "Kumulative Wahrscheinlichkeit"
+
+msgid "Model Search Order"
+msgstr "Modell-Suchreihenfolge"
+
+msgid "Log(P(data|M)) vs. Model Size"
+msgstr "Log(P(Daten|M)) vs. Modellgröße"
+
+msgid "Log(P(data|M))"
+msgstr "Log(P(Daten|M))"
+
+msgid "Model Dimension"
+msgstr "Modell-Dimension"
+
+msgid "Inclusion Probabilities"
+msgstr "Inklusionswahrscheinlichkeiten"
+
+msgid "Marginal Inclusion Probability"
+msgstr "Marginale Inklusionswahrscheinlichkeit"
+
+msgid ""
+"Prior\n"
+"Inclusion\n"
+"Probabilities"
+msgstr ""
+"Prior\n"
+"Inklusion\n"
+"Wahrscheinlichkeiten"
+
+msgid "Q-Q Plot"
+msgstr "Q-Q-Diagramm"
+
+msgid "Marginal Posterior Distributions"
+msgstr "Marginale Posterior-Verteilungen"
+
+msgid "Parameters estimates and/or credible intervals could not be calculated."
+msgstr ""
+"Parameterschätzungen und/oder Glaubwürdigkeitsintervalle konnten nicht "
+"berechnet werden."
+
+msgid "Performance Diagnostics"
+msgstr "Performanz-Diagnostiken"
+
+msgid "McFadden R%s"
+msgstr "McFadden R%s"
+
+msgid "Nagelkerke R%s"
+msgstr "Nagelkerke R%s"
+
+msgid "Tjur R%s"
+msgstr "Tjur R%s"
+
+msgid "Cox & Snell R%s"
+msgstr "Cox & Snell R%s"
+
+msgid "Standardized%s"
+msgstr "Standardisiertes%s"
+
+msgid "Wald Statistic"
+msgstr "Wald-Statistik"
+
+msgid "Lower bound"
+msgstr "Untere Grenze"
+
+msgid "Upper bound"
+msgstr "Obere Grenze"
+
+msgid ""
+"Standardized estimates represent estimates where the continuous predictors "
+"are standardized (X-standardization)."
+msgstr ""
+"Standardisierte Schätzungen sind Schätzungen, bei denen die kontinuierlichen "
+"Prädiktoren standardisiert sind (X-Standardisierung)."
+
+msgid ""
+"Coefficient estimate and robust standard error are based on the median of "
+"the bootstrap distribution."
+msgstr ""
+"Die Koeffizientenschätzung und der robuste Standardfehler basieren auf dem "
+"Median der Bootstrap-Verteilung."
+
+msgid "Factor Descriptives"
+msgstr "Faktorbeschreibungen"
+
+msgid "Factor"
+msgstr "Faktor"
+
+msgid "Confusion matrix"
+msgstr "Konfusionsmatrix"
+
+msgid "Observed"
+msgstr "Beobachtet"
+
+msgid "%% Correct"
+msgstr "%% Korrekt"
+
+msgid "Performance metrics"
+msgstr "Performanz-Metriken"
+
+msgid "Value"
+msgstr "Wert"
+
+msgid "Bootstrapping based on %i successful replicates."
+msgstr "Bootstrap basiert auf %i erfolgreichen Wiederholungen."
+
+msgid ""
+"Some confidence intervals could not be computed.\n"
+"Possibly too few bootstrap replicates."
+msgstr ""
+"Einige Konfidenzintervalle konnten nicht berechnet werden.\n"
+"Möglicherweise zu wenige Bootstrap-Wiederholungen."
+
+msgid "Diagnostic plots"
+msgstr "Diagnostische Diagramme"
+
+msgid "Estimates plots"
+msgstr "Schätzer-Diagramme"
+
+msgid "Predicted - residuals plot"
+msgstr "Vorhergesagt - Residuendiagramm"
+
+msgid "Predictor - residuals plots"
+msgstr "Prädiktor - Residuendiagramm"
+
+msgid "Squared Pearson residuals plot"
+msgstr "Quadriertes Pearson Residuendiagramm"
+
+msgid "Independent - predicted plots"
+msgstr "Diagramme Unabhängig - Vorhergesagt"
+
+msgid "Performance plots"
+msgstr "Performanz-Diagramme"
+
+msgid "ROC plot"
+msgstr "ROC-Diagramm"
+
+msgid "PR plot"
+msgstr "PR-Diagramm"
+
+msgid "Predicted Probability"
+msgstr "Vorhergesagte Wahrscheinlichkeit"
+
+msgid "Squared Pearson Residual"
+msgstr "Quadriertes Pearson Residuum"
+
+msgid "False positive rate"
+msgstr "Falsch-positiv-Rate"
+
+msgid "True positive rate"
+msgstr "Richtig-positiv-Rate"
+
+msgid "Positive predictive value"
+msgstr "Positiv prädiktiver Wert"
+
+msgid "%1$s%% bca%2$s Confidence interval"
+msgstr "%1$s%% bca%2$s Konfidenzintervall"
+
+msgid "%s%% Confidence interval"
+msgstr "%s%% Konfidenzintervall"
+
+msgid "%s <br> (odds ratio scale)"
+msgstr "%s <br> (Chancenverhältnis-Skala)"
+
+msgid "Robust <br> %s"
+msgstr "Robust <br> %s"
+
+msgid "Parameter"
+msgstr "Parameter"
+
+msgid ""
+"Inclusion/exclusion statistics for coefficients within factor(s) %s are the "
+"same as the coefficients are always included or excluded together."
+msgstr ""
+"Ein-/Ausschluss-Statistiken für Koeffizienten innerhalb von Faktor(en) %s "
+"sind identisch, da die Koeffizienten immer zusammen ein- oder ausgeschlossen "
+"werden."
+
+#, fuzzy
+msgid "DV/Factor Descriptives"
+msgstr "AV/Faktor, deskriptiv"
+
+#, fuzzy
+msgid "DV/Factor"
+msgstr "AV/Faktor"
+
+msgid "Level"
+msgstr "Stufe"
+
+#, fuzzy
+msgid "Covariate Descriptives"
+msgstr "Kovariate, deskriptiv"
+
+msgid "Intercept"
+msgstr "Konstante"
+
+msgid "using the %1$d/%2$d row from a combined fit"
+msgid_plural "using the %1$d/%2$d rows from a combined fit"
+msgstr[0] "benutzt die Zeile %1$d/%2$d aus einer kombinierten Anpassung"
+msgstr[1] "benutzt die Zeilen %1$d/%2$d aus einer kombinierten Anpassung"
+
+msgid "The following predictor was considered but not included: %s."
+msgid_plural "The following predictors were considered but not included: %s."
+msgstr[0] "Der folgende Prädiktor wurde erwogen, aber nicht einbezogen: %s."
+msgstr[1] ""
+"Die folgenden Prädiktoren wurden erwogen, aber nicht einbezogen: %s."
+
+msgid "Regression Plot"
+msgid_plural "Partial Regression Plot"
+msgstr[0] "Regressionsdiagramm"
+msgstr[1] "Partielles Regressionsdiagramm"
+
+#~ msgid "BF<sub>10</sub>"
+#~ msgstr "BF<sub>10</sub>"
+
+#~ msgid "BF<sub>01</sub>"
+#~ msgstr "BF<sub>01</sub>"
+
+#~ msgid "Log(BF<sub>10</sub>)"
+#~ msgstr "Log(BF<sub>10</sub>)"
+
+#~ msgid "Partial Regression Plot"
+#~ msgid_plural "Partial Regression Plots"
+#~ msgstr[0] "Partielles Regressionsdiagramm"
+#~ msgstr[1] "Partielle Regressionsdiagramme"
+
+#~ msgid "italic(r)"
+#~ msgstr "italic(r)"
+
+#~ msgid "italic(rho)"
+#~ msgstr "italic(rho)"
+
+#~ msgid "italic(tau)"
+#~ msgstr "italic(tau)"
+
+#~ msgid "title"
+#~ msgstr "Titel"
+
+#~ msgid ""
+#~ "Unknown value provided for modelType, possible values: `alternative`, "
+#~ "`null`"
+#~ msgstr ""
+#~ "Unbekannter Wert für modelType gegeben, mögliche Werte: `alternativ`, "
+#~ "`null`"
+
+#~ msgid "We need at least one predictor, or an intercept to make a formula"
+#~ msgstr ""
+#~ "Für eine Formel brauchen wir mindestens einen Prädiktor oder eine "
+#~ "Konstante"
+
+#~ msgid "Null model includes %s"
+#~ msgstr "Nullmodell beinhaltet %s"
+
+#~ msgid "Casewise Diagnostics"
+#~ msgstr "Fallweise Diagnostiken"
+
+#~ msgid "Predicted Group"
+#~ msgstr "Vorhergesagte Gruppe"
+
+#~ msgid "Studentized Residual"
+#~ msgstr "Studentisierte Residuen"
+
+#~ msgid "Cook's Distance"
+#~ msgstr "Cook-Abstand"
+
+#~ msgid "Null model contains nuisance parameters: %s"
+#~ msgstr "Nullmodell enthält Störfaktoren: %s"
+
+#~ msgid "Residual plots"
+#~ msgstr "Residuendiagramme"
+
+#~ msgid "Normal Q-Q Plots: Standardized Residuals"
+#~ msgstr "Normal-Q-Q-Diagramme: Standardisierte Residuen"
+
+#~ msgid "No cases where |Cook's distance| > %s"
+#~ msgstr "Keine Fälle, wo |Cook's distance| > %s"
+
+#~ msgid "No cases where |Standard residual| > %s"
+#~ msgstr "Keine Fälle, wo |Standardresiduum| > %s"
+
+#~ msgid "No cases to show"
+#~ msgstr "Keine Fälle zu zeigen"
+
+#~ msgid "H%s"
+#~ msgstr "H%s"
+
+#~ msgid "Theoretical Quantiles"
+#~ msgstr "Theoretische Quantile"
+
+#~ msgid ""
+#~ "Standardized coefficients and collinearity statistics can only be "
+#~ "computed for continuous predictors."
+#~ msgstr ""
+#~ "Standardisierte Koeffizienten und Kollinearitätsstatistiken können nur "
+#~ "für kontinuierliche Prädiktoren berechnet werden."
+
+#~ msgid "residuals include missing values"
+#~ msgstr "Residuen enthalten fehlende Werte"
+
+#~ msgid "requires vector of residuals"
+#~ msgstr "Benötigt Residuen-Vektor"
+
+#~ msgid "there are aliased coefficients in the model"
+#~ msgstr "Es gibt Alias-Koeffizienten im Modell"
+
+#~ msgid "No intercept: vifs may not be sensible."
+#~ msgstr "Keine Konstante: VIFs sind möglicherweise nicht sinnvoll."
+
+#~ msgid "model contains fewer than 2 terms"
+#~ msgstr "Modell enthält weniger als 2 Terme"
+
+#~ msgid "no terms in scope"
+#~ msgstr "keine Terme im Geltungsbereich"
+
+#~ msgid "no terms in scope for adding to object"
+#~ msgstr "keine Terme im Geltungsbereich für Hinzufügen zu Objekt"
+
+#~ msgid "'use.start' cannot be used with R's version of 'glm'"
+#~ msgstr "'use.start' kann nicht mit R-version von 'glm' benutzt werden"
+
+#~ msgid "AIC is not defined for this model, so 'stepAIC' cannot proceed"
+#~ msgstr ""
+#~ "AIC ist für dieses Modell nicht definiert, sodass 'stepAIC' nicht "
+#~ "fortgesetzt werden kann"
+
+#~ msgid "AIC is -infinity for this model, so 'stepAIC' cannot proceed"
+#~ msgstr ""
+#~ "AIC ist -unendlich für dieses Modell, sodass 'stepAIC' nicht fortgesetzt "
+#~ "werden kann"
+
+#~ msgid "0 df terms are changing AIC"
+#~ msgstr "0 df Terme ändern AIC"
+
+#~ msgid "number of rows in use has changed: remove missing values?"
+#~ msgstr "Anzahl der verwendeten Zeilen geändert: Fehlende Werte entfernen?"
+
+#~ msgid "AIC undefined for REML fit"
+#~ msgstr "AIC undefiniert für REML-Anpassung"
+
+#~ msgid "%s%% bca* CI"
+#~ msgstr "%s%% bca* CI"
+
+#~ msgid "Bias corrected accelerated"
+#~ msgstr "beschleunigte Verzerrungskorrektur"
+
+#~ msgid "Factors are omitted, as no meaningful information can be shown."
+#~ msgstr ""
+#~ "Faktoren werden weggelassen, da keine aussagekräftigen Informationen "
+#~ "gezeigt werden können."
