@@ -1,0 +1,5119 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Language: nl\n"
+"X-Source-Language: American English\n"
+"X-Qt-Contexts: true\n"
+
+msgctxt "Description|"
+msgid "Descriptives"
+msgstr "Beschrijvende statistiek"
+
+msgctxt "Description|"
+msgid "Descriptive Statistics"
+msgstr "Beschrijvende Statistiek"
+
+msgctxt "Description|"
+msgid "Explore the data with tables and plots"
+msgstr "Verken de gegevens met tabellen en grafieken"
+
+msgctxt "Description|"
+msgid "Time Series Descriptives"
+msgstr "Tijdreeks Beschrijvende Statistieken"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid ""
+"Time Series Descriptives allows the user to obtain descriptive statistics "
+"and descriptive plots for univariate time-series."
+msgstr ""
+"Met Tijdreeks Beschrijvende Statistieken kan de gebruiker beschrijvende "
+"statistieken en beschrijvende figuren verkrijgen voor univariate tijdreeksen."
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Variable"
+msgstr "Variabele"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "A variable that is measured repeatedly over time."
+msgstr "Een variabele die in de loop van de tijd herhaaldelijk wordt gemeten."
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Time"
+msgstr "Tijd"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Transpose descriptives table"
+msgstr "Tabel met beschrijvende statistiek transponeren"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Filter by"
+msgstr "Filter op"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Row number"
+msgstr "Rijnummer"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Start"
+msgstr "Start"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "End"
+msgstr "Eind"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Time index"
+msgstr "Tijdindex"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Date"
+msgstr "Datum"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Plots"
+msgstr "Figuren"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Time series plot"
+msgstr "Tijdreeksfiguur"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Plots the dependent variable (y-axis) over time (x-axis)."
+msgstr "Zet de afhankelijke variabele (y-as) uit over de tijd (x-as)."
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Points"
+msgstr "Punten"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Line"
+msgstr "Lijn"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Both"
+msgstr "Beide"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Distribution"
+msgstr "Verdeling"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Density"
+msgstr "Dichtheid"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Histogram"
+msgstr "Histogram"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "None"
+msgstr "Geen"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Lag plot"
+msgstr "Vertragingsfiguur"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid ""
+"Plots the dependent variable (y-axis) against a lagged version of itself (x-"
+"axis). The lag stands for the amount of observations in between the "
+"dependent variable and the lagged version of itself. The regression line is "
+"the autoregression at the specified lag."
+msgstr ""
+"Zet de afhankelijke variabele (y-as) uit tegen een vertraagde versie van "
+"zichzelf (x-as). De vertraging staat voor het aantal waarnemingen tussen de "
+"afhankelijke variabele en de vertraagde versie van zichzelf. De "
+"regressielijn is de autoregressie bij de opgegeven vertraging."
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Lag"
+msgstr "Vertraging"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Add regression line"
+msgstr "Voeg regressielijn toe"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Smooth"
+msgstr "Egaal"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Linear"
+msgstr "Lineair"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Confidence interval"
+msgstr "Betrouwbaarheidsinterval"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Autocorrelation function"
+msgstr "Autocorrelatiefunctie"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Maximum lag"
+msgstr "Maximum vertraging"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Zero lag"
+msgstr "Geen vertraging"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid ""
+"Plots the autocorrelation for a specified number of lags. The confidence "
+"interval may be given assuming either a white noise process, or assuming for "
+"a lag q a moving average process of order q - 1."
+msgstr ""
+"Tekent de autocorrelatie voor een opgegeven aantal vertragingen. Het "
+"betrouwbaarheidsinterval kan worden gegeven uitgaande van een proces met "
+"witte ruis, of uitgaande van een voortschrijdend gemiddelde proces van orde "
+"q - 1 voor een vertraging q."
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Based on white noise"
+msgstr "Gebaseerd op witte ruis"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Based on moving average"
+msgstr "Gebaseerd op voortschrijdend gemiddelde"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Partial autocorrelation function"
+msgstr "Partiële autocorrelatiefunctie"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Plots the partial autocorrelation for a specified number of lags."
+msgstr ""
+"Tekent de partiële autocorrelatie voor een opgegeven aantal vertragingen."
+
+msgctxt "Description|"
+msgid "Flexplot"
+msgstr "Flexplot"
+
+msgctxt "FlexplotForm|"
+msgid "Dependent Variable"
+msgstr "Afhankelijke Variabele"
+
+msgctxt "FlexplotForm|"
+msgid "Independent Variable(s)"
+msgstr "Onafhankelijke Variabele(n)"
+
+msgctxt "FlexplotForm|"
+msgid "Paneled Variable(s)"
+msgstr "Paneel Variabele(n)"
+
+msgctxt "FlexplotForm|"
+msgid "Options"
+msgstr "Opties"
+
+msgctxt "FlexplotForm|"
+msgid "Point transparency"
+msgstr "Punt transparantie"
+
+msgctxt "FlexplotForm|"
+msgid "Jitter in X"
+msgstr "Verschuiving in X"
+
+msgctxt "FlexplotForm|"
+msgid "Jitter in Y"
+msgstr "Verschuiving in Y"
+
+msgctxt "FlexplotForm|"
+msgid "Plot confidence bands"
+msgstr "Toon betrouwbaarheidslinten"
+
+msgctxt "FlexplotForm|"
+msgid "Loess"
+msgstr "Loess"
+
+msgctxt "FlexplotForm|"
+msgid "Regression"
+msgstr "Regressie"
+
+msgctxt "FlexplotForm|"
+msgid "Quadratic"
+msgstr "Kwadratisch"
+
+msgctxt "FlexplotForm|"
+msgid "Cubic"
+msgstr "Kubisch"
+
+msgctxt "FlexplotForm|"
+msgid "None"
+msgstr "Geen"
+
+msgctxt "FlexplotForm|"
+msgid "Fitted line (scatterplots)"
+msgstr "Passende lijn (spreidingsdiagrammen)"
+
+msgctxt "FlexplotForm|"
+msgid "Quartiles"
+msgstr "Kwartielen"
+
+msgctxt "FlexplotForm|"
+msgid "Standard deviations"
+msgstr "Standaardafwijkingen"
+
+msgctxt "FlexplotForm|"
+msgid "Intervals (categorical predictors)"
+msgstr "Intervallen (categorische predictoren)"
+
+msgctxt "FlexplotForm|"
+msgid "JASP"
+msgstr "JASP"
+
+msgctxt "FlexplotForm|"
+msgid "Black and white"
+msgstr "Zwart-wit"
+
+msgctxt "FlexplotForm|"
+msgid "Minimal"
+msgstr "Minimaal"
+
+msgctxt "FlexplotForm|"
+msgid "Classic"
+msgstr "Klassiek"
+
+msgctxt "FlexplotForm|"
+msgid "Dark"
+msgstr "Donker"
+
+msgctxt "FlexplotForm|"
+msgid "GGplot theme"
+msgstr "GGplot thema"
+
+msgctxt "FlexplotForm|"
+msgid "GGplot Default"
+msgstr "GGplot Standaard"
+
+msgctxt "FlexplotForm|"
+msgid "Nature"
+msgstr "Natuur"
+
+msgctxt "FlexplotForm|"
+msgid "AAAS"
+msgstr "AAAS"
+
+msgctxt "FlexplotForm|"
+msgid "Lancet"
+msgstr "Lancet"
+
+msgctxt "FlexplotForm|"
+msgid "JCO"
+msgstr "JCO"
+
+msgctxt "FlexplotForm|"
+msgid "Color Palette"
+msgstr "Kleurenpalet"
+
+msgctxt "FlexplotForm|"
+msgid "Convert to grayscale"
+msgstr "Converteren naar grijswaarden"
+
+msgctxt "FlexplotForm|"
+msgid "Ghost lines"
+msgstr "Spooklijnen"
+
+msgctxt "FlexplotForm|"
+msgid "Plot Labels"
+msgstr "Figuur Labels"
+
+msgctxt "FlexplotForm|"
+msgid "X Axis Label"
+msgstr "X-as Label"
+
+msgctxt "FlexplotForm|"
+msgid "Y Axis Label"
+msgstr "Y-as Label"
+
+msgctxt "FlexplotForm|"
+msgid "Legend Label"
+msgstr "Legenda Label"
+
+msgctxt "FlexplotForm|"
+msgid "Column Panel Label"
+msgstr "Kolom Paneel Label"
+
+msgctxt "FlexplotForm|"
+msgid "Row Panel Label"
+msgstr "Rij Paneel Label"
+
+msgctxt "Description|"
+msgid "Raincloud Plots"
+msgstr "Regenwolkfiguren"
+
+msgctxt "FlexplotForm|"
+msgid ""
+"Flexplot allows the user to create graphical displays of data, using "
+"barcharts and histograms for univariate data, and various different types of "
+"scatterplots for bivariate and multivariate data."
+msgstr ""
+"Met Flexplot kan de gebruiker grafische weergaven van gegevens maken met "
+"staafdiagrammen en histogrammen voor univariate gegevens en verschillende "
+"soorten spreidingsdiagrammen voor bivariate en multivariate gegevens."
+
+msgctxt "FlexplotForm|"
+msgid "References"
+msgstr "Referenties"
+
+msgctxt "FlexplotForm|"
+msgid "Example"
+msgstr "Voorbeeld"
+
+#, qt-format
+msgctxt "FlexplotForm|"
+msgid "For more details about flexplot in JASP, watch this %1videa%2"
+msgstr "Bekijk deze %1video%2 voor meer informatie over flexplot in JASP"
+
+msgctxt "FlexplotForm|"
+msgid "Input"
+msgstr "Invoer"
+
+msgctxt "FlexplotForm|"
+msgid ""
+"The variable of interest. This is also called the outcome variable. If only "
+"an outcome variable is specified, Flexplot will produce a histogram for "
+"numeric data and a barchart for categorical data. If independent variable(s) "
+"and/or panelled variable(s) are specified, this variable will be displayed "
+"on the Y axis."
+msgstr ""
+"De variabele die van belang is. Dit wordt ook de uitkomstvariabele genoemd. "
+"Als alleen een uitkomstvariabele wordt opgegeven, maakt Flexplot een "
+"histogram voor numerieke gegevens en een staafdiagram voor categorische "
+"gegevens. Als onafhankelijke variabele(n) en/of paneel variabele(n) zijn "
+"opgegeven, wordt deze variabele weergegeven op de Y-as."
+
+msgctxt "FlexplotForm|"
+msgid ""
+"The variable(s) for which we wish to visually assess relationships with the "
+"DV. The first variable chosen shows up on the X axis, either as a "
+"scatterplot (for numeric predictors) or as a beeswarm plot (for categorical "
+"variables). The second variable chosen will show up as different colors/"
+"lines/symbols. If the second varaible chosen is numeric, it will be binned "
+"first."
+msgstr ""
+"De variabele(n) waarvan we de relaties met de DV visueel willen beoordelen. "
+"De eerste gekozen variabele verschijnt op de X-as, als een spreidingsdiagram "
+"(voor numerieke predictoren) of als een beeswarm figuur (voor categorische "
+"variabelen). De tweede gekozen variabele verschijnt als verschillende "
+"kleuren/lijnen/symbolen. Als de tweede gekozen variabele numeriek is, wordt "
+"deze eerst gegroepeerd."
+
+msgctxt "FlexplotForm|"
+msgid ""
+"Variables specified in these boxes will be binned (if numeric) then "
+"displayed as different subplots. The first variable specified as a panelled "
+"variable will form the column plots, while the second will form the row "
+"plots."
+msgstr ""
+"Variabelen die in deze vakken worden gespecificeerd, worden gegroepeerd "
+"(indien numeriek) en vervolgens weergegeven als verschillende deelfiguren. "
+"De eerste variabele gespecificeerd als een paneel variabele zal de "
+"kolomfiguren vormen, terwijl de tweede de rijfiguren zal vormen."
+
+msgctxt "FlexplotForm|"
+msgid "Point controls"
+msgstr "Puntbediening"
+
+msgctxt "FlexplotForm|"
+msgid "The degree of transparency of the dots in the graphics"
+msgstr "De mate van transparantie van de punten in de afbeeldingen"
+
+msgctxt "FlexplotForm|"
+msgid ""
+"The maximal amount of \"jittering\" used on the X axis to remove overlap "
+"between datapoints. The maximal amount of jittering is proportional to the "
+"density of the data. In other words, the maximum jittering will occur at the "
+"mode of the dataset, and little to no jittering will occur in locations "
+"where there is no overlap."
+msgstr ""
+"De maximale hoeveelheid 'verschuiving' die wordt gebruikt op de X-as om "
+"overlap tussen datapunten te verwijderen. De maximale hoeveelheid "
+"verschuiving is evenredig met de dichtheid van de gegevens. Met andere "
+"woorden, de maximale verschuiving treedt op in de modus van de dataset en er "
+"treedt weinig tot geen verschuiving op in locaties waar er geen overlap is."
+
+msgctxt "FlexplotForm|"
+msgid ""
+"The maximal amount of \"jittering\" used on the Y axis to remove overlap "
+"between datapoints. The maximal amount of jittering is proportional to the "
+"density of the data. In other words, the maximum jittering will occur at the "
+"mode of the dataset, and little to no jittering will occur in locations "
+"where there is no overlap."
+msgstr ""
+"De maximale hoeveelheid 'verschuiving' die wordt gebruikt op de Y-as om "
+"overlap tussen datapunten te verwijderen. De maximale hoeveelheid "
+"verschuiving is evenredig met de dichtheid van de gegevens. Met andere "
+"woorden, de maximale verschuiving treedt op in de modus van de dataset en er "
+"treedt weinig tot geen verschuiving op in locaties waar er geen overlap is."
+
+msgctxt "FlexplotForm|"
+msgid "Visual Statistics"
+msgstr "Visuele Statistieken"
+
+msgctxt "FlexplotForm|"
+msgid "Should 95% confidence intervals be displayed?"
+msgstr "Moeten 95% betrouwbaarheidsintervallen worden weergegeven?"
+
+msgctxt "FlexplotForm|"
+msgid "A non-parametric loess line"
+msgstr "Een nonparametrische loesslijn"
+
+msgctxt "FlexplotForm|"
+msgid "A straight (regression) line"
+msgstr "Een rechte (regressie) lijn"
+
+msgctxt "FlexplotForm|"
+msgid ""
+"A line that includes both a linear effect and a quadratic (squared) term"
+msgstr ""
+"Een lijn die zowel een lineair effect als een kwadratische (gekwadrateerde) "
+"term bevat"
+
+msgctxt "FlexplotForm|"
+msgid "A line that includes a linear, squared, and cubed term"
+msgstr "Een lijn met een lineaire, gekwadrateerde en gekubde term"
+
+msgctxt "FlexplotForm|"
+msgid "No line"
+msgstr "Geen lijn"
+
+msgctxt "FlexplotForm|"
+msgid ""
+"The type of fitted line displayed when the x axis is a numeric variable. "
+"These can be one of the following:"
+msgstr ""
+"Het type gepaste lijn dat wordt weergegeven wanneer de x-as een numerieke "
+"variabele is. Dit kan één van de volgende zijn:"
+
+msgctxt "FlexplotForm|"
+msgid ""
+"Horizontal lines are displayed at the 25/75th percentiles, with a dot for "
+"the median"
+msgstr ""
+"Horizontale lijnen worden weergegeven bij de 25/75e percentielen, met een "
+"punt voor de mediaan"
+
+msgctxt "FlexplotForm|"
+msgid ""
+"Horizontal lines are displayed at +1/-1 standard deviations from the mean, "
+"with a dot for the mean"
+msgstr ""
+"Horizontale lijnen worden weergegeven op +1/-1 standaardafwijkingen van het "
+"gemiddelde, met een punt voor het gemiddelde"
+
+msgctxt "FlexplotForm|"
+msgid "Other Plot Controls"
+msgstr "Overige Figuurbesturing"
+
+msgctxt "FlexplotForm|"
+msgid ""
+"the type of GGplot theme to use when displaying the data. Can be one of the "
+"following:"
+msgstr ""
+"het type GGplot-thema dat gebruikt moet worden om de gegevens weer te geven. "
+"Kan één van de volgende zijn:"
+
+msgctxt "FlexplotForm|"
+msgid ""
+"Ghost lines are a visual aid that can be used when doing panelled plots. "
+"Ghost lines simply repeat the fitted line from one panel across the other "
+"panels to make it easier to make comparisons across panels."
+msgstr ""
+"Spooklijnen zijn een visueel hulpmiddel dat gebruikt kan worden bij "
+"paneelfiguren. Spooklijnen herhalen gewoon de gepaste lijn van het ene "
+"paneel over de andere panelen om het gemakkelijker te maken om "
+"vergelijkingen te maken tussen panelen."
+
+msgctxt "raincloudPlots|"
+msgid ""
+"The output is a raincloud plot for each dependent variable. Optionally, "
+"there is a table with statistics for each plot."
+msgstr ""
+"De uitvoer is een regenwolkfiguur voor elke afhankelijke variabele. "
+"Optioneel is er een tabel met statistieken voor elke figuur."
+
+msgctxt "raincloudPlots|"
+msgid ""
+"How can I re-use my elaborate, customized plot settings for a different "
+"dataset?"
+msgstr ""
+"Hoe kan ik mijn uitgebreide, aangepaste figuurinstellingen hergebruiken voor "
+"een andere dataset?"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"Suppose that you have two datasets A and B (in separate JASP files) for "
+"which you want to create the same raincloud plot.<br>Further, suppose that "
+"you already have a raincloud plot for dataset A and now you want the same "
+"one for dataset B.<br>There are two ways in which you can achieve this "
+"without having to specify the custom plot settings all over again."
+msgstr ""
+"Stel dat u twee datasets A en B hebt (in aparte JASP-bestanden) waarvoor u "
+"dezelfde regenwolkfiguur wilt maken.<br>Verder, stel dat u al een "
+"regenwolkfiguur hebt voor dataset A en nu wilt u dezelfde voor dataset B."
+"<br>Er zijn twee manieren waarop u dit kunt bereiken zonder dat u de "
+"aangepaste figuurinstellingen helemaal opnieuw hoeft op te geven."
+
+msgctxt "raincloudPlots|"
+msgid ""
+"1) If dataset B only has a different dependent variable but is otherwise "
+"identical,<br>then you can copy and paste this variable from the JASP file "
+"for dataset B into the JASP file for dataset A (see Edit Data header menu in "
+"JASP).<br>Next, select the newly created dependent variable in dataset A as "
+"an additional dependent variable for the raincloud plot."
+msgstr ""
+"1) Als dataset B alleen een andere afhankelijke variabele heeft maar verder "
+"identiek is,<br>dan kunt u deze variabele kopiëren en plakken uit het JASP "
+"bestand voor dataset B in het JASP bestand voor dataset A (zie het Edit Data "
+"header menu in JASP).<br>Next selecteer de nieuw aangemaakte afhankelijke "
+"variabele in dataset A als een extra afhankelijke variabele voor de "
+"regenwolk figuur."
+
+msgctxt "raincloudPlots|"
+msgid ""
+"2) If dataset B is rather different from dataset A<br>(e.g. primary factor "
+"has different name and additional levels or there are fewer observations "
+"with different IDs),<br>then you have to take a different approach."
+"<br>First, make a copy of the JASP file for dataset A (called target file in "
+"the following).<br>Second, open this target file. It should show the "
+"raincloud plot as specified for dataset A.<br>Third, go to the Edit Data "
+"header menu and _delete the entire dataset A_.<br>Fourth, go to the JASP "
+"file for dataset B and copy-paste its data to the target file.<br>Fifth, "
+"choose the dependent variables, primary and secondary factor, covariate, and "
+"ID for the raincloud plot.<br>Importantly, though, all the other "
+"specifications like point spread or custom interval limits should still be "
+"present from the raincloud plot for dataset A."
+msgstr ""
+"2) Als dataset B nogal verschilt van dataset A<br>(de primaire factor heeft "
+"bijvoorbeeld een andere naam en aanvullende niveaus of er zijn minder "
+"waarnemingen met verschillende ID's),<br>dan moet je een andere aanpak "
+"kiezen.<br>Eerst, maak een kopie van het JASP-bestand voor dataset A (hierna "
+"doelbestand genoemd).<br>Open vervolgens dit doelbestand. Het zou de "
+"regenwolkfiguur moeten tonen zoals gespecificeerd voor dataset A.<br>Ten "
+"derde: ga naar het headermenu Gegevens bewerken en _verwijder de volledige "
+"dataset A_.<br>Ten vierde: ga naar het JASP-bestand voor dataset B en "
+"kopieer en plak de gegevens ervan naar het doelbestand.<br>Kies ten vijfde "
+"de afhankelijke variabelen, primaire en secundaire factor, covariaat en ID "
+"voor de regenwolkfiguur.<br>Het is echter belangrijk dat alle andere "
+"specificaties, zoals puntspreiding of aangepaste intervallimieten, nog "
+"steeds hetzelfde zijn aanwezig uit de regenwolkfiguur voor dataset A."
+
+msgctxt "raincloudPlots|"
+msgid "References"
+msgstr "Referenties"
+
+msgctxt "raincloudPlots|"
+msgid "Input"
+msgstr "Invoer"
+
+msgctxt "raincloudPlots|"
+msgid "Dependent Variables"
+msgstr "Afhankelijke Variabelen"
+
+msgctxt "raincloudPlots|"
+msgid "Select all the variables that you want to plot."
+msgstr "Selecteer alle variabelen die je wilt plotten."
+
+msgctxt "raincloudPlots|"
+msgid "Primary Factor"
+msgstr "Primaire Factor"
+
+msgctxt "raincloudPlots|"
+msgid "Its levels are shown on the x-axis (y-axis for horizontal plot)."
+msgstr "De niveaus worden weergegeven op de x-as (y-as voor horizontale plot)."
+
+msgctxt "raincloudPlots|"
+msgid "Secondary Factor"
+msgstr "Secundaire Factor"
+
+msgctxt "raincloudPlots|"
+msgid "Its levels are color coded."
+msgstr "De niveaus zijn kleurgecodeerd."
+
+msgctxt "raincloudPlots|"
+msgid "Covariate"
+msgstr "Covariaat"
+
+msgctxt "raincloudPlots|"
+msgid "Points are color coded according to this."
+msgstr "Punten krijgen op basis hiervan een kleurcode."
+
+msgctxt "raincloudPlots|"
+msgid "ID"
+msgstr "ID"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"Select a participant/observation ID in your dataset, to connect individual "
+"observations (points) accross the levels of the primary factor. Otherwise, "
+"you do not need this."
+msgstr ""
+"Selecteer een deelnemer/waarneming-ID in je dataset om individuele "
+"waarnemingen (punten) te verbinden over de niveaus van de primaire factor. "
+"Anders heb je dit niet nodig."
+
+msgctxt "raincloudPlots|"
+msgid "General"
+msgstr "Algemeen"
+
+msgctxt "raincloudPlots|"
+msgid "Color palette"
+msgstr "Kleurenpalet"
+
+msgctxt "raincloudPlots|"
+msgid "How to color code the levels of the secondary factor."
+msgstr "Hoe kleurcodeer je de niveaus van de secundaire factor."
+
+msgctxt "raincloudPlots|"
+msgid "Covariate palette"
+msgstr "Covariaat palet"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"How to color code the covariate. 'Viridis' works good for both discrete and "
+"continuous covariates."
+msgstr ""
+"Hoe de covariaat van een kleurcode te voorzien. 'Viridis' werkt goed voor "
+"zowel discrete als continue covariaten."
+
+msgctxt "raincloudPlots|"
+msgid "Apply color palette to primary factor"
+msgstr "Kleurenpalet toepassen op primaire factor"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"Applies the color palette to the levels of the primary factor. Otherwise, "
+"the plot stays black and white.<br>This option is superseeded by a secondary "
+"factor; then color coding is according to that."
+msgstr ""
+"Past het kleurenpalet toe op de niveaus van de primaire factor. Anders "
+"blijft de plot zwart-wit.<br>Deze optie wordt vervangen door een secundaire "
+"factor; dan is de kleurcodering overeenkomstig."
+
+msgctxt "raincloudPlots|"
+msgid "Horizontal plot"
+msgstr "Horizontale figuur"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"Plots the dependent variable axis horizontally, at the bottom of the plot."
+"<br>This is where the raincloud plot gets its name from: It will look like "
+"the points are raining from the violin and box (cloud)."
+msgstr ""
+"Zet de as van de afhankelijke variabele horizontaal uit, onderaan de figuur."
+"<br>Daar dankt de regenwolkfiguur zijn naam aan: het lijkt alsof de punten "
+"uit de viool en de box (wolk) regenen."
+
+msgctxt "raincloudPlots|"
+msgid "Table with statistics"
+msgstr "Tabel met statistieken"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"Shows a table under the plot with statistics per cloud, like number of "
+"observations or median.<br>If you select 'Mean' or 'Interval around mean' "
+"(see Advanced Section), they will also be shown here."
+msgstr ""
+"Toont een tabel onder de plot met statistieken per wolk, zoals het aantal "
+"waarnemingen of de mediaan.<br>Als u 'Gemiddelde' of 'Interval rond "
+"gemiddelde' selecteert (zie Geavanceerd gedeelte), worden deze hier ook "
+"getoond."
+
+msgctxt "raincloudPlots|"
+msgid ""
+"Shows the box statistics in the table: lower whisker, 25th percentile, "
+"median, 75th percentile, upper whisker.<br>It can be helpful to un-check "
+"this if you are also working with 'Interval around mean' (see Advanced "
+"Section)."
+msgstr ""
+"Toont de box statistieken in de tabel: onderste snorhaar, 25e percentiel, "
+"mediaan, 75e percentiel, bovenste snorhaar.<br>Het kan handig zijn om dit "
+"uit te vinken als u ook werkt met 'Interval rond gemiddelde' (zie "
+"Geavanceerd gedeelte)."
+
+msgctxt "raincloudPlots|"
+msgid "Cloud Elements"
+msgstr "Wolk Elementen"
+
+msgctxt "raincloudPlots|"
+msgid "Show violin"
+msgstr "Toon viool"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"Whether or not the violin should be shown. If un-checked, opacity is set to "
+"0 and outline to 'none'."
+msgstr ""
+"Of de viool al dan niet moet worden getoond. Indien niet aangevinkt, wordt "
+"de opaciteit ingesteld op 0 en de contour op 'geen'."
+
+msgctxt "raincloudPlots|"
+msgid "Show box"
+msgstr "Toon box"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"Whether or not the box should be shown. If un-checked, opacity is set to 0 "
+"and outline to 'none'.<br>An interval around the mean disables the box "
+"altogether."
+msgstr ""
+"Of de box wel of niet getoond moet worden. Indien niet aangevinkt, wordt de "
+"opaciteit ingesteld op 0 en de contour op 'geen'.<br>Een interval rond het "
+"gemiddelde schakelt de box helemaal uit."
+
+msgctxt "raincloudPlots|"
+msgid ""
+"Whether or not the points of a cloud should be shown. If un-checked, opacity "
+"is set to 0.<br>If you have many, many points, it can be helpful to hide "
+"them."
+msgstr ""
+"Of de punten van een wolk wel of niet getoond moeten worden. Indien niet "
+"aangevinkt, wordt de transparantie ingesteld op 0.<br>Als u heel veel punten "
+"heeft, kan het handig zijn om deze te verbergen."
+
+msgctxt "raincloudPlots|"
+msgid "Element Settings"
+msgstr "Elementopties"
+
+msgctxt "raincloudPlots|"
+msgid "Nudge"
+msgstr "Duwtje"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"The nudge for violin, box, and point determines how far the elements are "
+"nudged from the center (axis tick).<br>By default, the box is in the center "
+"(nudge = 0) and the violin is nudged to the right. The points are nudged to "
+"the left of the box.<br>With a custom orientation (see Advanced section), "
+"the points get centered (nudge fixed to 0). Violin and box are nudged "
+"depending on orientation: left or right."
+msgstr ""
+"Het duwtje voor de viool, box en punt bepaalt hoe ver de elementen vanuit "
+"het midden worden verschoven (astik).<br>Standaard bevindt de box zich in "
+"het midden (duwtje = 0) en wordt de viool naar rechts geduwd. De punten "
+"worden naar de linkerkant van het vak verschoven.<br>Met een aangepaste "
+"oriëntatie (zie het gedeelte Geavanceerd) worden de punten gecentreerd "
+"(verplaatsing vast op 0). Viool en box worden afhankelijk van de oriëntatie "
+"een duwtje gegeven: links of rechts."
+
+msgctxt "raincloudPlots|"
+msgid "Height, Width, and Spread"
+msgstr "Hoogte, breedte en spreiding"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"These settings determine the respective properties of the elements:"
+"<br><br>How high should the violin peak? (Does not change the proportions of "
+"the probability density.)<br>With a custom orientation to the left (see "
+"Advanced Section), it can be helpful to decrease the height if the violin "
+"overlaps with axis ticks.<br><br>How wide should the box be?<br><br>How wide "
+"should the points spread? I.e., how jittered should they be along the x-axis "
+"(y-axis if horizontal plot?.<br>Note, that this still correctly shows the "
+"values of the points on the dependent variable axis.<br>(If you would also "
+"like y-jitter see the 'Jitter' option for points.)"
+msgstr ""
+"Deze instellingen bepalen de respectievelijke eigenschappen van de elementen:"
+"<br><br>Hoe hoog moet de viool pieken? (Hiermee worden de verhoudingen van "
+"de waarschijnlijkheidsdichtheid niet gewijzigd.)<br>Met een aangepaste "
+"oriëntatie naar links (zie de geavanceerde sectie), kan het handig zijn om "
+"de hoogte te verkleinen als de viool overlapt met astikken.<br><br> Hoe "
+"breed moet de box zijn?<br><br>Hoe breed moeten de punten zich verspreiden? "
+"Dat wil zeggen: hoe verschoven moeten ze zijn langs de x-as (y-as als het "
+"horizontaal is getekend?).<br>Merk op dat dit nog steeds correct de waarden "
+"van de punten op de afhankelijke variabele as weergeeft.<br>(Als u dat ook "
+"zou doen zoals y-jitter, zie de optie 'Verschuiving' voor punten.)"
+
+msgctxt "raincloudPlots|"
+msgid "Box Padding"
+msgstr "Box Opvulling"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"With a secondary factor, there will be a box for each factor level. With the "
+"padding, you can change the spacing between theses boxes.<br>Increasing the "
+"padding will - visually - decrease the box width. If you want to keep box "
+"width constant, also increase the box width."
+msgstr ""
+"Bij een secundaire factor is er voor elk factorniveau een box. Met de "
+"opvulling kun je de afstand tussen deze boxen wijzigen.<br>Het vergroten van "
+"de opvulling zal - visueel - de breedte van de box verkleinen. Als u de "
+"boxbreedte constant wilt houden, vergroot dan ook de boxbreedte."
+
+msgctxt "raincloudPlots|"
+msgid "Point Size"
+msgstr "Puntgrootte"
+
+msgctxt "raincloudPlots|"
+msgid "We recommend a greater size, the fewer points you have."
+msgstr "We raden een grotere maat aan, hoe minder punten je hebt."
+
+msgctxt "raincloudPlots|"
+msgid "Opacity"
+msgstr "Opaciteit"
+
+msgctxt "raincloudPlots|"
+msgid "Increase this to _decrease_ the transparency of the respective element."
+msgstr ""
+"Verhoog dit om de transparantie van het respectieve element te _verlagen_."
+
+msgctxt "raincloudPlots|"
+msgid "Outline and Outline Width"
+msgstr "Contouren en Contourbreedte"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"Would you like the outline to match the 'Color palette', be 'black', or have "
+"'none' at all?<br>The width determines how thick the outline is."
+msgstr ""
+"Wilt u dat de contour overeenkomt met het 'Kleurenpalet', 'zwart' is, of dat "
+"er helemaal geen contour is?<br>De breedte bepaalt hoe dik de contour is."
+
+msgctxt "raincloudPlots|"
+msgid "Violin Smoothing"
+msgstr "Viool Gladstrijking"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"This percentage determines the smoothness of the probability density.<br>The "
+"lower, the stronger it is influenced by the presence/absence of individual "
+"points."
+msgstr ""
+"Dit percentage bepaalt de gladheid van de kansdichtheid.<br>Hoe lager, hoe "
+"sterker deze wordt beïnvloed door de aan/afwezigheid van individuele punten."
+
+msgctxt "raincloudPlots|"
+msgid "Point Jitter"
+msgstr "Puntverschuiving"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"Use this with care!<br>It slightly jitters the points along the dependent "
+"variable axis. This means that the position of the points no longer matches "
+"the values of the observations.<br>If you want to have less overlap between "
+"the points while keeping an accurate visualization, increases the point "
+"spread.<br>Using point jitter can be useful in some cases. For example, if "
+"you are working with likert data."
+msgstr ""
+"Ga hier voorzichtig mee om!<br>De punten langs de afhankelijke variabele as "
+"worden enigszins verschoven. Dit betekent dat de positie van de punten niet "
+"langer overeenkomt met de waarden van de waarnemingen.<br>Als u minder "
+"overlap tussen de punten wilt hebben en toch een nauwkeurige visualisatie "
+"wilt behouden, vergroot u de puntspreiding.<br>Het gebruik van "
+"puntverschuiving kan nuttig zijn in sommige gevallen. Bijvoorbeeld als u met "
+"likert-gegevens werkt."
+
+msgctxt "raincloudPlots|"
+msgid "ID Lines Width"
+msgstr "ID Lijnen Breedte"
+
+msgctxt "raincloudPlots|"
+msgid "Determines how thick the lines are."
+msgstr "Bepaalt hoe dik de lijnen zijn."
+
+msgctxt "raincloudPlots|"
+msgid "Violin"
+msgstr "Viool"
+
+msgctxt "raincloudPlots|"
+msgid "Height"
+msgstr "Hoogte"
+
+msgctxt "raincloudPlots|"
+msgid "Outline"
+msgstr "Contour"
+
+msgctxt "raincloudPlots|"
+msgid "black"
+msgstr "zwart"
+
+msgctxt "raincloudPlots|"
+msgid "none"
+msgstr "geen"
+
+msgctxt "raincloudPlots|"
+msgid "Outline width"
+msgstr "Breedte van contour"
+
+msgctxt "raincloudPlots|"
+msgid "Smoothing"
+msgstr "Gladheid"
+
+msgctxt "raincloudPlots|"
+msgid "Box"
+msgstr "Box"
+
+msgctxt "raincloudPlots|"
+msgid "Width"
+msgstr "Breedte"
+
+msgctxt "raincloudPlots|"
+msgid "Padding"
+msgstr "Opvulling"
+
+msgctxt "raincloudPlots|"
+msgid "Point"
+msgstr "Punt"
+
+msgctxt "raincloudPlots|"
+msgid "Spread"
+msgstr "Spreiding"
+
+msgctxt "raincloudPlots|"
+msgid "Size"
+msgstr "Grootte"
+
+msgctxt "raincloudPlots|"
+msgid "Jitter"
+msgstr "Verschuiving"
+
+msgctxt "raincloudPlots|"
+msgid "ID lines"
+msgstr "ID lijnen"
+
+msgctxt "raincloudPlots|"
+msgid "Axes, Caption, and Plot Size"
+msgstr "Assen, Bijschrift en Figuurgrootte"
+
+msgctxt "raincloudPlots|"
+msgid "Custom limits for dependent variable axis:"
+msgstr "Aangepaste limieten voor afhankelijke variabele as:"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"Use this with care!<br>If your dataset has observations that lie outside of "
+"the specified, the plot will be truncated and it will not show these "
+"observations.<br>The limits you specify may only be applied approximately. "
+"For further fine-tuning of the axis, click the title of the plot where it "
+"says the name of dependent variable.<br>Then select 'Edit Image' in the drop "
+"down menu and then go to the headers 'x-axis' or 'y-axis'."
+msgstr ""
+"Ga hier zorgvuldig mee om!<br>Als uw dataset waarnemingen bevat die buiten "
+"de opgegeven waarden liggen, wordt de grafiek afgekapt en worden deze "
+"waarnemingen niet weergegeven.<br>De door u opgegeven limieten mogen slechts "
+"bij benadering worden toegepast. Voor verdere verfijning van de as klikt u "
+"op de titel van de grafiek waar de naam van de afhankelijke variabele staat."
+"<br>Selecteer vervolgens 'Afbeelding bewerken' in het vervolgkeuzemenu en ga "
+"vervolgens naar de kop 'x-as' of 'y-as'."
+
+msgctxt "raincloudPlots|"
+msgid "from"
+msgstr "van"
+
+msgctxt "raincloudPlots|"
+msgid "to"
+msgstr "tot"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"Limits may only be applied approximately.\n"
+"For further fine-tuning of the axis, click the title of the plot\n"
+"where it says the name of dependent variable.\n"
+"Then select 'Edit Image' in the drop down menu and\n"
+"then go to the headers 'x-axis' or 'y-axis'."
+msgstr ""
+"Limieten kunnen alleen bij benadering worden toegepast.\n"
+"Voor verdere verfijning van de as klik je op de titel van de plot\n"
+"waar de naam van de afhankelijke variabele staat.\n"
+"Selecteer vervolgens 'Afbeelding bewerken' in het vervolgkeuzemenu en\n"
+"ga dan naar de koppen 'x-as' of 'y-as'."
+
+msgctxt "raincloudPlots|"
+msgid "Show caption"
+msgstr "Toon bijschrift"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"The caption provides important information about the plot such as warnings, "
+"if there are any.<br>We strongly recommend to leave this checkbox checked "
+"and to only un-check it if you are otherwise happy with the plot and want to "
+"export it."
+msgstr ""
+"Het bijschrift geeft belangrijke informatie over de figuur, zoals "
+"waarschuwingen, als die er zijn.<br>We raden sterk aan om dit selectievakje "
+"aangevinkt te laten en alleen uit te vinken als u verder tevreden bent met "
+"de figuur en het wilt exporteren."
+
+msgctxt "raincloudPlots|"
+msgid "Plot Size: Width and Height"
+msgstr "Figuurgrootte: Breedte en Hoogte"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"This also includes the legend (if there is color coding) and the caption."
+"<br>While you can also change the size of a JASP plot with your mouse, the "
+"precise specification of width and height allows you to exactly reproduce a "
+"plot."
+msgstr ""
+"Dit omvat ook de legenda (als er kleurcodering is) en het bijschrift."
+"<br>Hoewel u de grootte van een JASP-figuur ook kunt veranderen met uw muis, "
+"kunt u met de precieze specificatie van breedte en hoogte een plot exact "
+"reproduceren."
+
+msgctxt "raincloudPlots|"
+msgid "Plot Size"
+msgstr "Figuurgrootte"
+
+msgctxt "raincloudPlots|"
+msgid "Advanced"
+msgstr "Geavanceerd"
+
+msgctxt "raincloudPlots|"
+msgid "Mean"
+msgstr "Gemiddelde"
+
+msgctxt "raincloudPlots|"
+msgid "Whether to also show a mean for each cloud."
+msgstr "Of ook een gemiddelde voor elke wolk moet worden weergegeven."
+
+msgctxt "raincloudPlots|"
+msgid "Position"
+msgstr "Positie"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"Use a 'Custom' position to have the mean placed inside of the box - even if "
+"you do not show the box.<br>In fact, the mean nudge and distance fields are "
+"synchronized with the box nudge and box fields, respectively.<br>Use the 'On "
+"axis ticks' position to have all means for each primary factor level on top "
+"of each other.<br>This can be useful if you want to show the change of "
+"secondary factor levels (e.g. groups) across the primary factor levels (e.g. "
+"time)."
+msgstr ""
+"Gebruik een 'Aangepaste' positie om het gemiddelde in de box te plaatsen, "
+"zelfs als u de box niet weergeeft.<br>In feite worden de velden voor het "
+"gemiddelde duwtje en de afstand gesynchroniseerd met respectievelijk het box "
+"duwtje en de box.< br>Gebruik de positie 'Op de as' om alle gemiddelden voor "
+"elk primair factorniveau boven elkaar te hebben.<br>Dit kan handig zijn als "
+"u de verandering van secundaire factorniveaus (bijvoorbeeld groepen) over "
+"het primaire factorniveau wilt weergeven factorniveaus (bijvoorbeeld tijd)."
+
+msgctxt "raincloudPlots|"
+msgid "Try different values to make your plot especially pretty."
+msgstr "Probeer verschillende waarden om je figuur extra mooi te maken."
+
+msgctxt "raincloudPlots|"
+msgid "Mean Lines: Width"
+msgstr "Gemiddelde Lijnen: Breedte"
+
+msgctxt "raincloudPlots|"
+msgid "See outline width of box and violin as well as ID lines width."
+msgstr "Bekijk de contourbreedte van box en viool en de breedte van ID lijnen."
+
+msgctxt "raincloudPlots|"
+msgid "Custom"
+msgstr "Aangepast"
+
+msgctxt "raincloudPlots|"
+msgid "Distance"
+msgstr "Afstand"
+
+msgctxt "raincloudPlots|"
+msgid "On axis ticks"
+msgstr "Op astikken"
+
+msgctxt "raincloudPlots|"
+msgid "Connect means with lines"
+msgstr "Verbind gemiddelden met lijnen"
+
+msgctxt "raincloudPlots|"
+msgid "Interval around mean"
+msgstr "Intervan rond gemiddelde"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"Whether to also show an interval around the mean.<br>This hides and disables "
+"the box."
+msgstr ""
+"Of ook een interval rond het gemiddelde moet worden getoond.<br>Hiermee "
+"wordt de box verborgen en uitgeschakeld."
+
+msgctxt "raincloudPlots|"
+msgid "Confidence interval"
+msgstr "Betrouwbaarheidsinterval"
+
+msgctxt "raincloudPlots|"
+msgid "Interval line width"
+msgstr "Interval lijnbreedte"
+
+msgctxt "raincloudPlots|"
+msgid "Determines the thickness of the interval lines."
+msgstr "Bepaalt de dikte van de intervallijnen."
+
+msgctxt "raincloudPlots|"
+msgid "Width of interval whiskers depends on mean distance."
+msgstr "De breedte van interval snorharen hangt af van de gemiddelde afstand."
+
+msgctxt "raincloudPlots|"
+msgid "Custom Cloud Orientation, Mean Interval Limits, and Cloud Color"
+msgstr "Aangepaste Wolkoriëntatie, Gemiddelde Intervalgrenzen en Wolkkleur"
+
+msgctxt "raincloudPlots|"
+msgid "How many clouds are currently shown?"
+msgstr "Hoeveel wolken worden er momenteel getoond?"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"To apply custom cloud orientation or custom mean intervals, you first must "
+"specify the number of clouds that are currently shown in the plot.<br>If the "
+"number you entered does not match the number of clouds in the plot, the plot "
+"caption will show a warning and you can correct your entry.<br>The number "
+"you specify determines the number of rows in the table."
+msgstr ""
+"Om een aangepaste wolkenoriëntatie of aangepaste gemiddelde intervallen toe "
+"te passen, moet u eerst het aantal wolken opgeven dat momenteel in de figuur "
+"wordt getoond.<br>Als het aantal wolken dat u hebt opgegeven niet "
+"overeenkomt met het aantal wolken in de figuur, zal de bijschrift een "
+"waarschuwing tonen en kunt u uw invoer corrigeren.<br>Het aantal dat u "
+"opgeeft bepaalt het aantal rijen in de tabel."
+
+msgctxt "raincloudPlots|"
+msgid ""
+"In the table, you can then specify the custom orientation ('L' vs. 'R') for "
+"each cloud as well as custom lower and upper interval limits for each mean."
+"<br>Make sure to also check the corresponding checkboxes 'Apply custom "
+"orientation' or 'Apply custom mean interval limits'.<br>Otherwise, your "
+"input into the table will not be applied."
+msgstr ""
+"In de tabel kunt u dan de aangepaste oriëntatie ('L' vs. 'R') voor elke wolk "
+"opgeven, evenals aangepaste onder- en bovengrenzen voor het interval voor "
+"elk gemiddelde.<br>Zorg ervoor dat u ook de corresponderende selectievakjes "
+"'Aangepaste oriëntatie toepassen' of 'Aangepaste intervalgrenzen voor "
+"gemiddelden toepassen' aanvinkt.<br> Anders wordt uw invoer in de tabel niet "
+"toegepast."
+
+msgctxt "raincloudPlots|"
+msgid ""
+"The order in which the rows of the table are mapped to the clouds in the "
+"plot is as follows:<br>Suppose, there are three times of measurement "
+"(primary factor): pre, post, and follow-up.<br>Further, there are two "
+"species (secondary factor): alpha and beta.<br>This means that there are 6 "
+"clouds, in the following order:<br>pre-alpha<br>pre-beta<br>post-"
+"alpha<br>post-beta<br>follow-up-alpha<br>follow-up-beta<br><br>In this "
+"example you could now specify the odd rows as 'L' and the even rows as 'R'."
+"<br>That way, at each time point, the left cloud would be alpha and the "
+"right cloud would be beta."
+msgstr ""
+"De volgorde waarin de rijen van de tabel worden toegewezen aan de wolken in "
+"de grafiek is als volgt:<br>Stel dat er drie metingen zijn (primaire "
+"factor): vóór, na en follow-up.<br>Verder , zijn er twee soorten (secundaire "
+"factor): alfa en bèta.<br>Dit betekent dat er zes wolken zijn, in de "
+"volgende volgorde:<br>pre-alfa<br>pre-bèta<br>post-alfa<br >post-"
+"beta<br>follow-up-alpha<br>follow-up-bèta<br><br>In dit voorbeeld kunt u nu "
+"de oneven rijen specificeren als 'L' en de even rijen als 'R'.< br>Op die "
+"manier zou op elk tijdstip de linkerwolk alfa zijn en de rechterwolk bèta."
+
+msgctxt "raincloudPlots|"
+msgid ""
+"If you have a 2x2 design (e.g. no follow-up in as primary factor), then a "
+"useful custom orientation could be LLRR.<br>That way, both the alpha and the "
+"beta cloud at time point pre would be left and at time point they would be "
+"right.<br>Combine this with ID input to connect the individual observations "
+"over time.<br>They will then run between the two clouds on the left to the "
+"two clouds on the right."
+msgstr ""
+"Als je een 2x2-ontwerp hebt (bijvoorbeeld geen follow-up als primaire "
+"factor), dan zou LLRR een nuttige aangepaste oriëntatie kunnen zijn.<br>Op "
+"die manier zouden zowel de alfa- als de bètawolk op het tijdstip vóór "
+"blijven en op dat moment op het punt dat ze gelijk zouden hebben."
+"<br>Combineer dit met ID-invoer om de individuele waarnemingen in de loop "
+"van de tijd met elkaar te verbinden.<br>Ze lopen dan tussen de twee wolken "
+"aan de linkerkant naar de twee wolken aan de rechterkant."
+
+msgctxt "raincloudPlots|"
+msgid ""
+"Any custom orientation or mean intervals will be applied to the plot of "
+"every dependent variable.<br>How can you specify different custom mean "
+"intervals for two dependent variables?<br>For this, you can duplicate the "
+"analysis (see symbol: white plus on green background),<br>only select one "
+"dependent variable in each version, and specify the custom intervals "
+"separately."
+msgstr ""
+"Elke aangepaste oriëntatie of gemiddelde intervallen worden toegepast op de "
+"grafiek van elke afhankelijke variabele.<br>Hoe kunt u verschillende "
+"aangepaste gemiddelde intervallen opgeven voor twee afhankelijke variabelen?"
+"<br>Hiervoor kunt u de analyse dupliceren (zie symbool: wit plusteken op "
+"groene achtergrond),<br>selecteer slechts één afhankelijke variabele in elke "
+"versie en geef de aangepaste intervallen afzonderlijk op."
+
+msgctxt "raincloudPlots|"
+msgid ""
+"For custom cloud colors, just enter the hexcode you want. This features only "
+"works when there is no Secondary Factor."
+msgstr ""
+"Voor aangepaste wolkenkleuren voer je gewoon de hexcode in die je wilt. Deze "
+"functie werkt alleen als er geen Secundaire Factor is."
+
+msgctxt "raincloudPlots|"
+msgid "Apply custom orientation"
+msgstr "Aangepaste oriëntatie toepassen"
+
+msgctxt "raincloudPlots|"
+msgid "Apply custom mean interval limits"
+msgstr "Aangepaste gemiddelde intervalgrenzen toepassen"
+
+msgctxt "raincloudPlots|"
+msgid "Apply custom colors"
+msgstr "Aangepaste kleuren toepassen"
+
+msgctxt "raincloudPlots|"
+msgid "Cloud"
+msgstr "Wolk"
+
+msgctxt "raincloudPlots|"
+msgid "Orientation"
+msgstr "Oriëntatie"
+
+msgctxt "raincloudPlots|"
+msgid "Lower Limit"
+msgstr "Ondergrens"
+
+msgctxt "raincloudPlots|"
+msgid "Upper Limit"
+msgstr "Bovengrens"
+
+msgctxt "raincloudPlots|"
+msgid "Color"
+msgstr "Kleur"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"For customization, the cloud order is as follows:\n"
+"For each level of the Primary Factor,\n"
+"go through all levels of the Secondary Factor.\n"
+"For example, with a 2 (Primary: X, Y) x 2 (Secondary: i, ii) design,\n"
+"there are four clouds, A to D, with:\n"
+"A = Xi, B = Xii, C = Yi, D = Yii.\n"
+"\n"
+"Custom orientation:\n"
+"Per default, all violins are right of the boxes.\n"
+"To customize this, specify 'L' or 'R' for each cloud.\n"
+"Applying the custom orientation sets Point Nudge to 0.\n"
+"\n"
+"Custom Color:\n"
+"Specify a hexcode. Only works when there is no Secondary Factor."
+msgstr ""
+"Voor maatwerk is de volgorde van de wolken als volgt:\n"
+"Voor elk niveau van de Primaire Factor,\n"
+"doorloopt u alle niveaus van de Secundaire Factor.\n"
+"Bijvoorbeeld, met een 2 (Primair: X, Y) x 2 (Secundair: i, ii) ontwerp,\n"
+"zijn er vier wolken, A tot D, met:\n"
+"A = Xi, B = Xii, C = Yi, D = Yii.\n"
+"\n"
+"Aangepaste oriëntatie:\n"
+"Standaard staan alle violen rechts van de boxen.\n"
+"Om dit aan te passen, geef je 'L' of 'R' op voor elke wolk.\n"
+"Als je de aangepaste oriëntatie toepast, wordt Puntduwtje op 0 gezet.\n"
+"\n"
+"Aangepaste kleur:\n"
+"Geef een hexcode op. Werkt alleen als er geen Secundaire Factor is."
+
+msgctxt "FlexplotForm|"
+msgid "95% confidende intervals"
+msgstr "95% betrouwbaarheidsintervallen"
+
+msgctxt "FlexplotForm|"
+msgid ""
+"Horizontal lines are displayed marking 95% confidence intervals for the mean"
+msgstr ""
+"Horizontale lijnen markeren 95% betrouwbaarheidsintervallen voor het "
+"gemiddelde"
+
+msgctxt "raincloudPlots|"
+msgid "Show legend"
+msgstr "Toon legenda"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"Shows the legend for the color-coding of the primary factor.<br>This option "
+"is superseeded by a secondary factor; then the legend is always added."
+msgstr ""
+"Toont de legenda voor de kleurcodering van de primaire factor.<br>Deze optie "
+"wordt overschreven door een secundaire factor; dan wordt de legenda altijd "
+"toegevoegd."
+
+msgctxt "raincloudPlots|"
+msgid "Show points"
+msgstr "Toon punten"
+
+msgctxt "raincloudPlots|"
+msgid "Standard error"
+msgstr "Standaardfout"
+
+msgctxt "FlexplotForm|"
+msgid "Tron"
+msgstr "Tron"
+
+msgctxt "raincloudPlots|"
+msgid "If you use this module, please cite it as:"
+msgstr "Als je deze module gebruikt, citeer hem dan als:"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"You can choose between a confidence interval, ±1 standard error, or ±1  "
+"standard deviation.<br>For the computation of the confidence interval/se/sd, "
+"within and between factors are determined based on the specifciation of the "
+"ID variable<br><h4>"
+msgstr ""
+"U kunt kiezen tussen een betrouwbaarheidsinterval, ±1 standaardfout, of ±1 "
+"standaard deviatie. De berekening van het betrouwbaarheiinterval/se/sd, "
+"binnen en tussen factors is gebaseerd op de ID variabele<br><h4>"
+
+msgctxt "raincloudPlots|"
+msgid "Standard deviation"
+msgstr "Standaardafwijking"
+
+msgctxt "jaspPlotBuilder|"
+msgid "References"
+msgstr "Referenties"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Plot 1"
+msgstr "Plot 1"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Repeated measurements"
+msgstr "Herhaalde metingen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "No"
+msgstr "Nee"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Yes"
+msgstr "Ja"
+
+msgctxt "jaspPlotBuilder|"
+msgid "X-Axis Variable"
+msgstr "X-as Variabele"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Y-Axis Variable"
+msgstr "Y-as Variabele"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Group Variable"
+msgstr "Groepsvariabele"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Split (Columns)"
+msgstr "Splitsen (Kolommen)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Split (Rows)"
+msgstr "Splitsen (Rijen)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Grid"
+msgstr "Raster"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Repeated Measures Factors"
+msgstr "Herhaalde Metingen Factoren"
+
+msgctxt "jaspPlotBuilder|"
+msgid "RM Factor"
+msgstr "RM-factor"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Repeated Measures Cells"
+msgstr "Herhaalde Metingen Cellen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Between Subject Factors"
+msgstr "Tussen-onderwerpen Factoren"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Covariates"
+msgstr "Covariaten"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Assign repeated measures components"
+msgstr "Componenten voor herhaalde metingen toewijzen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Repeated Measures Components"
+msgstr "Componenten voor herhaalde metingen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Data and geometries"
+msgstr "Gegevens en geometrieën"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Individual data points"
+msgstr "Individuele datapunten"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Required: X AND Y-Axis Variables"
+msgstr "Vereist: X- en Y-as Variabelen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Point size"
+msgstr "Puntgrootte"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Jitter height"
+msgstr "Jitterhoogte"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Jitter width"
+msgstr "Jitterbreedte"
+
+#, fuzzy
+msgctxt "jaspPlotBuilder|"
+msgid "Transparency"
+msgstr "Transparantie"
+
+#, fuzzy
+msgctxt "jaspPlotBuilder|"
+msgid "Dodge"
+msgstr "Ontwijk"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Black outline"
+msgstr "Zwarte omtrek"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Empty circles"
+msgstr "Lege cirkels"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Connect data points (requires repeated measures)"
+msgstr "Datapunten verbinden (vereist herhaalde metingen)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Line width"
+msgstr "Lijnbreedte"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Distributions (histogram, boxplot, violin)"
+msgstr "Verdelingen (histogram, boxplot, viool)"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Required: X OR Y-Axis Variable (histogram); X AND Y-Axis Variables (boxplot, "
+"violin)"
+msgstr ""
+"Vereist: X- of Y-as Variabele (histogram); X- en Y-as Variabelen (boxplot, "
+"viool)"
+
+#, fuzzy
+msgctxt "jaspPlotBuilder|"
+msgid "Histogram"
+msgstr "Histogram"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Check this option to create histogram for x or y variables. Histogram "
+"requires either X-Axis or X-Axis variable, but not both."
+msgstr ""
+"Vink deze optie aan om een histogram te maken voor x- of y-variabelen. Een "
+"histogram vereist een X-as- of Y-as-variabele, maar niet beide."
+
+#, fuzzy
+msgctxt "jaspPlotBuilder|"
+msgid "Number of bins"
+msgstr "Aantal klassen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Boxplot"
+msgstr "Boxplot"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Boxplot width"
+msgstr "Boxplotbreedte"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Whiskers width"
+msgstr "Snorhaarbreedte"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Show outliers"
+msgstr "Toon uitschieters"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Outlier coef"
+msgstr "Uitschieterscoëfficiënt"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Outlier size"
+msgstr "Uitschietergrootte"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Violin plot"
+msgstr "Vioolplot"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Check this option to add a violin plot to your visualization. Boxplot and "
+"violin plot require both x-axis and y-axis variables."
+msgstr ""
+"Vink deze optie aan om een vioolplot aan uw visualisatie toe te voegen. "
+"Boxplot en vioolplot vereisen zowel x-as- als y-as-variabelen."
+
+msgctxt "jaspPlotBuilder|"
+msgid "Scale method"
+msgstr "Schaalmethode"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Area"
+msgstr "Oppervlakte"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Count"
+msgstr "Aantal"
+
+#, fuzzy
+msgctxt "jaspPlotBuilder|"
+msgid "Width"
+msgstr "Breedte"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Draw quantiles"
+msgstr "Kwantielen tekenen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Trim violins"
+msgstr "Violen bijsnijden"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Amounts (count and sum)"
+msgstr "Hoeveelheden (aantal en som)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Required: X OR Y-Axis Variable"
+msgstr "Vereist: X- of Y-as Variabele"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Count bar"
+msgstr "Aantalbalk"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Enable to add a count bar to the plot."
+msgstr "Schakel in om een aantalbalk aan de plot toe te voegen."
+
+msgctxt "jaspPlotBuilder|"
+msgid "Bar width"
+msgstr "Balkbreedte"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Count dash"
+msgstr "Aantalstreepje"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Enable to add dashed lines to the plot."
+msgstr "Schakel in om stippellijnen aan de plot toe te voegen."
+
+msgctxt "jaspPlotBuilder|"
+msgid "Dash width"
+msgstr "Streepbreedte"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Black dash"
+msgstr "Zwart streepje"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Count dot"
+msgstr "Aantalpunt"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Dot size"
+msgstr "Puntgrootte"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Count line"
+msgstr "Aantallijn"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Black line"
+msgstr "Zwarte lijn"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Count area"
+msgstr "Aantaloppervlak"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Count value"
+msgstr "Aantalwaarde"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Font size"
+msgstr "Lettergrootte"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Accuracy"
+msgstr "Nauwkeurigheid"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Horizontal justification"
+msgstr "Horizontale uitlijning"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Vertical justification"
+msgstr "Verticale uitlijning"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Black text"
+msgstr "Zwarte tekst"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Sum bar"
+msgstr "Sombalk"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Enable to add a sum bar to the plot."
+msgstr "Schakel in om een sombalk aan de plot toe te voegen."
+
+msgctxt "jaspPlotBuilder|"
+msgid "Sum dash"
+msgstr "Somstreepje"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Sum dot"
+msgstr "Sompunt"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Enable to add sum dots to the plot."
+msgstr "Schakel in om sompunten aan de plot toe te voegen."
+
+msgctxt "jaspPlotBuilder|"
+msgid "Sum line"
+msgstr "Somlijn"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Enable to add a sum line to the plot."
+msgstr "Schakel in om een somlijn aan de plot toe te voegen."
+
+msgctxt "jaspPlotBuilder|"
+msgid "Sum area"
+msgstr "Somoppervlak"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Enable to add a sum area to the plot."
+msgstr "Schakel in om een somoppervlak aan de plot toe te voegen."
+
+msgctxt "jaspPlotBuilder|"
+msgid "Sum value"
+msgstr "Somwaarde"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Enable to add sum values to the plot."
+msgstr "Schakel in om somwaarden aan de plot toe te voegen."
+
+#, fuzzy
+msgctxt "jaspPlotBuilder|"
+msgid "Proportions"
+msgstr "Proporties"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Proportion mode"
+msgstr "Proportiemodus"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Absolute"
+msgstr "Absoluut"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Relative"
+msgstr "Relatief"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Bar stack"
+msgstr "Balkstapeling"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Reverse order"
+msgstr "Volgorde omkeren"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Area stack"
+msgstr "Oppervlaktestapeling"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Replace N/A"
+msgstr "N/A vervangen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Show as percentages"
+msgstr "Weergeven als percentages"
+
+#, fuzzy
+msgctxt "jaspPlotBuilder|"
+msgid "Mean"
+msgstr "Gemiddelde"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Mean bar"
+msgstr "Gemiddeldebalk"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Mean dash"
+msgstr "Gemiddeldestreepje"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Mean dot"
+msgstr "Gemiddeldepunt"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Mean line"
+msgstr "Gemiddeldelijn"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Mean area"
+msgstr "Gemiddeldeoppervlak"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Mean value"
+msgstr "Gemiddeldewaarde"
+
+#, fuzzy
+msgctxt "jaspPlotBuilder|"
+msgid "Median"
+msgstr "Mediaan"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Median bar"
+msgstr "Mediaanbalk"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Median dash"
+msgstr "Mediaanstreepje"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Median dot"
+msgstr "Mediaanpunt"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Median line"
+msgstr "Mediaanlijn"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Median area"
+msgstr "Mediaanoppervlak"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Median value"
+msgstr "Mediaanwaarde"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Error bars and ribbons (range, SD, SEM, 95% CI)"
+msgstr "Foutbalken en linten (bereik, SD, SEM, 95% BI)"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"The optimal dodge value is 0 if both X and Y-Axis Variables are continuous"
+msgstr ""
+"De optimale uitwijkwaarde is 0 als zowel X- als Y-as Variabelen continu zijn"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Range error bar"
+msgstr "Bereikfoutbalk"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Black lines"
+msgstr "Zwarte lijnen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "SD error bar"
+msgstr "SD-foutbalk"
+
+msgctxt "jaspPlotBuilder|"
+msgid "SEM error bar"
+msgstr "SEM-foutbalk"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Range ribbon"
+msgstr "Bereiklint"
+
+msgctxt "jaspPlotBuilder|"
+msgid "SD ribbon"
+msgstr "SD-lint"
+
+msgctxt "jaspPlotBuilder|"
+msgid "SEM ribbon"
+msgstr "SEM-lint"
+
+msgctxt "jaspPlotBuilder|"
+msgid "95% CI ribbon"
+msgstr "95% BI-lint"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Curve fit and reference lines"
+msgstr "Curve-fitten en referentielijnen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Required: individual data points (Curve fit)"
+msgstr "Vereist: individuele datapunten (curve-fit)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add curve fit"
+msgstr "Curve-fit toevoegen"
+
+#, fuzzy
+msgctxt "jaspPlotBuilder|"
+msgid "Method"
+msgstr "Methode"
+
+#, fuzzy
+msgctxt "jaspPlotBuilder|"
+msgid "Linear"
+msgstr "Lineair"
+
+msgctxt "jaspPlotBuilder|"
+msgid "LOESS"
+msgstr "LOESS"
+
+msgctxt "jaspPlotBuilder|"
+msgid "SE"
+msgstr "SE"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add reference line"
+msgstr "Referentielijn toevoegen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "X-axis intercept"
+msgstr "X-as intercept"
+
+msgctxt "jaspPlotBuilder|"
+msgid "e.g. 0.5, or c(1,2)"
+msgstr "bijv. 0,5 of c(1,2)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Y-axis intercept"
+msgstr "Y-as intercept"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Line color"
+msgstr "Lijnkleur"
+
+msgctxt "jaspPlotBuilder|"
+msgid "e.g. black, #ff5733"
+msgstr "bijv. zwart, #ff5733"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add identity line"
+msgstr "Identiteitslijn toevoegen"
+
+#, qt-format
+msgctxt "jaspPlotBuilder|"
+msgid "Note: For available colors, see %1this page%2"
+msgstr "Opmerking: voor beschikbare kleuren, zie %1deze pagina%2"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Axis settings and annotations"
+msgstr "Asinstellingen en annotaties"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Title"
+msgstr "Titel"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Enter x-axis title"
+msgstr "Voer x-as-titel in"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Limits"
+msgstr "Grenzen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "From"
+msgstr "Van"
+
+msgctxt "jaspPlotBuilder|"
+msgid "To"
+msgstr "Tot"
+
+msgctxt "jaspPlotBuilder|"
+msgid "By"
+msgstr "Per"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Labels"
+msgstr "Labels"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Shorten"
+msgstr "Inkorten"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Sort"
+msgstr "Sorteren"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Order"
+msgstr "Volgorde"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Rename labels"
+msgstr "Labels hernoemen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Original label"
+msgstr "Oorspronkelijk label"
+
+msgctxt "jaspPlotBuilder|"
+msgid "New label"
+msgstr "Nieuw label"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Enter y-axis title"
+msgstr "Voer y-as-titel in"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Breaks"
+msgstr "Ticks"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Rotate"
+msgstr "Roteren"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Enter the plot title here"
+msgstr "Voer hier de plottitel in"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Caption"
+msgstr "Bijschrift"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Annotation "
+msgstr "Annotatie"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Label"
+msgstr "Label"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Text"
+msgstr "Tekst"
+
+msgctxt "jaspPlotBuilder|"
+msgid "e.g. p = 0.1, $italic(p)==0.1$"
+msgstr "bijv. p = 0,1, $italic(p)==0.1$"
+
+#, fuzzy
+msgctxt "jaspPlotBuilder|"
+msgid "Position"
+msgstr "Positie"
+
+msgctxt "jaspPlotBuilder|"
+msgid "X-Axis"
+msgstr "X-as"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Y-Axis"
+msgstr "Y-as"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Column"
+msgstr "Kolom"
+
+msgctxt "jaspPlotBuilder|"
+msgid "<No Value>"
+msgstr "<Geen waarde>"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Row"
+msgstr "Rij"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Appearance"
+msgstr "Uiterlijk"
+
+#, fuzzy
+msgctxt "jaspPlotBuilder|"
+msgid "Size"
+msgstr "Grootte"
+
+#, fuzzy
+msgctxt "jaspPlotBuilder|"
+msgid "Color"
+msgstr "Kleur"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Theme, colors, size, and legend"
+msgstr "Thema, kleuren, grootte en legenda"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Theme and color"
+msgstr "Thema en kleur"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Theme"
+msgstr "Thema"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Font base size"
+msgstr "Basale lettergrootte"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Color settings"
+msgstr "Kleurinstellingen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Color by"
+msgstr "Kleuren op"
+
+#, fuzzy
+msgctxt "jaspPlotBuilder|"
+msgid "None"
+msgstr "Geen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Group variable"
+msgstr "Groepsvariabele"
+
+msgctxt "jaspPlotBuilder|"
+msgid "X variable"
+msgstr "X-variabele"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Y variable"
+msgstr "Y-variabele"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Split (column)"
+msgstr "Splitsen (kolom)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Split (rows)"
+msgstr "Splitsen (rijen)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Color schemes"
+msgstr "Kleurschema's"
+
+msgctxt "jaspPlotBuilder|"
+msgid "JASP colors: jaspPalette"
+msgstr "JASP-kleuren: jaspPalette"
+
+msgctxt "jaspPlotBuilder|"
+msgid "JASP colors: colorblind"
+msgstr "JASP-kleuren: kleurenblind"
+
+msgctxt "jaspPlotBuilder|"
+msgid "JASP colors: colorblind2"
+msgstr "JASP-kleuren: kleurenblind2"
+
+msgctxt "jaspPlotBuilder|"
+msgid "JASP colors: colorblind3"
+msgstr "JASP-kleuren: kleurenblind3"
+
+msgctxt "jaspPlotBuilder|"
+msgid "JASP colors: sportsTeamsNBA"
+msgstr "JASP-kleuren: sportteamsNBA"
+
+msgctxt "jaspPlotBuilder|"
+msgid "JASP colors: ggplot2"
+msgstr "JASP-kleuren: ggplot2"
+
+msgctxt "jaspPlotBuilder|"
+msgid "JASP colors: grandBudapest"
+msgstr "JASP-kleuren: grandBudapest"
+
+msgctxt "jaspPlotBuilder|"
+msgid "JASP colors: gray"
+msgstr "JASP-kleuren: grijs"
+
+msgctxt "jaspPlotBuilder|"
+msgid "JASP colors: blue"
+msgstr "JASP-kleuren: blauw"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Discrete: Friendly"
+msgstr "Discreet: Friendelijk"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Discrete: Seaside"
+msgstr "Discreet: Strand"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Discrete: Apple"
+msgstr "Discreet: Appel"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Discrete: Friendly Long"
+msgstr "Discreet: Friendelijk Lang"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Discrete: Okabe Ito"
+msgstr "Discreet: Okabe Ito"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Discrete: IBM"
+msgstr "Discreet: IBM"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Discrete: Metro"
+msgstr "Discreet: Metro"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Discrete: Candy"
+msgstr "Discreet: Snoep"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Discrete: Alger"
+msgstr "Discreet: Alger"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Discrete: Rainbow"
+msgstr "Discreet: Regenboog"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Continuous: Viridis"
+msgstr "Continu: Viridis"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Continuous: Magma"
+msgstr "Continu: Magma"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Continuous: Inferno"
+msgstr "Continu: Inferno"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Continuous: Plasma"
+msgstr "Continu: Plasma"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Continuous: Cividis"
+msgstr "Continu: Cividis"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Continuous: Rocket"
+msgstr "Continu: Raket"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Continuous: Mako"
+msgstr "Continu: Mako"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Continuous: Turbo"
+msgstr "Continu: Turbo"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Continuous: Blue Pink Yellow"
+msgstr "Continu: Blauw Roze Geel"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Diverging: Blue to Red"
+msgstr "Divergerend: Blauw naar Rood"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Diverging: Blue to Brown"
+msgstr "Divergerend: Blauw naar Bruin"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Diverging: BuRd"
+msgstr "Divergerend: BuRd"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Diverging: BuYlRd"
+msgstr "Divergerend: BuYlRd"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Diverging: Spectral"
+msgstr "Divergerend: Spectraal"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Diverging: Icefire"
+msgstr "Divergerend: Ijsvuur"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Custom colors"
+msgstr "Aangepaste kleuren"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Plot size"
+msgstr "Figuurgrootte"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Width (px)"
+msgstr "Breedte (px)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Height (px)"
+msgstr "Hoogte (px)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Margins"
+msgstr "Marges"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Top"
+msgstr "Boven"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Bottom"
+msgstr "Onder"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Left"
+msgstr "Links"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Right"
+msgstr "Rechts"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Legend"
+msgstr "Legenda"
+
+msgctxt "jaspPlotBuilder|"
+msgid "No legend"
+msgstr "Geen legenda"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Remove title"
+msgstr "Titel verwijderen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Split and grid control"
+msgstr "Splits- en rasterbediening"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Split control"
+msgstr "Splitsbediening"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Scale and axis settings"
+msgstr "Schaal- en asinstellingen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Scale range"
+msgstr "Schaalbereik"
+
+msgctxt "jaspPlotBuilder|"
+msgid "shared across all facets"
+msgstr "gedeeld over alle facetten"
+
+msgctxt "jaspPlotBuilder|"
+msgid "vary across X"
+msgstr "variëren over X"
+
+msgctxt "jaspPlotBuilder|"
+msgid "vary across Y"
+msgstr "variëren over Y"
+
+msgctxt "jaspPlotBuilder|"
+msgid "vary across both axes"
+msgstr "variëren over beide assen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Show axis lines"
+msgstr "Aslijnen tonen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "only on outer panels"
+msgstr "alleen op buitenste panelen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "on all X axes"
+msgstr "op alle X-assen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "on all Y axes"
+msgstr "op alle Y-assen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "on all axes"
+msgstr "op alle assen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Axis label visibility"
+msgstr "Zichtbaarheid aslabels"
+
+msgctxt "jaspPlotBuilder|"
+msgid "show on all axes"
+msgstr "toon op alle assen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "only on outer axes"
+msgstr "alleen op buitenste assen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "only on interior X axes"
+msgstr "alleen op binnenste X-assen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "only on interior Y axes"
+msgstr "alleen op binnenste Y-assen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Layout settings"
+msgstr "Indelingsinstellingen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Highest value at"
+msgstr "Hoogste waarde bij"
+
+msgctxt "jaspPlotBuilder|"
+msgid "bottom right"
+msgstr "rechtsonder"
+
+msgctxt "jaspPlotBuilder|"
+msgid "top right"
+msgstr "rechtsboven"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Panel size adjustment"
+msgstr "Paneelgrootte aanpassen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "same size"
+msgstr "zelfde grootte"
+
+msgctxt "jaspPlotBuilder|"
+msgid "free width (X)"
+msgstr "vrije breedte (X)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "free height (Y)"
+msgstr "vrije hoogte (Y)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "free width and height"
+msgstr "vrije breedte en hoogte"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Include marginal plots"
+msgstr "Marginale figuren opnemen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "X axis title"
+msgstr "X-as-titel"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Enter a label for the X axis"
+msgstr "Voer een label in voor de X-as"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Y axis title"
+msgstr "Y-as-titel"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Enter a label for the Y axis"
+msgstr "Voer een label in voor de Y-as"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Grid control"
+msgstr "Rasterbediening"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Number of columns"
+msgstr "Aantal kolommen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Number of rows"
+msgstr "Aantal rijen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Scales and strip settings"
+msgstr "Schaal- en striplabelinstellingen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Strip position"
+msgstr "Striplabelpositie"
+
+msgctxt "jaspPlotBuilder|"
+msgid "top"
+msgstr "boven"
+
+msgctxt "jaspPlotBuilder|"
+msgid "bottom"
+msgstr "onder"
+
+msgctxt "jaspPlotBuilder|"
+msgid "left"
+msgstr "links"
+
+msgctxt "jaspPlotBuilder|"
+msgid "right"
+msgstr "rechts"
+
+msgctxt "jaspPlotBuilder|"
+msgid "P value and comparison lines"
+msgstr "P-waarde en vergelijkingslijnen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "P value brackets"
+msgstr "P-waarde-haken"
+
+msgctxt "jaspPlotBuilder|"
+msgid "P value color"
+msgstr "P-waarde-kleur"
+
+msgctxt "jaspPlotBuilder|"
+msgid "P value size"
+msgstr "P-waarde-grootte"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Y-Axis position of the first P value"
+msgstr "Y-as-positie van de eerste P-waarde"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Step distance"
+msgstr "Stapafstand"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Note: If custom Y-Axis limits are set, the starting\n"
+"position for the P value must fall within the defined interval"
+msgstr ""
+"Opmerking: als aangepaste Y-as-grenzen zijn ingesteld, moet de startpositie\n"
+"voor de P-waarde binnen het gedefinieerde interval liggen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Pairwise comparisons table"
+msgstr "Tabel met paarsgewijze vergelijkingen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Bracket "
+msgstr "Haak"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Compared groups"
+msgstr "Vergelijkte groepen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Group 1"
+msgstr "Groep 1"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Group 2"
+msgstr "Groep 2"
+
+msgctxt "jaspPlotBuilder|"
+msgid "P value and brackets"
+msgstr "P-waarde en haken"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Tip length"
+msgstr "Puntlengte"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Bracket size"
+msgstr "Haakgrootte"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Group"
+msgstr "Groep"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Custom comparison lines"
+msgstr "Aangepaste vergelijkingslijnen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add annotation lines"
+msgstr "Annotatielijnen toevoegen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Line "
+msgstr "Lijn"
+
+msgctxt "jaspPlotBuilder|"
+msgid "X-Axis start"
+msgstr "X-as start"
+
+msgctxt "jaspPlotBuilder|"
+msgid "X-Axis end"
+msgstr "X-as einde"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Y-Axis start"
+msgstr "Y-as start"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Y-Axis end"
+msgstr "Y-as einde"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Label size"
+msgstr "Labelgrootte"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Label distance"
+msgstr "Labelafstand"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Plot layout"
+msgstr "Figuurindeling"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Arrange plots by column"
+msgstr "Figuren rangschikken per kolom"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Relative column widths"
+msgstr "Relatieve kolombreedtes"
+
+msgctxt "jaspPlotBuilder|"
+msgid "1,1"
+msgstr "1,1"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Specify layout"
+msgstr "Indeling specificeren"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Column "
+msgstr "Kolom"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Plot IDs"
+msgstr "Figuur-ID's"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Plot 1, Plot 2, ..."
+msgstr "Plot 1, Plot 2, ..."
+
+msgctxt "jaspPlotBuilder|"
+msgid "Plot heights"
+msgstr "Figuurhoogtes"
+
+msgctxt "jaspPlotBuilder|"
+msgid "A, B, C, ..."
+msgstr "A, B, C, ..."
+
+msgctxt "jaspPlotBuilder|"
+msgid "Collect legend"
+msgstr "Legenda verzamelen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Arrange plots by row"
+msgstr "Figuren rangschikken per rij"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Relative row heights"
+msgstr "Relatieve rijhoogtes"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Row "
+msgstr "Rij"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Plot widths"
+msgstr "Figuurbreedtes"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Note: If you have column and row arrangement,\n"
+"the column will be the top part of the layout\n"
+"and the row will be the bottom part of the layout."
+msgstr ""
+"Opmerking: als u een kolom- en rij-indeling heeft,\n"
+"zal de kolom het bovenste deel van de indeling zijn\n"
+"en de rij het onderste deel van de indeling."
+
+msgctxt "jaspPlotBuilder|"
+msgid "Label settings"
+msgstr "Labelinstellingen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Horizontal position"
+msgstr "Horizontale positie"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Vertical position"
+msgstr "Verticale positie"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Additional settings"
+msgstr "Extra instellingen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Column heights/row widths"
+msgstr "Kolomhoogtes/rijbreedtes"
+
+#, fuzzy
+msgctxt "jaspPlotBuilder|"
+msgid "Height"
+msgstr "Hoogte"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Spacing"
+msgstr "Afstand"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Collect legend across layout"
+msgstr "Legenda over indeling verzamelen"
+
+#, qt-format
+msgctxt "raincloudPlots|"
+msgid "This module has a %1 YouTube tutorial"
+msgstr "Deze module heeft een %1 YouTube-zelfstudie"
+
+#, qt-format
+msgctxt "raincloudPlots|"
+msgid ""
+"Note: This module has a %1 YouTube tutorial %2 & requires data in long "
+"format."
+msgstr ""
+"Opmerking: Deze module heeft een %1 YouTube-zelfstudie %2 en vereist "
+"gegevens in lange indeling."
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"The <b>Plot Builder (beta)</b> lets you assemble a complete figure in just a "
+"few clicks.<br/><br/><ol><li><b>Decide on design:</b> At the very top choose "
+"<i>Repeated measurements → Yes</i> if the same subjects are measured more "
+"than once (e.g., across time-points or conditions); otherwise leave <i>No</"
+"i> selected. </li><li><b>Map your variables:</b> Drag variables from the "
+"list on the left into the fields on the right (X-Axis, Y-Axis, etc). </"
+"li><li><b>Choose what to display:</b> Expand the <i>Data and geometries</i> "
+"accordion to add layers such as raw points, histograms/box-/violin plots, "
+"counts, proportions, Mean or Median summaries, etc.</li><li><b>Polish the "
+"figure:</b> Use the remaining accordions to fine-tune axes, titles, "
+"annotations, themes, colors, sizing, and legend placement.</li>"
+msgstr ""
+"Met de <b>Figuurbouwer (bèta)</b> stelt u in een paar klikken een complete "
+"figuur samen.<br/><br/><ol><li><b>Bepaal het ontwerp:</b> Kies bovenaan "
+"<i>Herhaalde metingen → Ja</i> als dezelfde proefpersonen meer dan één keer "
+"worden gemeten (bijv. over tijdspunten of omstandigheden); laat anders "
+"<i>Nee</i> geselecteerd. </li><li><b>Wijs uw variabelen toe:</b> Sleep "
+"variabelen uit de lijst links naar de velden rechts (X-as, Y-as, enz.). </"
+"li><li><b>Kies wat u wilt weergeven:</b> Vouw het onderdeel <i>Gegevens en "
+"geometrieën</i> uit om lagen toe te voegen, zoals ruwe punten, histogrammen/"
+"box-/vioolplots, aantallen, proporties, gemiddelde- of "
+"mediaansamenvattingen, enz.</li><li><b>Verfijn de figuur:</b> Gebruik de "
+"overige onderdelen om assen, titels, annotaties, thema's, kleuren, groottes "
+"en de legenda-positionering nauwkeurig af te stemmen.</li>"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"The basic setup: decide on the design (repeated-measures or non-repeated-"
+"measures) and select the variables"
+msgstr ""
+"De basisopstelling: bepaal het ontwerp (herhaalde metingen of niet-herhaalde "
+"metingen) en selecteer de variabelen"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Select whether you want to create a repeated-measures plot or a non-repeated-"
+"measures plot"
+msgstr ""
+"Selecteer of u een plot met herhaalde metingen of een plot zonder herhaalde "
+"metingen wilt maken"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Select this to create a non-repeated-measures plot"
+msgstr "Selecteer dit om een plot zonder herhaalde metingen te maken"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Select this to create a repeated-measures plot"
+msgstr "Selecteer dit om een plot met herhaalde metingen te maken"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"ON (listwise deletion): if a case is missing even one of the selected "
+"variables, the whole case is excluded.OFF: keep every case and ignore only "
+"the specific values that are missing"
+msgstr ""
+"AAN (listgewijze verwijdering): als een geval zelfs maar één van de "
+"geselecteerde variabelen mist, wordt het hele geval uitgesloten. UIT: elk "
+"geval behouden en alleen de specifieke ontbrekende waarden negeren"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Delete missing values listwise"
+msgstr "Ontbrekende waarden listgewijs verwijderen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Input for non-repeated measures plot"
+msgstr "Invoer voor een plot zonder herhaalde metingen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Select the variable for the X-Axis"
+msgstr "Selecteer de variabele voor de X-as"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Select the variable for the Y-Axis"
+msgstr "Selecteer de variabele voor de Y-as"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Select the variable for data grouping, which will also determine the "
+"coloring."
+msgstr ""
+"Selecteer de variabele voor het groeperen van de gegevens, die ook de "
+"kleuring bepaalt."
+
+msgctxt "jaspPlotBuilder|"
+msgid "You can choose a variable to split the plots into columns"
+msgstr "U kunt een variabele kiezen om de plots in kolommen te splitsen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "You can choose a variable to split the plots into rows"
+msgstr "U kunt een variabele kiezen om de plots in rijen te splitsen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "You can choose a variable to make a grid"
+msgstr "U kunt een variabele kiezen om een raster te maken"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Input for repeated measures plot"
+msgstr "Invoer voor een plot met herhaalde metingen"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Here you can specify the factor for the repeated measures. For example, it "
+"could be time (e.g., 24 h, 48 h, 72 h) or conditions like before and after"
+msgstr ""
+"Hier kunt u de factor voor de herhaalde metingen specificeren. Het kan "
+"bijvoorbeeld tijd zijn (bijv. 24 u, 48 u, 72 u) of omstandigheden zoals voor "
+"en na"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Assign the variables that correspond to each level of the repeated measures "
+"factor. For example, if the factor is time, assign variables like '24h', "
+"'48h', and '72h'"
+msgstr ""
+"Wijs de variabelen toe die overeenkomen met elk niveau van de factor voor "
+"herhaalde metingen. Als de factor bijvoorbeeld tijd is, wijs dan variabelen "
+"toe zoals '24u', '48u' en '72u'"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Select the between-subject factors that distinguish different groups of "
+"subjects, such as treatment group, gender, or genotype. These variables must "
+"be categorical (nominal) with at least two levels"
+msgstr ""
+"Selecteer de tussen-onderwerpen factoren die verschillende groepen "
+"proefpersonen onderscheiden, zoals behandelingsgroep, geslacht of genotype. "
+"Deze variabelen moeten categorisch (nominaal) zijn met ten minste twee "
+"niveaus"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Select continuous variables that may influence the outcome and should be "
+"included as covariates in the analysis"
+msgstr ""
+"Selecteer continue variabelen die de uitkomst kunnen beïnvloeden en als "
+"covariaten in de analyse moeten worden opgenomen"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Select the variable for data grouping, which will also determine the coloring"
+msgstr ""
+"Selecteer de variabele voor het groeperen van de gegevens, die ook de "
+"kleuring bepaalt"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Check this option to show individual data points on the plot"
+msgstr "Vink deze optie aan om individuele datapunten op de plot weer te geven"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Set the point size"
+msgstr "Stel de puntgrootte in"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Size by variable"
+msgstr "Grootte op variabele"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Choose this if you want the point size to be determined by a variable rather "
+"than a fixed constant"
+msgstr ""
+"Kies dit als u wilt dat de puntgrootte door een variabele wordt bepaald in "
+"plaats van door een vaste constante"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Shape by variable"
+msgstr "Vorm op variabele"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Choose this if you want the point shape to be determined by a variable"
+msgstr "Kies dit als u wilt dat de puntvorm door een variabele wordt bepaald"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Set the transparency"
+msgstr "Stel de transparantie in"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Adjusts the horizontal “dodge” spacing between subgroup geometric elements. "
+"Only takes effect when a grouping variable is mapped (e.g., male vs. female "
+"within each species). A value of 0 overlays the elements; higher values push "
+"the subgroups farther apart"
+msgstr ""
+"Past de horizontale 'uitwijk'-afstand tussen geometrische elementen van "
+"subgroepen aan. Werkt alleen wanneer een groeperingsvariabele is toegewezen "
+"(bijv. man vs. vrouw binnen elke soort). Een waarde van 0 plaatst de "
+"elementen over elkaar; hogere waarden duwen de subgroepen verder uit elkaar"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add a black outline/border to the elements"
+msgstr "Voeg een zwarte omtrek/rand toe aan de elementen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "White outline"
+msgstr "Witte omtrek"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add a white outline/border to the elements"
+msgstr "Voeg een witte omtrek/rand toe aan de elementen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Remove the fill"
+msgstr "Verwijder de vulling"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Point Size Variable"
+msgstr "Puntgrootte-Variabele"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Min point size"
+msgstr "Min. puntgrootte"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Max point size"
+msgstr "Max. puntgrootte"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Point Shape Variable"
+msgstr "Puntvorm-Variabele"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add ellipse"
+msgstr "Ellips toevoegen"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Add a statistical ellipse around the points.'Ellipse type' controls the "
+"method:\"t\" assumes a multivariate t-distribution,\"Normal\" assumes a "
+"multivariate normal distribution,and \"Euclidean\" draws a circle whose "
+"radius equals the value of 'Level'"
+msgstr ""
+"Voegt een statistische ellips toe rond de punten.'Ellipstype' bepaalt de "
+"methode:\"t\" gaat uit van een multivariate t-verdeling,\"Normaal\" gaat uit "
+"van een multivariate normale verdeling, en \"Euclidisch\" tekent een cirkel "
+"waarvan de straal gelijk is aan de waarde van 'Niveau'"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Ellipse type"
+msgstr "Ellipstype"
+
+msgctxt "jaspPlotBuilder|"
+msgid "t"
+msgstr "t"
+
+#, fuzzy
+msgctxt "jaspPlotBuilder|"
+msgid "Normal"
+msgstr "Normaal"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Euclidean"
+msgstr "Euclidisch"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Level"
+msgstr "Niveau"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Confidence level (for t and normal ellipse type) or radius (euclidean "
+"ellipse type)"
+msgstr ""
+"Betrouwbaarheidsniveau (voor ellipstype t en normaal) of straal (voor "
+"ellipstype Euclidisch)"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Sets the number of bins used to divide the data range in histograms.More "
+"bins give finer detail, fewer bins give a more general overview"
+msgstr ""
+"Stelt het aantal klassen in dat wordt gebruikt om het gegevensbereik in "
+"histogrammen te verdelen. Meer klassen geven meer detail, minder klassen "
+"geven een meer algemeen overzicht"
+
+#, fuzzy
+msgctxt "jaspPlotBuilder|"
+msgid "Density"
+msgstr "Dichtheid"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Check this option to overlay a density estimate on the histogram. Density "
+"can be shown as scaled (0–1) or on the histogram count scale."
+msgstr ""
+"Vink deze optie aan om een dichtheidsschatting over het histogram te leggen. "
+"De dichtheid kan worden weergegeven als geschaald (0–1) of op de tel-schaal "
+"van het histogram."
+
+msgctxt "jaspPlotBuilder|"
+msgid "Density overlay mode"
+msgstr "Dichtheid-overlaymodus"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Choose whether the density curve is scaled to the histogram count ('Count'), "
+"or normalized to a maximum of 1 ('Scaled')"
+msgstr ""
+"Kies of de dichtheidscurve wordt geschaald op de histogramtelling ('Aantal') "
+"of wordt genormaliseerd naar een maximum van 1 ('Geschaald')"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Show density on the histogram count scale (area under the curve equals total "
+"count)"
+msgstr ""
+"Toon dichtheid op de tel-schaal van het histogram (de oppervlakte onder de "
+"curve is gelijk aan de totale telling)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Scaled (0–1)"
+msgstr "Geschaald (0–1)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Show density scaled so that the maximum of the curve is 1"
+msgstr "Toon de dichtheid zo geschaald dat het maximum van de curve 1 is"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Set the transparency for the density overlay"
+msgstr "Stel de transparantie in voor de dichtheid-overlay"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Set the line width for the density overlay"
+msgstr "Stel de lijnbreedte in voor de dichtheid-overlay"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Check this option to create boxplot. Boxplot and violin plot require both X-"
+"Axis and Y-Axis variables."
+msgstr ""
+"Vink deze optie aan om een boxplot te maken. Boxplot en vioolplot vereisen "
+"zowel X-as- als Y-as-variabelen."
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Sets the line width of the geometric element (e.g., boxplot, violin, error "
+"bar). Increase for thicker outlines, decrease for thinner ones"
+msgstr ""
+"Stelt de lijnbreedte van het geometrische element in (bijv. boxplot, viool, "
+"foutbalk). Verhoog voor dikkere omtrekken, verlaag voor dunnere"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Set the width of the boxplots"
+msgstr "Stel de breedte van de boxplots in"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Sets the horizontal width of the whiskers in a boxplot"
+msgstr "Stelt de horizontale breedte van de snorharen in een boxplot in"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Displays individual outlier points beyond the whiskers in a boxplot. "
+"Outliers are defined as values that fall outside the range of Q1 − coef × "
+"IQR and Q3 + coef × IQR"
+msgstr ""
+"Toont individuele uitschieters voorbij de snorharen in een boxplot. "
+"Uitschieters worden gedefinieerd als waarden buiten het bereik van Q1 − coef "
+"× IQR en Q3 + coef × IQR"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Sets the multiplier (coef) used to define outliers in a boxplot. Outliers "
+"are values beyond Q1 − coef × IQR or Q3 + coef × IQR"
+msgstr ""
+"Stelt de vermenigvuldiger (coef) in die wordt gebruikt om uitschieters in "
+"een boxplot te definiëren. Uitschieters zijn waarden voorbij Q1 − coef × IQR "
+"of Q3 + coef × IQR"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Set the size of the outliers"
+msgstr "Stel de grootte van de uitschieters in"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Controls how the width of each violin is scaled:<b>Area</b>: all violins "
+"have the same area (default in ggplot2).<b>Count</b>: violins are scaled by "
+"the number of observations in each group.<b>Width</b>: all violins have the "
+"same maximum width, regardless of group size."
+msgstr ""
+"Bepaalt hoe de breedte van elke viool wordt geschaald:<b>Oppervlakte</b>: "
+"alle violen hebben dezelfde oppervlakte (standaard in ggplot2).<b>Aantal</"
+"b>: violen worden geschaald op het aantal waarnemingen in elke groep."
+"<b>Breedte</b>: alle violen hebben dezelfde maximale breedte, ongeacht de "
+"groepsgrootte."
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Draws horizontal lines at the specified quantiles inside each violin. Use "
+"comma-separated values between 0 and 1 (e.g., 0.25, 0.5, 0.75) to show "
+"quartiles or other custom quantiles."
+msgstr ""
+"Tekent horizontale lijnen bij de opgegeven kwantielen binnen elke viool. "
+"Gebruik door komma's gescheiden waarden tussen 0 en 1 (bijv. 0,25, 0,5, "
+"0,75) om kwartielen of andere aangepaste kwantielen te tonen."
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"If checked, the violins are trimmed to the range of the data. If unchecked, "
+"the density tails may extend beyond the observed values."
+msgstr ""
+"Indien aangevinkt, worden de violen bijgesneden tot het gegevensbereik. "
+"Indien niet aangevinkt, kunnen de dichtheidstaarten zich uitstrekken voorbij "
+"de waargenomen waarden."
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"This section adds layers that visualise amounts. <b>Dodge</b> shifts "
+"subgroup geoms sideways so they don’t overlap. <b>Size / Width</b> sets the "
+"thickness of bars and lines or the radius of dots. <b>Transparency (alpha)</"
+"b> controls opacity: 0 = invisible, 1 = solid. <b>Outline (black / white)</"
+"b> toggles a border around the shape. "
+msgstr ""
+"Deze sectie voegt lagen toe die hoeveelheden visualiseren. <b>Uitwijk</b> "
+"verschuift geoms van subgroepen zijdelings zodat ze niet overlappen. "
+"<b>Grootte / Breedte</b> stelt de dikte van balken en lijnen of de straal "
+"van punten in. <b>Transparantie (alpha)</b> regelt de ondoorzichtigheid: 0 = "
+"onzichtbaar, 1 = ondoorzichtig. <b>Omtrek (zwart / wit)</b> schakelt een "
+"rand rond de vorm in of uit. "
+
+msgctxt "jaspPlotBuilder|"
+msgid "Enable to add dashed lines to the plot"
+msgstr "Schakel in om stippellijnen aan de plot toe te voegen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Enable to add count dots to the plot"
+msgstr "Schakel in om aantalpunten aan de plot toe te voegen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Enable to add count lines to the plot"
+msgstr "Schakel in om aantallijnen aan de plot toe te voegen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Enable to add a count area to the plot"
+msgstr "Schakel in om een aantaloppervlak aan de plot toe te voegen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Enable to add count values to the plot"
+msgstr "Schakel in om aantalwaarden aan de plot toe te voegen"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Visualise how each subgroup contributes to the whole Requires one Group "
+"variable plus either an X- or Y-axis variable Absolute mode stacks raw "
+"counts; Relative mode rescales each stack to 0-1 or 0-100 % Common controls: "
+"Transparency sets opacity, Reverse order flips the stack sequence, Line "
+"width outlines area stacks, Replace N/A turns missing groups into a separate "
+"slice"
+msgstr ""
+"Visualiseer hoe elke subgroep bijdraagt aan het geheel. Vereist één "
+"Groepsvariabele plus ofwel een X- of een Y-asvariabele. De Absolute modus "
+"stapelt ruwe aantallen; de Relatieve modus herschaalt elke stapel naar 0-1 "
+"of 0-100 %. Algemene bediening: Transparantie stelt ondoorzichtigheid in, "
+"Volgorde omkeren draait de stapelvolgorde om, Lijnbreedte omlijnt "
+"oppervlaktestapelingen, N/A vervangen verandert ontbrekende groepen in een "
+"apart segment"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Required: Group Variable AND X- or Y-Axis Variable"
+msgstr "Vereist: Groepsvariabele EN X- of Y-asvariabele"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Stack heights show raw counts"
+msgstr "Stapelhoogtes tonen ruwe aantallen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Each stack is rescaled so its total height equals 100 %"
+msgstr ""
+"Elke stapel wordt herschaald zodat de totale hoogte gelijk is aan 100 %"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add stacked bars for each category using the selected proportion mode"
+msgstr ""
+"Voeg gestapelde balken toe voor elke categorie met behulp van de "
+"geselecteerde proportiemodus"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add stacked areas connected across categories"
+msgstr "Voeg gestapelde oppervlakten toe die over categorieën zijn verbonden"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Treat missing groups as a separate slice"
+msgstr "Behandel ontbrekende groepen als een apart segment"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Format the relative scale from 0 % to 100 % instead of 0 to 1"
+msgstr "Formatteer de relatieve schaal van 0 % tot 100 % in plaats van 0 tot 1"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Summary layers that display the arithmetic mean of the Y variable for every "
+"X (or vice versa). Requires both X and Y axes mapped. Mean can be rendered "
+"as bar, line, dot, dash, area, or value. Common controls: <b>Dodge</b> "
+"separates sub-groups, <b>Transparency</b> sets opacity, <b>Size/width</b> "
+"changes thickness, <b>Outline</b> toggles borders"
+msgstr ""
+"Samenvattingslagen die het rekenkundig gemiddelde van de Y-variabele tonen "
+"voor elke X (of andersom). Vereist dat zowel X- als Y-assen zijn toegewezen. "
+"Het gemiddelde kan worden weergegeven als balk, lijn, punt, streepje, "
+"oppervlakte of waarde. Algemene bediening: <b>Uitwijk</b> scheidt "
+"subgroepen, <b>Transparantie</b> stelt ondoorzichtigheid in, <b>Grootte/b</"
+"b>reedte<b> verandert de dikte, <b>Omtrek</b> schakelt randen in of uit"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add mean bars"
+msgstr "Gemiddeldebalken toevoegen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add dashed mean lines"
+msgstr "Gestippelde gemiddeldelijnen toevoegen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add mean dots"
+msgstr "Gemiddeldepunten toevoegen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add mean profile lines"
+msgstr "Gemiddelde profiellijnen toevoegen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add filled mean areas"
+msgstr "Gevulde gemiddeldeoppervlakten toevoegen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add numeric mean labels"
+msgstr "Numerieke gemiddeldelabels toevoegen"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Sets the rounding increment for the mean value; 0.1 gives one decimal, 0.01 "
+"gives two"
+msgstr ""
+"Stelt het afrondingsinterval voor de gemiddeldewaarde in; 0,1 geeft één "
+"decimaal, 0,01 geeft er twee"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Summary layers that display the median of the Y variable for every X (or "
+"vice versa). Requires both X and Y axes mapped. Median can be rendered as "
+"bar, line, dot, dash, area, or value. Common controls: <b>Dodge</b> "
+"separates sub-groups, <b>Transparency</b> sets opacity, <b>Size/width</b> "
+"changes thickness, <b>Outline</b> toggles borders"
+msgstr ""
+"Samenvattingslagen die de mediaan van de Y-variabele tonen voor elke X (of "
+"andersom). Vereist dat zowel X- als Y-assen zijn toegewezen. De mediaan kan "
+"worden weergegeven als balk, lijn, punt, streepje, oppervlakte of waarde. "
+"Algemene bediening: <b>Uitwijk</b> scheidt subgroepen, <b>Transparantie</b> "
+"stelt ondoorzichtigheid in, <b>Grootte/b</b>reedte<b> verandert de dikte, "
+"<b>Omtrek</b> schakelt randen in of uit"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add median bars"
+msgstr "Mediaanbalken toevoegen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add dashed median lines"
+msgstr "Gestippelde mediaanlijnen toevoegen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add median dots"
+msgstr "Mediaanpunten toevoegen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add median profile lines"
+msgstr "Mediaan profiellijnen toevoegen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add filled median areas"
+msgstr "Gevulde mediaanoppervlakten toevoegen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add numeric median labels"
+msgstr "Numerieke mediaanlabels toevoegen"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Sets the rounding increment for the median value; 0.1 gives one decimal, "
+"0.01 gives two"
+msgstr ""
+"Stelt het afrondingsinterval voor de mediaanwaarde in; 0,1 geeft één "
+"decimaal, 0,01 geeft er twee"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Shows variability with vertical bars or shaded ribbons. Choose <b>Range</b> "
+"(min–max), <b>SD</b>, <b>SEM</b>, or <b>95 % CI</b>. Common controls: "
+"<b>Dodge</b> offsets overlapping groups, <b>Width/Line width</b> adjusts "
+"thickness, <b>Transparency</b> sets opacity, <b>Black lines</b> toggles "
+"outlines"
+msgstr ""
+"Toont variabiliteit met verticale balken of gearceerde linten. Kies "
+"<b>Bereik</b> (min–max), <b>SD</b>, <b>SEM</b> of <b>95 % BI</b>. Algemene "
+"bediening: <b>Uitwijk</b> compenseert overlappende groepen, <b>Breedte/"
+"Lijnbreedte</b> past de dikte aan, <b>Transparantie</b> stelt "
+"ondoorzichtigheid in, <b>Zwarte lijnen</b> schakelt omtrekken in of uit"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add range error bars"
+msgstr "Bereikfoutbalken toevoegen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add SD error bars"
+msgstr "SD-foutbalken toevoegen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add SEM error bars"
+msgstr "SEM-foutbalken toevoegen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "95% CI error bar"
+msgstr "95% BI-foutbalk"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add 95 % CI error bars"
+msgstr "95% BI-foutbalken toevoegen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add range ribbons"
+msgstr "Bereiklinten toevoegen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add SD ribbons"
+msgstr "SD-linten toevoegen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add SEM ribbons"
+msgstr "SEM-linten toevoegen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add 95 % CI ribbons"
+msgstr "95% BI-linten toevoegen"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Fit trend lines or statistical models and add reference or identity lines "
+"for comparison. Curve fitting requires individual data points. Common "
+"controls: <b>Method</b> chooses the model, <b>Line width</b> adjusts "
+"thickness, <b>Dodge</b> separates groups, <b>Transparency</b> sets opacity, "
+"and <b>Color</b> selects the line colour"
+msgstr ""
+"Pas trendlijnen of statistische modellen toe en voeg referentie- of "
+"identiteitslijnen toe ter vergelijking. Curves fitten vereist individuele "
+"datapunten. Algemene bediening: <b>Methode</b> kiest het model, "
+"<b>Lijnbreedte</b> past de dikte aan, <b>Uitwijk</b> scheidt groepen, "
+"<b>Transparantie</b> stelt ondoorzichtigheid in en <b>Kleur</b> selecteert "
+"de lijnkleur"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Fit a model to the data points"
+msgstr "Pas een model toe op de datapunten"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add reference lines"
+msgstr "Referentielijnen toevoegen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add identity line (y = x)"
+msgstr "Identiteitslijn toevoegen (y = x)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Reverse direction"
+msgstr "Richting omkeren"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Fine-tune the x-axis"
+msgstr "De x-as nauwkeurig afstellen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Adds a heading"
+msgstr "Voegt een kop toe"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Sets the range"
+msgstr "Stelt het bereik in"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Positions tick marks"
+msgstr "Plaatst tickmarkeringen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Handle rotation, shortening and sorting"
+msgstr "Bewerk rotatie, inkorting en sortering"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Shorten axis labels using K for thousand, M for million, and so on"
+msgstr "VerKort aslabels met K voor duizend, M voor miljoen, enzovoort"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Lets you edit them manually"
+msgstr "Laat u ze handmatig bewerken"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Fine-tune the y-axis: <b>Title</b> adds a heading, <b>Limits</b> sets the "
+"range, <b>Breaks</b> positions tick marks, <b>Labels</b> handle rotation, "
+"shortening and sorting, and <b>Rename labels</b> lets you edit them manually"
+msgstr ""
+"De y-as nauwkeurig afstellen: <b>Titel</b> voegt een kop toe, <b>Grenzen</b> "
+"stelt het bereik in, <b>Ticks</b> plaatst tickmarkeringen, <b>Labels</b> "
+"bewerken rotatie, inkorting en sortering, en <b>Labels hernoemen</b> laat u "
+"ze handmatig bewerken"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Title, caption"
+msgstr "Titel, bijschrift"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Use these fields to add text to your figure. <b>Title</b> appears above the "
+"plot, while <b>Caption</b> appears below"
+msgstr ""
+"Gebruik deze velden om tekst aan uw figuur toe te voegen. <b>Titel</b> "
+"verschijnt boven de plot, terwijl <b>Bijschrift</b> eronder verschijnt"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Annotation and data label"
+msgstr "Annotatie en datalabel"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Label points automatically or place custom annotations anywhere. <b>Label "
+"variable</b> shows each point’s value; <b>Custom annotations</b> add free-"
+"form text with position controls. Common controls: <b>Size</b> adjusts text "
+"height, <b>White background</b> improves legibility, colour fields accept "
+"named or hex colours"
+msgstr ""
+"Label punten automatisch of plaats overal aangepaste annotaties. "
+"<b>Labelvariabele</b> toont de waarde van elk punt; <b>Aangepaste "
+"annotaties</b> voegen vrije tekst toe met positiebediening. Algemene "
+"bediening: <b>Grootte</b> past de teksthoogte aan, <b>Witte achtergrond</b> "
+"verbetert de leesbaarheid, kleurvelden accepteren benoemde of hex-kleuren"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Label data by variable"
+msgstr "Gegevens labelen op variabele"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Label variable"
+msgstr "Labelvariabele"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Variable whose values will be shown next to each point"
+msgstr "Variabele waarvan de waarden naast elk punt worden getoond"
+
+msgctxt "jaspPlotBuilder|"
+msgid "White background"
+msgstr "Witte achtergrond"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Custom annotations"
+msgstr "Aangepaste annotaties"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Choose an overall visual style and how colours are assigned. <b>Theme</b> "
+"applies a preset look, while <b>Font base size</b> scales all text. <b>Color "
+"settings</b> lets you map colour to a variable, pick a palette, or enter "
+"custom colours"
+msgstr ""
+"Kies een algemene visuele stijl en hoe kleuren worden toegewezen. <b>Thema</"
+"b> past een vooraf ingestelde look toe, terwijl <b>Basale lettergrootte</b> "
+"alle tekst schaalt. <b>Kleurinstellingen</b> laat u kleur toewijzen aan een "
+"variabele, een palet kiezen of aangepaste kleuren invoeren"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Decide which variable drives colours and select a palette or provide custom "
+"hex/named colours"
+msgstr ""
+"Bepaal welke variabele de kleuren aanstuurt en selecteer een palet of geef "
+"aangepaste hex/benoemde kleuren op"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Choose what determines element colours"
+msgstr "Kies wat de kleuren van elementen bepaalt"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Uniform colors"
+msgstr "Uniforme kleuren"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Coloring by Group variable"
+msgstr "Kleuren op Groepsvariabele"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Coloring by X variable"
+msgstr "Kleuren op X-variabele"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Coloring by Y variable"
+msgstr "Kleuren op Y-variabele"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Apply separate colours in different splits"
+msgstr "Afzonderlijke kleuren toepassen in verschillende splitsingen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Here you can specify custom colors separated by commas"
+msgstr "Hier kunt u aangepaste kleuren specificeren, gescheiden door komma's"
+
+msgctxt "jaspPlotBuilder|"
+msgid "e.g. red, blue, #ff5733"
+msgstr "bijv. rood, blauw, #ff5733"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Size, margins and plot orientation"
+msgstr "Grootte, marges en figuuroriëntatie"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Control the canvas dimensions and whitespace. <b>Plot size</b> sets the "
+"pixel width × height, <b>Axis padding</b> adds proportional space inside the "
+"axes, <b>Margins</b> add outer whitespace, and <b>Plot orientation</b> can "
+"flip X and Y"
+msgstr ""
+"Bedien de afmetingen van het canvas en de witruimte. <b>Figuurgrootte</b> "
+"stelt de pixelbreedte × hoogte in, <b>Asopvulling</b> voegt proportionele "
+"ruimte binnen de assen toe, <b>Marges</b> voegen buitenste witruimte toe en "
+"<b>Figuuroriëntatie</b> kan X en Y omwisselen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Width and height of the exported figure in pixels"
+msgstr "Breedte en hoogte van de geëxporteerde figuur in pixels"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Axis padding"
+msgstr "Asopvulling"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Fraction of the data range to leave empty inside each axis (0 – 1)"
+msgstr ""
+"Fractie van het gegevensbereik die binnen elke as leeg moet blijven (0 – 1)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Outer whitespace around the plot (pts)"
+msgstr "Buitenste witruimte rond de plot (pt)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Plot orientation"
+msgstr "Figuuroriëntatie"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Flip swaps the X and Y axes"
+msgstr "Omwisselen verwisselt de X- en Y-assen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Flip plot"
+msgstr "Plot omwisselen"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Control where the legend appears and what it shows. Use <b>Position</b> to "
+"dock the legend or hide it. <b>Remove title</b> hides the legend heading"
+msgstr ""
+"Bepaal waar de legenda verschijnt en wat deze toont. Gebruik <b>Positie</b> "
+"om de legenda vast te zetten of te verbergen. <b>Titel verwijderen</b> "
+"verbergt de legenda-kop"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Edit the text of individual legend entries"
+msgstr "Bewerk de tekst van afzonderlijke legenda-items"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Order of geometries"
+msgstr "Volgorde van geometrieën"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"point: Point<br>histogram: Histogram<br>boxplot: Boxplot<br>violin: Violin "
+"plot<br>count_bar: Count bar<br>count_dash: Count dash<br>count_line: Count "
+"line<br>count_area: Count area<br>count_dot: Count dot<br>count_value: Count "
+"value<br>sum_bar: Sum bar<br>sum_dash: Sum dash<br>sum_line: Sum "
+"line<br>sum_area: Sum area<br>sum_dot: Sum dot<br>sum_value: Sum "
+"value<br>barstack: Bar stack<br>areastack: Area stack<br>mean_bar: Mean "
+"bar<br>mean_dash: Mean dash<br>mean_line: Mean line<br>mean_area: Mean "
+"area<br>mean_dot: Mean dot<br>mean_value: Mean value<br>median_bar: Median "
+"bar<br>median_dash: Median dash<br>median_line: Median line<br>median_area: "
+"Median area<br>median_dot: Median dot<br>median_value: Median "
+"value<br>range_errorbar: Range error bar<br>sd_errorbar: SD error "
+"bar<br>sem_errorbar: SEM error bar<br>ci95_errorbar: 95% CI error "
+"bar<br>range_ribbon: Range ribbon<br>sd_ribbon: SD ribbon<br>sem_ribbon: SEM "
+"ribbon<br>ci95_ribbon: 95% CI ribbon<br>curve_fit: Curve "
+"fit<br>stat_ellipse: Stat ellipse<br>rm_lines: RM lines<br>reference_lines: "
+"Reference lines<br>identity_line: Identity line<br>point_labels: Point labels"
+msgstr ""
+"punt: Punt<br>histogram: Histogram<br>boxplot: Boxplot<br>viool: "
+"Vioolplot<br>aantalbalk: Aantalbalk<br>aantalstreepje: "
+"Aantalstreepje<br>aantallijn: Aantallijn<br>aantaloppervlak: "
+"Aantaloppervlak<br>aantalpunt: Aantalpunt<br>aantalwaarde: "
+"Aantalwaarde<br>sombalk: Sombalk<br>somstreepje: Somstreepje<br>somlijn: "
+"Somlijn<br>somoppervlak: Somoppervlak<br>sompunt: Sompunt<br>somwaarde: "
+"Somwaarde<br>balkstapeling: Balkstapeling<br>oppervlaktestapeling: "
+"Oppervlaktestapeling<br>gemiddeldebalk: "
+"Gemiddeldebalk<br>gemiddeldestreepje: Gemiddeldestreepje<br>gemiddeldelijn: "
+"Gemiddeldelijn<br>gemiddeldeoppervlak: "
+"Gemiddeldeoppervlak<br>gemiddeldepunt: Gemiddeldepunt<br>gemiddeldewaarde: "
+"Gemiddeldewaarde<br>mediaanbalk: Mediaanbalk<br>mediaanstreepje: "
+"Mediaanstreepje<br>mediaanlijn: Mediaanlijn<br>mediaanoppervlak: "
+"Mediaanoppervlak<br>mediaanpunt: Mediaanpunt<br>mediaanwaarde: "
+"Mediaanwaarde<br>bereikfoutbalk: Bereikfoutbalk<br>sdfoutbalk: SD-"
+"foutbalk<br>semfoutbalk: SEM-foutbalk<br>bi95foutbalk: 95% BI-"
+"foutbalk<br>bereiklint: Bereiklint<br>sdlint: SD-lint<br>semlint: SEM-"
+"lint<br>bi95lint: 95% BI-lint<br>curvefit: Curve-fit<br>statellips: Stat-"
+"ellips<br>rmlijnen: RM-lijnen<br>referentielijnen: "
+"Referentielijnen<br>identiteitslijn: Identiteitslijn<br>puntlabels: "
+"Puntlabels"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"You can set the order of the added geometric/data layers here, similar to "
+"the example shown in the text field.\n"
+"The order of the layers is defined from left to right—meaning the rightmost "
+"layer will be drawn on top."
+msgstr ""
+"U kunt hier de volgorde van de toegevoegde geometrische/gegevenslagen "
+"instellen, vergelijkbaar met het voorbeeld in het tekstveld.\n"
+"De volgorde van de lagen wordt van links naar rechts gedefinieerd — dat wil "
+"zeggen dat de meest rechtse laag bovenop wordt getekend."
+
+msgctxt "jaspPlotBuilder|"
+msgid "Layer order"
+msgstr "Laagvolgorde"
+
+msgctxt "jaspPlotBuilder|"
+msgid "point, boxplot"
+msgstr "punt, boxplot"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Adjust how faceted panels share scales, axes and space. <b>Scale and axis "
+"settings</b> decide whether panels use the same range, which axis lines are "
+"drawn and where labels appear. <b>Layout settings</b> control panel sizes, "
+"the position of the highest-value table, optional marginal plots and custom "
+"axis titles"
+msgstr ""
+"Pas aan hoe gefacetteerde panelen schalen, assen en ruimte delen. <b>Schaal- "
+"en asinstellingen</b> bepalen of panelen hetzelfde bereik gebruiken, welke "
+"aslijnen worden getekend en waar labels verschijnen. "
+"<b>Indelingsinstellingen</b> beheren paneelgroottes, de positie van de tabel "
+"met hoogste waarden, optionele marginale figuren en aangepaste astitels"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Choose whether facet panels share a common scale (<i>fixed</i>) or get "
+"individual ranges"
+msgstr ""
+"Kies of facet-panelen een gemeenschappelijke schaal delen (<i>vast</i>) of "
+"afzonderlijke bereiken krijgen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Decide which facet panels display axis lines"
+msgstr "Bepaal welke facet-panelen aslijnen weergeven"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Control which tick-label texts are shown"
+msgstr "Bepaal welke tick-labelteksten worden getoond"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Controls where the summary table of highest values is placed inside each "
+"facet"
+msgstr ""
+"Bepaalt waar de samenvattingstabel met hoogste waarden binnen elk facet "
+"wordt geplaatst"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Allow facet panels to stretch freely along X, Y or both axes"
+msgstr "Sta facet-panelen toe om vrij uit te rekken langs X, Y of beide assen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Adds aggregated rows/columns at the edges of the facet grid"
+msgstr ""
+"Voegt geaggregeerde rijen/kolommen toe langs de randen van het facetraster"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Arrange panels when a grid variable is mapped. <b>Layout settings</b> set "
+"the facet grid’s rows, columns and where the highest-values table appears, "
+"<b>Scales and strip settings</b> decide whether panels share axes and where "
+"the facet label strip is placed"
+msgstr ""
+"Rangschik panelen wanneer een rastervariabele is toegewezen. "
+"<b>Indelingsinstellingen</b> stellen de rijen en kolommen van het "
+"facetraster in en waar de tabel met hoogste waarden verschijnt, <b>Schaal- "
+"en striplabelinstellingen</b> bepalen of panelen assen delen en waar de "
+"facet-striplabel wordt geplaatst"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Fixed number of facet columns; 0 lets the layout pick automatically"
+msgstr "Vast aantal facet-kolommen; 0 laat de indeling automatisch kiezen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Fixed number of facet rows; 0 lets the layout pick automatically"
+msgstr "Vast aantal facet-rijen; 0 laat de indeling automatisch kiezen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Choose the corner where the summary table of highest values is drawn"
+msgstr ""
+"Kies de hoek waar de samenvattingstabel met hoogste waarden wordt getekend"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Fixed panels share axes; free panels get independent X and/or Y scales"
+msgstr ""
+"Vaste panelen delen assen; vrije panelen krijgen onafhankelijke X- en/of Y-"
+"schalen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Location of the facet label strip"
+msgstr "Locatie van de facet-striplabel"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Add brackets with P values to show pairwise significance.\n"
+"Set colour, text size and vertical spacing, then list each comparison in the "
+"table below"
+msgstr ""
+"Voeg haken met P-waarden toe om paarsgewijze significantie te tonen.\n"
+"Stel kleur, tekstgrootte en verticale afstand in en vermeld vervolgens elke "
+"vergelijking in de onderstaande tabel"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Colour and font size of the P-value text"
+msgstr "Kleur en lettergrootte van de P-waardetekst"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Named or hex colour for the P value text"
+msgstr "Benoemde of hex-kleur voor de P-waardetekst"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Font size of the P value text"
+msgstr "Lettergrootte van de P-waardetekst"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Starting height and step between stacked brackets (data units)"
+msgstr "Starthoogte en stap tussen gestapelde haken (gegevenseenheden)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Initial vertical position for the first bracket"
+msgstr "Initiële verticale positie voor de eerste haak"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Vertical gap between successive brackets"
+msgstr "Verticale afstand tussen opeenvolgende haken"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Labels of the two groups being compared"
+msgstr "Labels van de twee groepen die worden vergeleken"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Enter the P value (e.g. 0.03) or a significance symbol (*, **, ***). <b>Tip "
+"length</b> is the size of the bracket tips; <b>Bracket size</b> is the "
+"horizontal width"
+msgstr ""
+"Voer de P-waarde in (bijv. 0,03) of een significantiesymbool (*, **, ***). "
+"<b>Puntlengte</b> is de grootte van de haakpunten; <b>Haakgrootte</b> is de "
+"horizontale breedte"
+
+msgctxt "jaspPlotBuilder|"
+msgid "P value"
+msgstr "P-waarde"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Select the facet (group/column/row/grid) where the bracket should appear"
+msgstr ""
+"Selecteer het facet (groep/kolom/rij/raster) waar de haak moet verschijnen"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Draw manual comparison lines (e.g., <b>min–max bars</b> or custom contrasts) "
+"with optional text labels"
+msgstr ""
+"Teken handmatige vergelijkingslijnen (bijv. <b>min–max balken</b> of "
+"aangepaste contrasten) met optionele tekstlabels"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Note: If custom Y-Axis limits are set, the starting\n"
+"position for the Y-Axis start and end values must fall within the defined "
+"interval"
+msgstr ""
+"Opmerking: als aangepaste Y-as-grenzen zijn ingesteld, moeten de "
+"startposities\n"
+"voor de Y-as start- en eindwaarden binnen het gedefinieerde interval liggen"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Define one comparison line with optional label, coordinates and appearance"
+msgstr ""
+"Definieer één vergelijkingslijn met optioneel label, coördinaten en uiterlijk"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Text shown near the line (leave empty for no label)"
+msgstr "Tekst die naast de lijn wordt getoond (leeg laten voor geen label)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Start/end coordinates and facet location"
+msgstr "Start-/eindcoördinaten en facetlocatie"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Line start on X axis"
+msgstr "Lijnstart op X-as"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Line end on X axis"
+msgstr "Lijneinde op X-as"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Line start on Y axis"
+msgstr "Lijnstart op Y-as"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Line end on Y axis"
+msgstr "Lijneinde op Y-as"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Facet column (for split layouts)"
+msgstr "Facetkolom (voor gesplitste indelingen)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Facet row (for split layouts)"
+msgstr "Facetrije (voor gesplitste indelingen)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Facet grid cell"
+msgstr "Facetrastercel"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Facet column (RM)"
+msgstr "Facetkolom (HM)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Facet row (RM)"
+msgstr "Facetrije (HM)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Facet grid cell (RM)"
+msgstr "Facetrastercel (HM)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Line colour and label styling"
+msgstr "Lijnkleur en labelstijl"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Named or hex colour for the line"
+msgstr "Benoemde of hex-kleur voor de lijn"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Font size of the label text"
+msgstr "Lettergrootte van de labeltekst"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Vertical offset between the line and its label (data units)"
+msgstr "Verticale verplaatsing tussen de lijn en zijn label (gegevenseenheden)"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Combine multiple plots in custom grids. <b>Arrange plots by column</b> "
+"builds the top part of the layout, <b>Arrange plots by row</b> builds the "
+"bottom. Specify plot IDs, relative sizes and optional common legends"
+msgstr ""
+"Combineer meerdere plots in aangepaste rasters. <b>Figuren rangschikken per "
+"kolom</b> bouwt het bovenste deel van de indeling, <b>Figuren rangschikken "
+"per rij</b> bouwt het onderste. Specificeer figuur-ID's, relatieve groottes "
+"en optionele gemeenschappelijke legendas"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Comma-separated numbers that set the width of each column"
+msgstr "Komma-gescheiden getallen die de breedte van elke kolom instellen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Comma-separated IDs referencing earlier plots"
+msgstr "Komma-gescheiden ID's die naar eerdere plots verwijzen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Relative heights of plots within this column"
+msgstr "Relatieve hoogtes van plots binnen deze kolom"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Optional plot labels (A, B, …)"
+msgstr "Optionele plotlabels (A, B, …)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Merge legends of all plots in this column"
+msgstr "Legendas van alle plots in deze kolom samenvoegen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Comma-separated numbers that set the height of each row"
+msgstr "Komma-gescheiden getallen die de hoogte van elke rij instellen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Relative widths of plots within this row"
+msgstr "Relatieve breedtes van plots binnen deze rij"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Merge legends of all plots in this row"
+msgstr "Legendas van alle plots in deze rij samenvoegen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Font size of subplot labels"
+msgstr "Lettergrootte van subplotlabels"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Horizontal offset of labels (0–1, relative to plot width)"
+msgstr ""
+"Horizontale verplaatsing van labels (0–1, relatief ten opzichte van de "
+"plotbreedte)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Vertical offset of labels (0–1, relative to plot height)"
+msgstr ""
+"Verticale verplaatsing van labels (0–1, relatief ten opzichte van de plot "
+"hoogte)"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Relative heights of columns or widths of rows when combining column and row "
+"layouts"
+msgstr ""
+"Relatieve hoogtes van kolommen of breedtes van rijen bij het combineren van "
+"kolom- en rij-indelingen"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Overall width of the assembled layout (pixels)"
+msgstr "Totale breedte van de samengestelde indeling (pixels)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Overall height of the assembled layout (pixels)"
+msgstr "Totale hoogte van de samengestelde indeling (pixels)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Gap between plots inside the layout (pixels)"
+msgstr "Ruimte tussen plots binnen de indeling (pixels)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Place a single shared legend for all plots in the layout"
+msgstr "Plaats één gedeelde legenda voor alle plots in de indeling"
+
+msgctxt "raincloudPlots|"
+msgid "Box statistics"
+msgstr "Box-statistieken"
+
+msgctxt "Description|"
+msgid "Plot Builder"
+msgstr "Figuurbouwer"
+
+msgctxt "Descriptives|"
+msgid ""
+"Descriptives allows the user to obtain basic descriptive statistics, "
+"histograms and density plots, correlation plots, boxplots, and frequency "
+"tables."
+msgstr ""
+"Met Descriptives kan de gebruiker basisbeschrijvende statistieken, "
+"histogrammen en dichtheidsgrafieken, correlatiegrafieken, boxplots en "
+"frequentietabellen verkrijgen."
+
+#, fuzzy
+msgctxt "Descriptives|"
+msgid "References"
+msgstr "Referenties"
+
+msgctxt "Descriptives|"
+msgid "R Packages"
+msgstr "R-pakketten"
+
+#, fuzzy
+msgctxt "Descriptives|"
+msgid "Input"
+msgstr "Invoer"
+
+msgctxt "Descriptives|"
+msgid "Variables"
+msgstr "Variabelen"
+
+msgctxt "Descriptives|"
+msgid "All variables of interest."
+msgstr "Alle variabelen van belang."
+
+msgctxt "Descriptives|"
+msgid "Split"
+msgstr "Splitsen"
+
+msgctxt "Descriptives|"
+msgid "Can be split by a categorical variable such as experimental condition."
+msgstr ""
+"Kan worden gesplitst door een categorische variabele zoals experimentele "
+"conditie."
+
+#, fuzzy
+msgctxt "Descriptives|"
+msgid "Transpose descriptives table"
+msgstr "Tabel met beschrijvende statistiek transponeren"
+
+msgctxt "Descriptives|"
+msgid "Tranposes the main table"
+msgstr "Transponeert de hoofdtabellen tabel"
+
+msgctxt "Descriptives|"
+msgid "Statistics"
+msgstr "Statistieken"
+
+msgctxt "Descriptives|"
+msgid "Sample size"
+msgstr "Steekproefomvang"
+
+msgctxt "Descriptives|"
+msgid "Valid"
+msgstr "Geldig"
+
+msgctxt "Descriptives|"
+msgid "Number of valid observations"
+msgstr "Aantal geldige waarnemingen"
+
+msgctxt "Descriptives|"
+msgid "Missing"
+msgstr "Ontbrekend"
+
+msgctxt "Descriptives|"
+msgid "Number of missing observations"
+msgstr "Aantal ontbrekende waarnemingen"
+
+msgctxt "Descriptives|"
+msgid "Quantiles"
+msgstr "Kwantielen"
+
+msgctxt "Descriptives|"
+msgid "Percentile Values"
+msgstr "Percentielwaarden"
+
+msgctxt "Descriptives|"
+msgid "Type"
+msgstr "Type"
+
+msgctxt "Descriptives|"
+msgid ""
+"Method used to compute quantiles (see Hyndman & Fan, 1996; Langford, 2006, "
+"for more information). The selection carries over to the inter-quartile "
+"range (IQR) and box-plot calculations.  For ordinal variables, only types 1 "
+"and 3 are supported; other types fall back to type 3.\n"
+msgstr ""
+"Methode die wordt gebruikt om kwantielen te berekenen (zie Hyndman & Fan, "
+"1996; Langford, 2006, voor meer informatie). De selectie wordt doorgevoerd "
+"naar de interkwartielafstand (IKA) en boxplot-berekeningen. Voor ordinale "
+"variabelen worden alleen type 1 en 3 ondersteund; andere typen vallen terug "
+"op type 3.\n"
+
+msgctxt "Descriptives|"
+msgid "1"
+msgstr "1"
+
+msgctxt "Descriptives|"
+msgid "2 (SAS)"
+msgstr "2 (SAS)"
+
+msgctxt "Descriptives|"
+msgid "3"
+msgstr "3"
+
+msgctxt "Descriptives|"
+msgid "4"
+msgstr "4"
+
+msgctxt "Descriptives|"
+msgid "5"
+msgstr "5"
+
+msgctxt "Descriptives|"
+msgid "6 (Minitab, SPSS)"
+msgstr "6 (Minitab, SPSS)"
+
+msgctxt "Descriptives|"
+msgid "7 (R)"
+msgstr "7 (R)"
+
+msgctxt "Descriptives|"
+msgid "8"
+msgstr "8"
+
+msgctxt "Descriptives|"
+msgid "9"
+msgstr "9"
+
+#, fuzzy
+msgctxt "Descriptives|"
+msgid "Quartiles"
+msgstr "Kwartielen"
+
+msgctxt "Descriptives|"
+msgid "Displays the 25th, 50th, and 75th percentiles of the data points."
+msgstr "Toont de 25e, 50e en 75e percentielen van de datapunten."
+
+msgctxt "Descriptives|"
+msgid "Cut points for: "
+msgstr "Afsnijpunten voor: "
+
+msgctxt "Descriptives|"
+msgid "Cut points for x equal groups"
+msgstr "Afsnijpunten voor x gelijke groepen"
+
+msgctxt "Descriptives|"
+msgid ""
+"Displays the cut points that divide the data into x equal groups; default is "
+"4 equal groups."
+msgstr ""
+"Toont de afsnijpunten die de gegevens in x gelijke groepen verdelen; "
+"standaard zijn dit 4 gelijke groepen."
+
+msgctxt "Descriptives|"
+msgid " equal groups"
+msgstr " gelijke groepen"
+
+msgctxt "Descriptives|"
+msgid "Percentiles:"
+msgstr "Percentielen:"
+
+msgctxt "Descriptives|"
+msgid ""
+"Displays the xth percentile; percentile values must be separated by a blank."
+msgstr ""
+"Toont het x-de percentiel; percentielwaarden moeten door een spatie worden "
+"gescheiden."
+
+msgctxt "Descriptives|"
+msgid "Central tendency"
+msgstr "Centrale tendens"
+
+msgctxt "Descriptives|"
+msgid "Central Tendency (only for continuous variables)"
+msgstr "Centrale tendens (alleen voor continue variabelen)"
+
+msgctxt "Descriptives|"
+msgid "Mode"
+msgstr "Modus"
+
+msgctxt "Descriptives|"
+msgid ""
+"Mode of the data points; if more than one mode exists, only the first is "
+"reported. For nominal and ordinal data, the mode is the most frequent "
+"observed value. For continuous data, the mode is the value with highest "
+"density estimate (see 'Distribution Plots' -> 'Display density'). If a "
+"footnote about multimodality for continuous variables is reported, we "
+"recommend visualizing the data to check for multimodality."
+msgstr ""
+"Modus van de datapunten; als er meer dan één modus bestaat, wordt alleen de "
+"eerste gerapporteerd. Voor nominale en ordinale gegevens is de modus de "
+"meest voorkomende waargenomen waarde. Voor continue gegevens is de modus de "
+"waarde met de hoogste dichtheidsschatting (zie 'Verdelingsgrafieken' -> "
+"'Dichtheid weergeven'). Als een voetnoot over multimodaliteit voor continue "
+"variabelen wordt gerapporteerd, raden we aan de gegevens te visualiseren om "
+"te controleren op multimodaliteit."
+
+#, fuzzy
+msgctxt "Descriptives|"
+msgid "Median"
+msgstr "Mediaan"
+
+msgctxt "Descriptives|"
+msgid "Median of the data points."
+msgstr "Mediaan van de datapunten."
+
+msgctxt "Descriptives|"
+msgid "Mean (arithmetic)"
+msgstr "Gemiddelde (rekenkundig)"
+
+msgctxt "Descriptives|"
+msgid ""
+"Arithmetic mean of the data points; otherwise also colloquially called 'the "
+"mean' or 'the average'. Calculated as the sum of all data points divided by "
+"the number of data points."
+msgstr ""
+"Rekenkundig gemiddelde van de datapunten; in de omgangstaal ook wel 'het "
+"gemiddelde' of 'the average' genoemd. Berekend als de som van alle "
+"datapunten gedeeld door het aantal datapunten."
+
+msgctxt "Descriptives|"
+msgid "Mean (geometric)"
+msgstr "Gemiddelde (meetkundig)"
+
+msgctxt "Descriptives|"
+msgid ""
+"Geometric mean of the data points; defined only for strictly positive "
+"variables. Calculated as the product of all data points, raised to the power "
+"of 1 divided by the number of points (the n-th root of the product)."
+msgstr ""
+"Meetkundig gemiddelde van de datapunten; alleen gedefinieerd voor strikt "
+"positieve variabelen. Berekend als het product van alle datapunten, verheven "
+"tot de macht 1 gedeeld door het aantal punten (de n-de wortel van het "
+"product)."
+
+msgctxt "Descriptives|"
+msgid "Mean (harmonic)"
+msgstr "Gemiddelde (harmonisch)"
+
+msgctxt "Descriptives|"
+msgid ""
+"Harmonic mean of the data points; defined only for strictly positive "
+"variables. Calculated as the number of data points divided by the sum of the "
+"reciprocals of the data points."
+msgstr ""
+"Harmonisch gemiddelde van de datapunten; alleen gedefinieerd voor strikt "
+"positieve variabelen. Berekend als het aantal datapunten gedeeld door de som "
+"van de reciproken van de datapunten."
+
+#, fuzzy
+msgctxt "Descriptives|"
+msgid "Distribution"
+msgstr "Verdeling"
+
+msgctxt "Descriptives|"
+msgid "Skewness"
+msgstr "Scheefheid"
+
+msgctxt "Descriptives|"
+msgid "Skewness of the distribution of the data points."
+msgstr "Scheefheid van de verdeling van de datapunten."
+
+msgctxt "Descriptives|"
+msgid "Kurtosis"
+msgstr "Kurtose"
+
+msgctxt "Descriptives|"
+msgid "Kurtosis of the distribution of the data points."
+msgstr "Kurtose van de verdeling van de datapunten."
+
+msgctxt "Descriptives|"
+msgid "Shapiro-Wilk test"
+msgstr "Shapiro-Wilk-test"
+
+msgctxt "Descriptives|"
+msgid "Sum"
+msgstr "Som"
+
+msgctxt "Descriptives|"
+msgid "Sum of the data points."
+msgstr "Som van de datapunten."
+
+msgctxt "Descriptives|"
+msgid "Dispersion"
+msgstr "Dispersie"
+
+msgctxt "Descriptives|"
+msgid "Dispersion (only for continuous variables)"
+msgstr "Dispersie (alleen voor continue variabelen)"
+
+msgctxt "Descriptives|"
+msgid "Std. deviation"
+msgstr "Std. afwijking"
+
+msgctxt "Descriptives|"
+msgid "Standard deviation of the data points."
+msgstr "Standaardafwijking van de datapunten."
+
+msgctxt "Descriptives|"
+msgid "Coefficient of variation"
+msgstr "Variatiecoëfficiënt"
+
+msgctxt "Descriptives|"
+msgid ""
+"The Coefficient of variation gives us the relative dispersion of the data, "
+"in contrast to the standard deviation, which gives the absolute dispersion. "
+"For this purpose, the standard deviation is divided by the mean value, so "
+"that the unit is truncated away."
+msgstr ""
+"De variatiecoëfficiënt geeft ons de relatieve dispersie van de gegevens, in "
+"tegenstelling tot de standaardafwijking die de absolute dispersie geeft. "
+"Hiervoor wordt de standaardafwijking gedeeld door de gemiddelde waarde, "
+"zodat de eenheid wegdelt."
+
+msgctxt "Descriptives|"
+msgid "MAD"
+msgstr "MAD"
+
+msgctxt "Descriptives|"
+msgid "Median absolute deviation of the data points."
+msgstr "Mediaan absolute afwijking van de datapunten."
+
+msgctxt "Descriptives|"
+msgid "MAD robust"
+msgstr "MAD robuust"
+
+msgctxt "Descriptives|"
+msgid ""
+"Median absolute deviation of the data points, adjusted by a factor for "
+"asymptotically normal consistency."
+msgstr ""
+"Mediaan absolute afwijking van de datapunten, aangepast met een factor voor "
+"asymptotisch normale consistentie."
+
+msgctxt "Descriptives|"
+msgid "IQR"
+msgstr "IKA"
+
+msgctxt "Descriptives|"
+msgid ""
+"Interquartile range of the data points; 75th percentile - 25th percentile."
+msgstr ""
+"Interkwartielafstand van de datapunten; 75e percentiel - 25e percentiel."
+
+msgctxt "Descriptives|"
+msgid "Variance"
+msgstr "Variantie"
+
+msgctxt "Descriptives|"
+msgid "Variance of the data points."
+msgstr "Variantie van de datapunten."
+
+msgctxt "Descriptives|"
+msgid "Range"
+msgstr "Bereik"
+
+msgctxt "Descriptives|"
+msgid "Range of the data points; maximum - minimum."
+msgstr "Bereik van de datapunten; maximum - minimum."
+
+msgctxt "Descriptives|"
+msgid "Minimum"
+msgstr "Minimum"
+
+msgctxt "Descriptives|"
+msgid "Minimum value of the data points."
+msgstr "Minimumwaarde van de datapunten."
+
+msgctxt "Descriptives|"
+msgid "Maximum"
+msgstr "Maximum"
+
+msgctxt "Descriptives|"
+msgid "Maximum value of the data points."
+msgstr "Maximumwaarde van de datapunten."
+
+msgctxt "Descriptives|"
+msgid "Inference"
+msgstr "Inferentie"
+
+msgctxt "Descriptives|"
+msgid "S.E. mean"
+msgstr "S.E. gemiddelde"
+
+msgctxt "Descriptives|"
+msgid "Standard error of the arithmetic mean."
+msgstr "Standaardfout van het rekenkundig gemiddelde."
+
+msgctxt "Descriptives|"
+msgid "Confidence interval for the arithmetic mean"
+msgstr "Betrouwbaarheidsinterval voor het rekenkundig gemiddelde"
+
+#, fuzzy
+msgctxt "Descriptives|"
+msgid "Width"
+msgstr "Breedte"
+
+msgctxt "Descriptives|"
+msgid "width of the confidence interval."
+msgstr "breedte van het betrouwbaarheidsinterval."
+
+#, fuzzy
+msgctxt "Descriptives|"
+msgid "Method"
+msgstr "Methode"
+
+#, qt-format
+msgctxt "Descriptives|"
+msgid ""
+"How should the confidence interval be computed? By default, we use a `T "
+"model`, which yields results identical to a one-sample t-test. Alternative "
+"options are a normal model (%1), or `Bootstrap`."
+msgstr ""
+"Hoe moet het betrouwbaarheidsinterval worden berekend? Standaard gebruiken "
+"we een `T-model`, dat resultaten oplevert die identiek zijn aan een t-toets "
+"voor één steekproef. Alternatieve opties zijn een normaal model (%1) of "
+"`Bootstrap`."
+
+msgctxt "Descriptives|"
+msgid "T model"
+msgstr "T-model"
+
+msgctxt "Descriptives|"
+msgid "Normal model"
+msgstr "Normaal model"
+
+msgctxt "Descriptives|"
+msgid "Bootstrap"
+msgstr "Bootstrap"
+
+msgctxt "Descriptives|"
+msgid "Confidence interval for std. deviation"
+msgstr "Betrouwbaarheidsinterval voor std. afwijking"
+
+msgctxt "Descriptives|"
+msgid ""
+"a confidence interval for the standard deviation based on bootstrap samples."
+msgstr ""
+"een betrouwbaarheidsinterval voor de standaardafwijking op basis van "
+"bootstrap-steekproeven."
+
+msgctxt "Descriptives|"
+msgid ""
+"How should the confidence interval be computed? By default, we use an "
+"analytical approach (chi-square). The alternative option is `Bootstrap`"
+msgstr ""
+"Hoe moet het betrouwbaarheidsinterval worden berekend? Standaard gebruiken "
+"we een analytische benadering (chi-kwadraat). Het alternatief is `Bootstrap`"
+
+msgctxt "Descriptives|"
+msgid "Analytical (chi-square)"
+msgstr "Analytisch (chi-kwadraat)"
+
+msgctxt "Descriptives|"
+msgid "Confidence interval for variance"
+msgstr "Betrouwbaarheidsinterval voor variantie"
+
+msgctxt "Descriptives|"
+msgid "a confidence interval for the variance based on bootstrap samples."
+msgstr ""
+"een betrouwbaarheidsinterval voor de variantie op basis van bootstrap-"
+"steekproeven."
+
+msgctxt "Descriptives|"
+msgid ""
+"How should the confidence interval be computed? By default, we use a "
+"analytical approach (chi-square). The alternative option is `Bootstrap`"
+msgstr ""
+"Hoe moet het betrouwbaarheidsinterval worden berekend? Standaard gebruiken "
+"we een analytische benadering (chi-kwadraat). Het alternatief is `Bootstrap`"
+
+msgctxt "Descriptives|"
+msgid "Bootstrap confidence interval options"
+msgstr "Bootstrap-opties voor betrouwbaarheidsinterval"
+
+msgctxt "Descriptives|"
+msgid "Bootstrap samples"
+msgstr "Bootstrap-steekproeven"
+
+msgctxt "Descriptives|"
+msgid "the number of bootstrap samples to be used."
+msgstr "het aantal te gebruiken bootstrap-steekproeven."
+
+msgctxt "Descriptives|"
+msgid "Association matrix"
+msgstr "Associatiematrix"
+
+msgctxt "Descriptives|"
+msgid "Covariance"
+msgstr "Covariantie"
+
+msgctxt "Descriptives|"
+msgid "Covariance value."
+msgstr "Covariantiewaarde."
+
+msgctxt "Descriptives|"
+msgid "Correlation"
+msgstr "Correlatie"
+
+msgctxt "Descriptives|"
+msgid "Pearson's correlation coefficient."
+msgstr "Pearsons correlatiecoëfficiënt."
+
+msgctxt "Descriptives|"
+msgid "Use"
+msgstr "Gebruik"
+
+msgctxt "Descriptives|"
+msgid "How to deal with missing values?"
+msgstr "Hoe moet met ontbrekende waarden worden omgegaan?"
+
+msgctxt "Descriptives|"
+msgid "Everything"
+msgstr "Alles"
+
+msgctxt "Descriptives|"
+msgid "use all observations, resulting in NA when there are missing values."
+msgstr ""
+"gebruik alle waarnemingen, wat resulteert in NA wanneer er ontbrekende "
+"waarden zijn."
+
+msgctxt "Descriptives|"
+msgid "Complete observations"
+msgstr "Volledige waarnemingen"
+
+msgctxt "Descriptives|"
+msgid ""
+"missing values are handled by casewise deletion (i.e., only use rows of the "
+"data set that are complete)."
+msgstr ""
+"ontbrekende waarden worden verwerkt door casewise verwijdering (d.w.z. "
+"gebruik alleen rijen van de dataset die volledig zijn)."
+
+msgctxt "Descriptives|"
+msgid "Pairwise compelete observations"
+msgstr "Paarsgewijze volledige waarnemingen"
+
+msgctxt "Descriptives|"
+msgid ""
+"use all complete pairs of observations on those variables. This can result "
+"in covariance or correlation matrices which are not positive semi-definite."
+msgstr ""
+"gebruik alle volledige paren van waarnemingen op die variabelen. Dit kan "
+"resulteren in covariantie- of correlatiematrices die niet positief semi-"
+"definiet zijn."
+
+msgctxt "Descriptives|"
+msgid "Values are group midpoints"
+msgstr "Waarden zijn groepsmiddens"
+
+msgctxt "Descriptives|"
+msgid "Basic Plots"
+msgstr "Basisgrafieken"
+
+msgctxt "Descriptives|"
+msgid "Distribution plots"
+msgstr "Verdelingsgrafieken"
+
+msgctxt "Descriptives|"
+msgid "Correlation plots"
+msgstr "Correlatiegrafieken"
+
+msgctxt "Descriptives|"
+msgid ""
+"Displays a matrix of plots between continuous variables, with scatterplots "
+"between the variables in the off-diagonal entries, and histograms and "
+"density plots in the diagonal entries. The line represents the fit of a 1st, "
+"2nd, 3rd, or 4th order polynomial (the selection is based on the Bayesian "
+"information criterion; Schwarz, 1978)."
+msgstr ""
+"Toont een matrix van grafieken tussen continue variabelen, met "
+"spreidingsdiagrammen tussen de variabelen in de off-diagonaal en "
+"histogrammen en dichtheidsgrafieken in de diagonaal. De lijn stelt de "
+"passing van een polynoom van de 1e, 2e, 3e of 4e orde voor (de selectie is "
+"gebaseerd op het Bayesiaans informatiecriterium; Schwarz, 1978)."
+
+msgctxt "Descriptives|"
+msgid "Display density"
+msgstr "Dichtheid weergeven"
+
+msgctxt "Descriptives|"
+msgid "Display rug marks"
+msgstr "Rugmarkeringen weergeven"
+
+msgctxt "Descriptives|"
+msgid "Bin width type"
+msgstr "Type klassenbreedte"
+
+msgctxt "Descriptives|"
+msgid "Sturges"
+msgstr "Sturges"
+
+msgctxt "Descriptives|"
+msgid "Scott"
+msgstr "Scott"
+
+msgctxt "Descriptives|"
+msgid "Doane"
+msgstr "Doane"
+
+msgctxt "Descriptives|"
+msgid "Freedman-Diaconis"
+msgstr "Freedman-Diaconis"
+
+msgctxt "Descriptives|"
+msgid "Manual"
+msgstr "Handmatig"
+
+#, fuzzy
+msgctxt "Descriptives|"
+msgid "Number of bins"
+msgstr "Aantal klassen"
+
+msgctxt "Descriptives|"
+msgid "Interval plots"
+msgstr "Intervalgrafieken"
+
+msgctxt "Descriptives|"
+msgid ""
+"Displays the arithmetic mean and 95%% confidence interval for the arithmetic "
+"mean."
+msgstr ""
+"Toont het rekenkundig gemiddelde en het 95%%-betrouwbaarheidsinterval voor "
+"het rekenkundig gemiddelde."
+
+msgctxt "Descriptives|"
+msgid "Pie charts"
+msgstr "Cirkeldiagrammen"
+
+msgctxt "Descriptives|"
+msgid ""
+"Displays the distribution of a variable in a pie chart where each unique "
+"color an part of the pie corresponds to a unique observed value. Pie charts "
+"are not shown for scale variables."
+msgstr ""
+"Toont de verdeling van een variabele in een cirkeldiagram waarbij elke "
+"unieke kleur en elk deel van de taart overeenkomt met een unieke waargenomen "
+"waarde. Cirkeldiagrammen worden niet getoond voor schaalvariabelen."
+
+msgctxt "Descriptives|"
+msgid "Dot plots"
+msgstr "Puntdiagrammen"
+
+msgctxt "Descriptives|"
+msgid ""
+"Displays a dot plot, where the width of a dot corresponds to the bin width "
+"and the height of the stacked dots represents the number of observation in "
+"each bin."
+msgstr ""
+"Toont een puntdiagram, waarbij de breedte van een punt overeenkomt met de "
+"klassenbreedte en de hoogte van de gestapelde punten het aantal waarnemingen "
+"in elke klasse weergeeft."
+
+msgctxt "Descriptives|"
+msgid "Q-Q plots"
+msgstr "Q-Q-diagrammen"
+
+#, fuzzy
+msgctxt "Descriptives|"
+msgid "Confidence interval"
+msgstr "Betrouwbaarheidsinterval"
+
+msgctxt "Descriptives|"
+msgid "Categorical Plots"
+msgstr "Categorische grafieken"
+
+msgctxt "Descriptives|"
+msgid "Pareto plots"
+msgstr "Paretodiagrammen"
+
+msgctxt "Descriptives|"
+msgid ""
+"Displays the counts of each factor/level within the variable in a descending "
+"order. The y-axis represents the frequency (counts as grey bars) of each "
+"factor/level, the x-axis represents the factors/levels of the variable in an "
+"ordered sequence."
+msgstr ""
+"Toont de aantallen van elke factor/niveau binnen de variabele in aflopende "
+"volgorde. De y-as stelt de frequentie (aantallen als grijze balken) van elke "
+"factor/niveau voor, de x-as stelt de factoren/niveaus van de variabele in "
+"een geordende volgorde voor."
+
+msgctxt "Descriptives|"
+msgid ""
+"By default, a cumulative line is drawn indicating the proportional "
+"contribution of each factor. A second vertical axis to the right side of the "
+"graph scales with this cumulative line and represents percentages to enable "
+"the description of the cumulative line."
+msgstr ""
+"Standaard wordt een cumulatieve lijn getekend die de proportionele bijdrage "
+"van elke factor aangeeft. Een tweede verticale as aan de rechterkant van de "
+"grafiek schaalt mee met deze cumulatieve lijn en stelt percentages voor om "
+"de beschrijving van de cumulatieve lijn mogelijk te maken."
+
+msgctxt "Descriptives|"
+msgid ""
+"If \"Pareto rule\" is enabled, the two new lines enable a more precise "
+"assessment of factor/level contribution to the overall contribution (in "
+"percent) by using different input numbers."
+msgstr ""
+"Als de 'Paretoregel' is ingeschakeld, maken de twee nieuwe lijnen een "
+"nauwkeurigere beoordeling van de bijdrage van factor/niveau aan de totale "
+"bijdrage (in procenten) mogelijk door verschillende invoergetallen te "
+"gebruiken."
+
+msgctxt "Descriptives|"
+msgid "Pareto rule"
+msgstr "Paretoregel"
+
+msgctxt "Descriptives|"
+msgid "Shift accumulation line"
+msgstr "Accumulatielijn verschuiven"
+
+msgctxt "Descriptives|"
+msgid ""
+"Shifts the cumulative line so that it starts at the top-right corner of the "
+"first bar instead of in the middle. This corresponds to the traditional "
+"Pareto chart layout."
+msgstr ""
+"Verschuift de cumulatieve lijn zodat deze start in de rechterbovenhoek van "
+"de eerste balk in plaats van in het midden. Dit komt overeen met de "
+"traditionele Pareto-indeling."
+
+msgctxt "Descriptives|"
+msgid "Tilt x-axis labels"
+msgstr "X-as-labels kantelen"
+
+msgctxt "Descriptives|"
+msgid ""
+"Tilts the x-axis labels by 45 degrees to improve readability when there are "
+"many long levels."
+msgstr ""
+"Kantelt de x-as-labels met 45 graden om de leesbaarheid te verbeteren "
+"wanneer er veel lange niveaus zijn."
+
+msgctxt "Descriptives|"
+msgid "Add count variable"
+msgstr "Telvariabele toevoegen"
+
+msgctxt "Descriptives|"
+msgid ""
+"Allows you to specify an additional variable that contains the counts for "
+"each category instead of letting the analysis compute frequencies "
+"automatically. This is useful when the data are already aggregated (e.g., "
+"each row represents a category with an associated frequency). If left empty, "
+"counts are calculated directly from the selected variable."
+msgstr ""
+"Laat u een extra variabele specificeren die de aantallen voor elke categorie "
+"bevat, in plaats van de analyse de frequenties automatisch te laten "
+"berekenen. Dit is handig wanneer de gegevens al zijn geaggregeerd "
+"(bijvoorbeeld elke rij stelt een categorie met een bijbehorende frequentie "
+"voor). Indien leeg gelaten, worden aantallen rechtstreeks uit de "
+"geselecteerde variabele berekend."
+
+msgctxt "Descriptives|"
+msgid "Likert plots"
+msgstr "Likertgrafieken"
+
+msgctxt "Descriptives|"
+msgid ""
+"Displays a horizontally stacked bar chart showing the contribution of levels "
+"within a variable in percent. Order of levels depends on defined order in "
+"the JASP data table. A legend below the graph provides an overview of levels "
+"and their respective colors in the graph."
+msgstr ""
+"Toont een horizontaal gestapeld staafdiagram dat de bijdrage van niveaus "
+"binnen een variabele in procenten weergeeft. De volgorde van niveaus hangt "
+"af van de gedefinieerde volgorde in de JASP-gegevenstabel. Een legenda onder "
+"de grafiek geeft een overzicht van de niveaus en hun respectieve kleuren in "
+"de grafiek."
+
+msgctxt "Descriptives|"
+msgid ""
+"The y-axis represents the variables used, the x-axis represents the "
+"percentages. Percentage contribution of all lower-order (below the middle "
+"level) and higher-order (above the middle level) levels are displayed on "
+"their respective side of the graph."
+msgstr ""
+"De y-as stelt de gebruikte variabelen voor, de x-as stelt de percentages "
+"voor. De procentuele bijdrage van alle lagere (onder het middelste niveau) "
+"en hogere (boven het middelste niveau) niveaus wordt weergegeven op hun "
+"respectieve zijde van de grafiek."
+
+msgctxt "Descriptives|"
+msgid ""
+"The graph displays percentages on the x-axis as positive in both directions. "
+"Reason for the chosen display (in two directions) is the graphs usefulness "
+"in survey research where levels often follow a Likert based order (e.g., "
+"high - low, likely - unlikely, agreement - disagreement). Therefore, the "
+"graph contains a split between levels at their median."
+msgstr ""
+"De grafiek toont percentages op de x-as als positief in beide richtingen. De "
+"reden voor de gekozen weergave (in twee richtingen) is de bruikbaarheid van "
+"de grafiek in survey-onderzoek, waar niveaus vaak een op Likert gebaseerde "
+"volgorde volgen (bijv. hoog - laag, waarschijnlijk - onwaarschijnlijk, eens "
+"- oneens). Daarom bevat de grafiek een splitsing tussen niveaus bij hun "
+"mediaan."
+
+msgctxt "Descriptives|"
+msgid ""
+"The number of variable levels determines the number of layers displayed. "
+"Layers represent the percentage distribution of the levels of the variable "
+"under investigation."
+msgstr ""
+"Het aantal variabelenniveaus bepaalt het aantal weergegeven lagen. Lagen "
+"stellen de procentuele verdeling van de niveaus van de onderzochte variabele "
+"voor."
+
+msgctxt "Descriptives|"
+msgid ""
+"If the variables contain an uneven amount of levels, the middle level is "
+"displayed as a grey block in the middle of the stacked bar with its "
+"percentage contribution on top."
+msgstr ""
+"Als de variabelen een oneven aantal niveaus bevatten, wordt het middelste "
+"niveau weergegeven als een grijs blok in het midden van de gestapelde balk, "
+"met zijn procentuele bijdrage erboven."
+
+msgctxt "Descriptives|"
+msgid "Assume all variables share the same levels"
+msgstr "Ga ervan uit dat alle variabelen dezelfde niveaus delen"
+
+msgctxt "Descriptives|"
+msgid "Adjustable font size for vertical axis"
+msgstr "Instelbare lettergrootte voor verticale as"
+
+#, fuzzy
+msgctxt "Descriptives|"
+msgid "Normal"
+msgstr "Normaal"
+
+msgctxt "Descriptives|"
+msgid "Small"
+msgstr "Klein"
+
+msgctxt "Descriptives|"
+msgid "Medium"
+msgstr "Medium"
+
+msgctxt "Descriptives|"
+msgid "Large"
+msgstr "Groot"
+
+msgctxt "Descriptives|"
+msgid "Customizable Plots"
+msgstr "Aanpasbare grafieken"
+
+msgctxt "Descriptives|"
+msgid "Boxplots"
+msgstr "Boxplots"
+
+msgctxt "Descriptives|"
+msgid ""
+"For continuous variables, displays a boxplot. Optionally, the outliers are "
+"labelled. Outliers are based on the interquartile range (IQR), i.e., [25th "
+"percentile] - 1.5 × IQR and [75th percentile] + 1.5 × IQR. Can also display "
+"in color, and has selectable boxplot, violin, and jitter elements for "
+"displaying the distribution of the data. This can be split by a categorical "
+"variable such as experimental condition."
+msgstr ""
+"Toont voor continue variabelen een boxplot. Optioneel worden de uitschieters "
+"gelabeld. Uitschieters zijn gebaseerd op de interkwartielafstand (IKA), "
+"d.w.z. [25e percentiel] - 1,5 × IKA en [75e percentiel] + 1,5 × IKA. Kan ook "
+"in kleur worden weergegeven en heeft selecteerbare boxplot-, viool- en "
+"jitterelementen om de verdeling van de gegevens weer te geven. Dit kan "
+"worden gesplitst door een categorische variabele zoals experimentele "
+"conditie."
+
+msgctxt "Descriptives|"
+msgid "Boxplot element"
+msgstr "Boxplotelement"
+
+msgctxt "Descriptives|"
+msgid "Violin element"
+msgstr "Vioolelement"
+
+msgctxt "Descriptives|"
+msgid "Jitter element"
+msgstr "Jitterelement"
+
+msgctxt "Descriptives|"
+msgid "Use color palette"
+msgstr "Kleurenpalet gebruiken"
+
+msgctxt "Descriptives|"
+msgid "Label outliers"
+msgstr "Uitschieters labelen"
+
+msgctxt "Descriptives|"
+msgid "Scatter plots"
+msgstr "Spreidingsdiagrammen"
+
+msgctxt "Descriptives|"
+msgid "Graph above scatter plot"
+msgstr "Grafiek boven spreidingsdiagram"
+
+#, fuzzy
+msgctxt "Descriptives|"
+msgid "Density"
+msgstr "Dichtheid"
+
+#, fuzzy
+msgctxt "Descriptives|"
+msgid "Histogram"
+msgstr "Histogram"
+
+#, fuzzy
+msgctxt "Descriptives|"
+msgid "None"
+msgstr "Geen"
+
+msgctxt "Descriptives|"
+msgid "Graph right of scatter plot"
+msgstr "Grafiek rechts van spreidingsdiagram"
+
+#, fuzzy
+msgctxt "Descriptives|"
+msgid "Add regression line"
+msgstr "Voeg regressielijn toe"
+
+#, fuzzy
+msgctxt "Descriptives|"
+msgid "Linear"
+msgstr "Lineair"
+
+#, fuzzy
+msgctxt "Descriptives|"
+msgid "Smooth"
+msgstr "Egaal"
+
+msgctxt "Descriptives|"
+msgid "Show confidence interval"
+msgstr "Betrouwbaarheidsinterval tonen"
+
+#, fuzzy
+msgctxt "Descriptives|"
+msgid "Show legend"
+msgstr "Toon legenda"
+
+msgctxt "Descriptives|"
+msgid "Frequency plots"
+msgstr "Frequentiegrafieken"
+
+msgctxt "Descriptives|"
+msgid ""
+"visualizes data distributions, adapting to the type of variable selected. "
+"For scale variables, it generates histograms or density plots to show "
+"continuous data distributions. For categorical variables, it creates bar "
+"plots displaying counts or proportions of each category."
+msgstr ""
+"visualiseert gegevensverdelingen en past zich aan het type geselecteerde "
+"variabele aan. Voor schaalvariabelen genereert het histogrammen of "
+"dichtheidsgrafieken om continue gegevensverdelingen te tonen. Voor "
+"categorische variabelen maakt het staafdiagrammen die de aantallen of "
+"proporties van elke categorie weergeven."
+
+msgctxt "Descriptives|"
+msgid "Separate frequencies:"
+msgstr "Afzonderlijke frequenties:"
+
+msgctxt "Descriptives|"
+msgid "Type for scale variables:"
+msgstr "Type voor schaalvariabelen:"
+
+msgctxt "Descriptives|"
+msgid "Whether to display a density plot or histogram."
+msgstr "Of een dichtheidsgrafiek of histogram moet worden weergegeven."
+
+msgctxt "Descriptives|"
+msgid "How to combine separate frequencies"
+msgstr "Hoe afzonderlijke frequenties combineren"
+
+msgctxt "Descriptives|"
+msgid "Options for separate bins of the histogram"
+msgstr "Opties voor afzonderlijke klassen van het histogram"
+
+msgctxt "Descriptives|"
+msgid "Stack"
+msgstr "Stapelen"
+
+msgctxt "Descriptives|"
+msgid ""
+"Stack: Bars are stacked vertically, combining counts across categories "
+"within each bin."
+msgstr ""
+"Stapelen: balken worden verticaal gestapeld, waardoor aantallen over "
+"categorieën binnen elke klasse worden gecombineerd."
+
+msgctxt "Descriptives|"
+msgid "Identity"
+msgstr "Identiteit"
+
+msgctxt "Descriptives|"
+msgid ""
+"Identity: Bars are layered on top of each other, with transparency often "
+"used to distinguish overlapping data."
+msgstr ""
+"Identiteit: balken worden op elkaar gelegd, waarbij vaak transparantie wordt "
+"gebruikt om overlappende gegevens te onderscheiden."
+
+#, fuzzy
+msgctxt "Descriptives|"
+msgid "Dodge"
+msgstr "Ontwijk"
+
+msgctxt "Descriptives|"
+msgid ""
+"Dodge: Bars are placed side-by-side, allowing for easy comparison of "
+"different categories within each bin."
+msgstr ""
+"Ontwijk: balken worden naast elkaar geplaatst, waardoor verschillende "
+"categorieën binnen elke klasse gemakkelijk kunnen worden vergeleken."
+
+msgctxt "Descriptives|"
+msgid "Type for categorical variables:"
+msgstr "Type voor categorische variabelen:"
+
+msgctxt "Descriptives|"
+msgid "Counts"
+msgstr "Aantallen"
+
+#, fuzzy
+msgctxt "Descriptives|"
+msgid "Proportions"
+msgstr "Proporties"
+
+msgctxt "Descriptives|"
+msgid "Conditional proportions"
+msgstr "Voorwaardelijke proporties"
+
+msgctxt "Descriptives|"
+msgid ""
+"Display counts, proportions, or conditional proportions (conditional for "
+"each category on the x-axis)."
+msgstr ""
+"Toon aantallen, proporties of voorwaardelijke proporties (voorwaardelijk "
+"voor elke categorie op de x-as)."
+
+#, fuzzy
+msgctxt "Descriptives|"
+msgid "Transparency"
+msgstr "Transparantie"
+
+msgctxt "Descriptives|"
+msgid "Tile heatmaps for selected variables"
+msgstr "Tegel-heatmaps voor geselecteerde variabelen"
+
+msgctxt "Descriptives|"
+msgid "Horizontal axis:"
+msgstr "Horizontale as:"
+
+msgctxt "Descriptives|"
+msgid "Vertical axis:"
+msgstr "Verticale as:"
+
+msgctxt "Descriptives|"
+msgid "Width to height ratio of tiles"
+msgstr "Breedte-hoogteverhouding van tegels"
+
+msgctxt "Descriptives|"
+msgid "Display value"
+msgstr "Waarde weergeven"
+
+msgctxt "Descriptives|"
+msgid "For scale variables"
+msgstr "Voor schaalvariabelen"
+
+#, fuzzy
+msgctxt "Descriptives|"
+msgid "Mean"
+msgstr "Gemiddelde"
+
+msgctxt "Descriptives|"
+msgid "Value itself"
+msgstr "Waarde zelf"
+
+msgctxt "Descriptives|"
+msgid "Number of observations"
+msgstr "Aantal waarnemingen"
+
+msgctxt "Descriptives|"
+msgid "For nominal and ordinal variables"
+msgstr "Voor nominale en ordinale variabelen"
+
+msgctxt "Descriptives|"
+msgid "Relative text size"
+msgstr "Relatieve tekstgrootte"
+
+msgctxt "Descriptives|"
+msgid "Display legend"
+msgstr "Legenda weergeven"
+
+msgctxt "Descriptives|"
+msgid "Tables"
+msgstr "Tabellen"
+
+msgctxt "Descriptives|"
+msgid "Frequency tables"
+msgstr "Frequentietabellen"
+
+msgctxt "Descriptives|"
+msgid "Frequency Tables (nominal and ordinal variables)"
+msgstr "Frequentietabellen (nominale en ordinale variabelen)"
+
+msgctxt "Descriptives|"
+msgid "Displays a frequency table for each variable."
+msgstr "Toont een frequentietabel voor elke variabele."
+
+msgctxt "Descriptives|"
+msgid "Maximum distinct values"
+msgstr "Maximum aantal verschillende waarden"
+
+msgctxt "Descriptives|"
+msgid "Stem and leaf tables"
+msgstr "Stam-bladtabellen"
+
+msgctxt "Descriptives|"
+msgid "Displays the spread of a variable."
+msgstr "Toont de spreiding van een variabele."
+
+msgctxt "Descriptives|"
+msgid "Stem: the first digit(s)."
+msgstr "Stam: de eerste cijfer(s)."
+
+msgctxt "Descriptives|"
+msgid "Leaf: the first digit after the stem."
+msgstr "Blad: het eerste cijfer na de stam."
+
+msgctxt "Descriptives|"
+msgid "scale"
+msgstr "schaal"
+
+msgctxt "Descriptives|"
+msgid ""
+"The scale parameter controls how much the table is expanded. For example, "
+"scale = 2 will cause the table to be roughly twice as long as the default "
+"(scale = 1)."
+msgstr ""
+"De schaalparameter bepaalt hoe sterk de tabel wordt uitgebreid. Zo zal scale "
+"= 2 ervoor zorgen dat de tabel ongeveer twee keer zo lang is als de "
+"standaard (scale = 1)."
+
+#, fuzzy
+msgctxt "Descriptives|"
+msgid ""
+"For continuous variables, displays a histogram and the fit of a "
+"nonparametric density estimator. For nominal and ordinal variables, displays "
+"a frequency distribution."
+msgstr ""
+"Voor continue variabelen toont dit een histogram en de passing van een "
+"nonparametrische dichtheidsschatting. Voor nominale en ordinale variabelen "
+"toont dit een frequentieverdeling."
+
+msgctxt "Descriptives|"
+msgid ""
+"Displays the individual observations as points, jittered horizontally to "
+"reduce overlap; their vertical position is unchanged, so each point still "
+"shows its exact value."
+msgstr ""
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid ""
+"Optional. Complete numeric values order observations from smallest to "
+"largest, regardless of gaps. Complete, unambiguous dates and times order "
+"observations chronologically. Use 'YYYY-MM-DD' for dates or 'YYYY-MM-DD "
+"HH:MM:SS' for dates with times; seconds can be omitted. All variables stay "
+"aligned, and spreadsheet row order is unchanged. Tied values retain "
+"spreadsheet row order. If any value is missing or cannot be interpreted, or "
+"dates are ambiguous, Time is ignored for the entire analysis and a warning "
+"is shown. Leave Time empty to use spreadsheet row order. Successive "
+"observations are modeled as equally spaced steps; no rows are added for gaps "
+"in Time."
+msgstr ""
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid ""
+"Selects an inclusive range of observations for analysis. Row number refers "
+"to original spreadsheet rows, even when Time changes the analysis order. "
+"Time index filters numeric Time values, including negative values and "
+"decimals. Date filters interpreted dates and times. Date filters use UTC. A "
+"date-only End includes the entire day; an End with a time uses that exact "
+"cutoff. Time or date filtering requires a usable Time variable; otherwise, "
+"select Row number or disable filtering."
+msgstr ""
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Use the longest complete segment"
+msgstr ""
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid ""
+"Applies only to this calculation. Listwise exclusion removes missing "
+"observations and treats the remaining observations as consecutive time "
+"steps, ignoring any internal gaps. Use the longest complete segment selects "
+"the longest consecutive run without missing values, using the earliest run "
+"when tied. When observations are omitted, a note reports the observations "
+"used and any effect on time spacing. The original data and saved values are "
+"unchanged."
+msgstr ""
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Exclude cases listwise"
+msgstr ""
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Missing values"
+msgstr ""

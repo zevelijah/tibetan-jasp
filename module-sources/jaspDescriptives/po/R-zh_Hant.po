@@ -1,0 +1,726 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: jaspDescriptives 0.15.0\n"
+"POT-Creation-Date: 2026-11-07 03:18\n"
+"PO-Revision-Date: 2026-12-02 04:42+0000\n"
+"Last-Translator: 陳正昌 <chencc99@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Chinese (Traditional Han script) <https://hosted.weblate.org/"
+"projects/jasp/jaspdescriptives-r/zh_Hant/>\n"
+"Language: zh_Hant\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
+
+msgid "Time Series Plot"
+msgstr "時間序列圖"
+
+msgid "Lag Plot"
+msgstr "滯後圖"
+
+msgid ""
+"The specified lag, %1$s, is too large given the %2$s observations in the "
+"data. Please choose a smaller lag."
+msgstr ""
+"指定的滯後值 %1$s 相對於資料中的 %2$s 個觀測值而言過大。請選擇較小的滯後值。"
+
+msgid "Autocorrelation Function"
+msgstr "自我相關函數"
+
+msgid "Partial Autocorrelation Function"
+msgstr "偏自相關函數"
+
+msgid "Descriptive Statistics"
+msgstr "描述性統計"
+
+msgid "Valid"
+msgstr "有效"
+
+msgid "Missing"
+msgstr "遺漏"
+
+msgid "Mean"
+msgstr "平均數"
+
+msgid "Std. Deviation"
+msgstr "標準差"
+
+msgid "Variance"
+msgstr "變異數"
+
+msgid "Range"
+msgstr "全距"
+
+msgid "Minimum"
+msgstr "最小值"
+
+msgid "Maximum"
+msgstr "最大值"
+
+msgid "Start"
+msgstr "開始"
+
+msgid "End"
+msgstr "結束"
+
+msgid "Lag 1 Autocorrelation"
+msgstr "滯後 1 期自我相關"
+
+msgid "The time series data should be equally-spaced."
+msgstr "時間序列資料應為等間隔。"
+
+msgid "The time variable should have unique values only."
+msgstr "時間變數應該只具有唯一值。"
+
+msgid ""
+"The 'Time' variable has a date-like format, please filter by date instead."
+msgstr "「Time」變數具有類似日期的格式，請改以日期篩選。"
+
+msgid ""
+"The 'Time' variable is not in a date-like format (e.g., yyyy-mm-dd "
+"hh:mm:ss). Try to filter by time index instead."
+msgstr ""
+"「Time」變數並非日期格式（例如 yyyy-mm-dd hh:mm:ss），請改以時間索引進行篩"
+"選。"
+
+msgid "'Start' must be in a date-like format (e.g., yyyy-mm-dd hh:mm:ss)."
+msgstr "「開始」必須為日期格式（例如 yyyy-mm-dd hh:mm:ss）。"
+
+msgid "The 'Start' value of the filter should be before last observation."
+msgstr "篩選條件中的「開始」值應早於最後一筆觀測值。"
+
+msgid "'End' must be in a date-like format (e.g., yyyy-mm-dd hh:mm:ss)."
+msgstr "「結束」必須為日期格式（例如 yyyy-mm-dd hh:mm:ss）。"
+
+msgid ""
+"The 'End' value of the filter should be larger/later than the 'Start' value."
+msgstr "篩選條件中的「結束」值應大於／晚於「開始」值。"
+
+msgid ""
+"Autocorrelation could not be calculated for the selected observations. "
+"Select a longer complete range with varying values."
+msgstr "無法為所選觀察值計算自相關。請選取更長且數值有變化的完整範圍。"
+
+msgid "Lag"
+msgstr "滯後"
+
+msgid "Association %s"
+msgstr "關聯 %s"
+
+msgid "Frequency Tables"
+msgstr "次數表"
+
+msgid "Correlation plots"
+msgstr "相關圖"
+
+msgid "Correlation plot"
+msgstr "相關圖"
+
+msgid "Distribution Plots"
+msgstr "分布圖"
+
+msgid "Boxplots"
+msgstr "箱形圖"
+
+msgid "Q-Q Plots"
+msgstr "常態Q-Q 圖"
+
+msgid "Q-Q Plot"
+msgstr "常態Q-Q 圖"
+
+msgid "Plotting is not possible: Variable only contains NA!"
+msgstr "無法繪圖: 變項僅含遺漏值!"
+
+msgid "Pie charts"
+msgstr "圓餅圖"
+
+msgid "Stem and Leaf"
+msgstr "莖葉圖"
+
+msgid "Scatter Plots"
+msgstr "散佈圖"
+
+msgid "Interval plots"
+msgstr "區間圖"
+
+msgid "Dot Plots"
+msgstr "點圖"
+
+msgid "Heatmaps"
+msgstr "熱圖"
+
+msgid "Pareto Plots"
+msgstr "柏拉圖"
+
+msgid "Frequency Plots"
+msgstr "次數表"
+
+msgid "Likert Plots"
+msgstr "李克特圖"
+
+msgid ""
+"Excluded %1$i rows from the analysis that correspond to the missing values "
+"of the split-by variable %2$s"
+msgstr "因為以%2$s分群變項中有遺漏值，共有%1$i 資料未納入分析"
+
+msgid "%s%% Confidence Interval Mean"
+msgstr "%s%% 信賴區間平均數"
+
+msgid "%s%% Confidence Interval Std. Dev."
+msgstr "%s%% 信賴區間標準差。"
+
+msgid "%s%% Confidence Interval Variance"
+msgstr "%s%% 變異數信賴區間"
+
+msgid "Upper"
+msgstr "上界"
+
+msgid "Lower"
+msgstr "下界"
+
+msgid "%s%% CI A. Mean Upper"
+msgstr "%s%% 算術平均數信賴區間上界"
+
+msgid "%s%% CI A. Mean Lower"
+msgstr "%s%% 算術平均數信賴區間下界"
+
+msgid "%s%% CI Std. Dev. Upper"
+msgstr "%s%% 標準差信賴區間上界"
+
+msgid "%s%% CI Std. Dev. Lower"
+msgstr "%s%% 標準差信賴區間下界"
+
+msgid "%s%% CI Variance Upper"
+msgstr "%s%% 變異數信賴區間上界"
+
+msgid "%s%% CI Variance Lower"
+msgstr "%s%% 變異數信賴區間下界"
+
+msgid "Mode"
+msgstr "眾數"
+
+msgid "Median"
+msgstr "中位數"
+
+msgid "Mean (arithmetic)"
+msgstr "平均數(算術平均)"
+
+msgid "Std. Error of A. Mean"
+msgstr "算術平均數之標準誤"
+
+msgid "Mean (geometric)"
+msgstr "平均數(幾何平均)"
+
+msgid "Mean (harmonic)"
+msgstr "平均數(調和平均)"
+
+msgid "Coefficient of variation"
+msgstr "變異係數"
+
+msgid "MAD"
+msgstr "絕對差中位數"
+
+msgid "MAD robust"
+msgstr "中位數絕對離差(穩健)"
+
+msgid "IQR"
+msgstr "四分位距"
+
+msgid "Skewness"
+msgstr "偏態"
+
+msgid "Std. Error of Skewness"
+msgstr "偏態標準誤"
+
+msgid "Kurtosis"
+msgstr "峰度"
+
+msgid "Std. Error of Kurtosis"
+msgstr "峰度標準誤"
+
+msgid "Shapiro-Wilk"
+msgstr "Shapiro-Wilk值"
+
+msgid "P-value of Shapiro-Wilk"
+msgstr "Shapiro-Wilk 檢定之p值"
+
+msgid "25th percentile"
+msgstr "第25百分位數"
+
+msgid "50th percentile"
+msgstr "第50百分位數"
+
+msgid "75th percentile"
+msgstr "第75百分位數"
+
+msgid "%gth percentile"
+msgstr "第%g百分位數"
+
+msgid "Error in Percentiles, all values should >=0 and <=100"
+msgstr "百分位數有誤，所有數值都應大於等於0且小於等於100"
+
+msgid "Sum"
+msgstr "總和"
+
+msgid "All values are identical"
+msgstr "所有數值皆相同"
+
+msgid ""
+"Infimum (minimum) of an empty set is %1$s, supremum (maximum) of an empty "
+"set is %2$s."
+msgstr "空集合的最大下界為 %1$s, 最小上界為 %2$s."
+
+msgid ""
+"More than one mode exists. For nominal and ordinal data, the first mode is "
+"reported. For continuous data, the mode with the highest density estimate is "
+"reported but multiple modes may exist. We recommend visualizing the data to "
+"check for multimodality."
+msgstr ""
+"存在超過一個眾數。對於名義資料和順序資料，顯示第一個眾數。對於連續資料，雖然"
+"可能存在多個眾數，但顯示具有最高機率密度估計的眾數。建議圖形檢查資料是否存在"
+"多個眾數。"
+
+msgid ""
+"Geometric and harmonic means are defined only for strictly positive "
+"variables, but the data contain some non-positive values."
+msgstr "幾何平均數與調和平均數僅定義於嚴格正值變數，但資料中包含一些非正值。"
+
+msgid ""
+"For ordinal variables, quantile type 3 was used because the selected type is "
+"not supported."
+msgstr "對於次序變數，由於所選分位數類型不受支援，因此改用第3類分位數方法。"
+
+msgid "Total"
+msgstr "總計"
+
+msgid "All variables have more than %1$s distinct values"
+msgstr "所有變項中皆有高於 %1$s 個的不同數值"
+
+msgid "Frequencies"
+msgstr "次數"
+
+msgid "Frequencies for %s"
+msgstr "%s 的次數"
+
+msgid "Frequency"
+msgstr "次數"
+
+msgid "Percent"
+msgstr "百分比"
+
+msgid "Valid Percent"
+msgstr "有效百分比"
+
+msgid "Cumulative Percent"
+msgstr "累積百分比"
+
+msgid "Plotting not possible: %s"
+msgstr "無法繪圖：%s"
+
+msgid "Plotting is not possible: No plot type selected!"
+msgstr "無法繪圖：未選取統計圖類型!"
+
+msgid "Counts"
+msgstr "計次"
+
+msgid "Density"
+msgstr "密度"
+
+msgid "No non-missing values!"
+msgstr "皆為遺漏值!"
+
+msgid ""
+"Association cannot be computed due to missing values. Try a different 'Use' "
+"setting."
+msgstr "因缺失值無法計算關聯。請嘗試使用不同的 「使用」 設定。"
+
+msgid ""
+"Some associations cannot be computed due to missing values. Try a different "
+"'Use' setting."
+msgstr ""
+"部分關聯無法計算，原因是資料中存在缺失值。請嘗試使用不同的 「使用」 設定。"
+
+msgid ""
+"Plotting not possible: Variable '%s' has fewer than 2 valid (non-missing) "
+"observations."
+msgstr "無法繪製莖葉圖：因該變項少於兩個數值 \"%s\"."
+
+msgid "Stem"
+msgstr "莖"
+
+msgid "Leaf"
+msgstr "葉"
+
+msgid ""
+"A stem and leaf table could not be made because there are fewer than 2 non-"
+"missing observations"
+msgstr "無法繪製莖葉圖:因該變項少於兩個數值"
+
+msgid "The decimal point is at the |"
+msgstr "小數點位數"
+
+msgid ""
+"There must be a unique value per combination of levels of horizontal and "
+"vertical axis!"
+msgstr "每個橫軸縱軸的水準組合需要有一個特定值!"
+
+msgid "All categorical variables must have the same number of levels!"
+msgstr "所有類別變數需要有相同的水準數!"
+
+msgid "Items must have 2 or more levels!"
+msgstr "項目至少需要有兩個水準！"
+
+msgid ""
+"The variable used for counts must be different from the variable used for "
+"categories."
+msgstr "用於計數的變數必須與用於分類的變數不同。"
+
+msgid "Percentage (%%)"
+msgstr "百分比 (%%)"
+
+msgid "Levels within variable require at least two or more data points!"
+msgstr "變數的個別水準中需要至少兩個資料點！"
+
+msgid ""
+"Please assign a variable to every RM factor (defined in Repeated Measures "
+"Factors) within Repeated Measures Cells."
+msgstr ""
+"請為重複測量單元格中的每個 RM 因子（在重複測量因子中定義）指派一個變數。"
+
+msgid "Plots"
+msgstr "圖"
+
+msgid "Available Plot IDs"
+msgstr "可用圖表 ID"
+
+msgid "Plot Grid"
+msgstr "圖表格線"
+
+msgid "Raincloud Plots"
+msgstr "雨雲圖"
+
+msgid "Not shown are %s observations due to missing data."
+msgstr "由於資料缺失，未顯示 %s 個觀測值。"
+
+msgid "Interval around mean is custom."
+msgstr "平均數周圍的區間為自訂值"
+
+msgid ""
+"<span style = 'color: darkorange'>Error with custom interval: Specified "
+"number of clouds does not match clouds in plot.</span>"
+msgstr ""
+"<span style = 'color: darkorange'>自訂區間錯誤：指定的雲數與圖中雲的數量不"
+"符。</span>"
+
+msgid "Interval around mean represents ± 1 standard error"
+msgstr "平均數周圍的區間表示 ±1 標準誤"
+
+msgid "Interval around mean represents ± 1 standard deviation"
+msgstr "平均值周圍的區間表示 ±1 標準差"
+
+msgid "Interval around mean represents %d%% confidence interval."
+msgstr "平均數周圍的區間表示 %d%% 信賴區間。"
+
+msgid "Points are slightly jittered from their true values."
+msgstr "資料點已略微分散，以區分其真實數值。"
+
+msgid ""
+"<span style = 'color: darkorange'> Warning! Some data is not "
+"shown<br>because it lies outside of the interval set by the custom axis "
+"limits.</span>"
+msgstr ""
+"<span style = 'color: darkorange'>警告！部分資料未顯示，因其位於自訂軸範圍之"
+"外。</span>"
+
+msgid ""
+"<span style = 'color: darkorange'> Error with custom orientation: Specified "
+"number of clouds does not match clouds in plot.<br>Reverted to default all "
+"'R'. Point nudge set to 0.</span>"
+msgstr ""
+"<span style = 'color: darkorange'> 自訂方向錯誤：指定的雲數與圖中雲的數量不"
+"符。<br>已恢復為預設全部為「R」，資料點位移設為 0。</span>"
+
+msgid ""
+"<span style = 'color: darkorange'> Error with custom color: Specified number "
+"of clouds does not match clouds in plot.<br>Ignoring custom color input.</"
+"span>"
+msgstr ""
+"<span style = 'color: darkorange'> 自訂顏色錯誤：指定的雲數與圖中雲的數量不"
+"符。<br>已忽略自訂顏色設定。</span>"
+
+msgid "Statistics"
+msgstr "描述性統計量"
+
+msgid "Primary Factor"
+msgstr "主要因子"
+
+msgid "Secondary Factor"
+msgstr "次要因子"
+
+msgid "<i>N</i>"
+msgstr "<i>N</i>"
+
+msgid "Lower Whisker"
+msgstr "下鬚線"
+
+msgid "25th Percentile"
+msgstr "第25百分位數"
+
+msgid "75th Percentile"
+msgstr "第75百分位數"
+
+msgid "Upper Whisker"
+msgstr "上鬚線"
+
+msgid "%s%% CI for Mean Difference"
+msgstr "平均數差異的 %s%% 信賴區間"
+
+msgid "Standard Error"
+msgstr "標準誤"
+
+msgid "Standard Deviation"
+msgstr "標準差"
+
+msgid "<i>N</i><sub>Total</sub> = %s."
+msgstr "<i>N</i><sub>全體</sub> = %s."
+
+msgid "This excludes %s observations due to missing data."
+msgstr "由於資料缺失，因此排除了 %s 個觀測值。"
+
+msgid "<br>Interval around mean is custom."
+msgstr "<br>平均數周圍的區間是自訂的。"
+
+msgid "<br>Interval around mean represents %d%% confidence interval."
+msgstr "<br>平均數周圍的區間代表 %d%% 信賴區間。"
+
+msgid ""
+"Warning: Time could represent decimal numbers or year.month dates, giving "
+"conflicting orders or ties. Time was ignored, and the analysis used "
+"spreadsheet row order. Use a numeric (Scale) variable for decimal indices, "
+"or dates in year-month-day order (YYYY-MM-DD). Leave Time empty to use "
+"spreadsheet row order."
+msgstr ""
+"警告：「時間」可能代表小數或年.月日期，導致順序衝突或同值情形。「時間」已被忽"
+"略，分析改用試算表的列順序。若為小數索引，請使用數值 (量表) 變數；若為日期，"
+"請使用年-月-日順序 (YYYY-MM-DD)。將「時間」留空以使用試算表的列順序。"
+
+msgid ""
+"Warning: Time contains missing or non-finite values. Time was ignored, and "
+"the analysis used spreadsheet row order. Select a complete numeric variable "
+"or one containing complete, unambiguous dates, or leave Time empty to use "
+"spreadsheet row order."
+msgstr ""
+"警告：「時間」含有缺失值或非有限值。「時間」已被忽略，分析改用試算表的列順序"
+"。請選取完整的數值變數，或含有完整且無歧異日期的變數，或將「時間」留空以使用"
+"試算表的列順序。"
+
+msgid ""
+"Warning: Time contains inconsistent day/month ordering. Time was ignored, "
+"and the analysis used spreadsheet row order. Use dates in year-month-day "
+"order (YYYY-MM-DD), for example 2020-10-01 for 1 October 2020, or leave Time "
+"empty to use spreadsheet row order."
+msgstr ""
+"警告：「時間」含有不一致的日 / 月順序。「時間」已被忽略，分析改用試算表的列順"
+"序。請使用年-月-日順序的日期 (YYYY-MM-DD)，例如 2020-10-01 代表 2020 年 10 "
+"月 1 日，或將「時間」留空以使用試算表的列順序。"
+
+msgid ""
+"Warning: The date format in Time is ambiguous. Time was ignored, and the "
+"analysis used spreadsheet row order. Use dates in year-month-day order (YYYY-"
+"MM-DD), for example 2020-10-01 for 1 October 2020, or leave Time empty to "
+"use spreadsheet row order."
+msgstr ""
+"警告：「時間」中的日期格式具歧義。「時間」已被忽略，分析改用試算表的列順序。"
+"請使用年-月-日順序的日期 (YYYY-MM-DD)，例如 2020-10-01 代表 2020 年 10 月 1 "
+"日，或將「時間」留空以使用試算表的列順序。"
+
+msgid ""
+"Warning: The selected Time variable contains values that cannot be "
+"interpreted as numbers or dates. Time was ignored, and the analysis used "
+"spreadsheet row order. Select a numeric variable or one containing "
+"unambiguous dates, or leave Time empty to use spreadsheet row order."
+msgstr ""
+"警告：所選的「時間」變數含有無法解讀為數值或日期的值。「時間」已被忽略，分析"
+"改用試算表的列順序。請選取數值變數或含有無歧異日期的變數，或將「時間」留空以"
+"使用試算表的列順序。"
+
+msgid "Affected spreadsheet rows (first few): %s."
+msgstr "受影響的試算表列 (前幾列)：%s。"
+
+msgid "Warning: Time ignored"
+msgstr "警告：已忽略「時間」"
+
+msgid "year-month-day (YYYY-MM-DD), for example 2020-01-10 as 10 January 2020"
+msgstr "年-月-日 (YYYY-MM-DD)，例如 2020-01-10 代表 2020 年 1 月 10 日"
+
+msgid "day-month-year (DD-MM-YYYY), for example 10-01-2020 as 10 January 2020"
+msgstr "日-月-年 (DD-MM-YYYY)，例如 10-01-2020 代表 2020 年 1 月 10 日"
+
+msgid "month-day-year (MM-DD-YYYY), for example 01-10-2020 as 10 January 2020"
+msgstr "月-日-年 (MM-DD-YYYY)，例如 01-10-2020 代表 2020 年 1 月 10 日"
+
+msgid "Time was interpreted in %s."
+msgstr "「時間」係依 %s 解讀。"
+
+msgid "Dates in Time were interpreted using these date orders: %s."
+msgstr "「時間」中的日期係依下列日期順序解讀：%s。"
+
+msgid "Date interpretation"
+msgstr "日期解讀"
+
+msgid "Repeated time values"
+msgstr "重複的時間值"
+
+msgid ""
+"Time contains repeated values. Spreadsheet row order is retained within tied "
+"values. Tied observations are analysed as successive steps in that order."
+msgstr ""
+"「時間」含有重複值。同值範圍內保留試算表的列順序。同值的觀察值會依該順序作為"
+"相鄰步驟進行分析。"
+
+msgid "Time ordering"
+msgstr "時間排序"
+
+msgid "Observations were sorted by Time for this analysis."
+msgstr "此分析已依「時間」排序觀察值。"
+
+msgid "The selected filter contains no observations. Adjust the filter limits."
+msgstr "所選篩選範圍不含任何觀察值。請調整篩選界限。"
+
+msgid ""
+"Filtering by Time requires a usable numeric or date variable assigned to "
+"Time. Select an appropriate Time variable, choose Row number to filter "
+"spreadsheet rows, or disable filtering."
+msgstr ""
+"依「時間」篩選需在「時間」指派可用的數值或日期變數。請選取適當的「時間」變數"
+"、選擇列號以篩選試算表列，或停用篩選。"
+
+msgid ""
+"The selected Time variable contains dates. Choose Date to filter it, or "
+"assign a numeric variable to Time."
+msgstr ""
+"所選的「時間」變數含有日期。請選擇「日期」進行篩選，或將數值變數指派給「時間"
+"」。"
+
+msgid ""
+"Assign a date variable to Time, or choose Time index to filter the selected "
+"numeric variable."
+msgstr "請將日期變數指派給「時間」，或選擇「時間索引」以篩選所選的數值變數。"
+
+msgid ""
+"Enter Start in year-month-day order (YYYY-MM-DD), for example 2020-10-01 for "
+"1 October 2020. For a specific time, use YYYY-MM-DD HH:MM:SS."
+msgstr ""
+"請以年-月-日順序 (YYYY-MM-DD) 輸入起始值，例如 2020-10-01 代表 2020 年 10 月 "
+"1 日。若要指定確切時間，請使用 YYYY-MM-DD HH:MM:SS。"
+
+msgid ""
+"Enter End in year-month-day order (YYYY-MM-DD), for example 2020-10-01 for 1 "
+"October 2020. For a specific time, use YYYY-MM-DD HH:MM:SS."
+msgstr ""
+"請以年-月-日順序 (YYYY-MM-DD) 輸入結束值，例如 2020-10-01 代表 2020 年 10 月 "
+"1 日。若要指定確切時間，請使用 YYYY-MM-DD HH:MM:SS。"
+
+msgid "Filter limits must be valid, finite values."
+msgstr "篩選界限必須是有效且有限的數值。"
+
+msgid ""
+"No observations have Time values between %1$s and %2$s. The selected Time "
+"variable ranges from %3$s to %4$s. Adjust the limits, or choose Row number "
+"to filter spreadsheet rows."
+msgstr ""
+"沒有觀察值的「時間」介於 %1$s 與 %2$s 之間。所選的「時間」變數範圍為 %3$s 至 "
+"%4$s 。請調整界限，或選擇列號以篩選試算表列。"
+
+msgid ""
+"No observations have dates within the selected range. The selected Time "
+"variable ranges from %1$s to %2$s (UTC). Adjust the date limits, or choose "
+"Row number to filter spreadsheet rows."
+msgstr ""
+"沒有觀察值的日期落在所選範圍內。所選的「時間」變數範圍為 %1$s 至 %2$s (UTC)。"
+"請調整日期界限，或選擇列號以篩選試算表列。"
+
+msgid "Warning: Filtering"
+msgstr "警告：篩選中"
+
+msgid ""
+"Warning: The selected spreadsheet rows skip observations within Time order. "
+"The selected observations are analysed as successive steps. Use a Time or "
+"date filter to select a continuous block in Time order."
+msgstr ""
+"警告：所選的試算表列在「時間」順序中略過了部分觀察值。所選觀察值會作為相鄰步"
+"驟進行分析。請使用「時間」或日期篩選，以依「時間」順序選取連續區塊。"
+
+msgid ""
+"The series contains infinite values. Resolve these values before calculating "
+"this output."
+msgstr "數列含有無限值。請先處理這些值，再計算此輸出。"
+
+msgid "The selected series contains no observed values."
+msgstr "所選數列不含任何觀察值。"
+
+msgid ""
+"The selected observations contain fewer than two values. Select a range with "
+"more observed values."
+msgstr "所選觀察值少於兩個。請選取含有更多觀察值的範圍。"
+
+msgid ""
+"The selected observations contain no variation. This calculation requires "
+"varying observations."
+msgstr "所選觀察值沒有變異。此計算需要數值有變化的觀察值。"
+
+msgid ""
+"Missing observations were omitted for this calculation (%1$s of %2$s "
+"observations retained), so the remaining observations are treated as "
+"consecutive time steps and any internal gaps are ignored."
+msgstr ""
+"此計算已略過缺失的觀察值 (保留 %2$s 個觀察值中的 %1$s 個)，因此剩餘觀察值會視"
+"為連續的時間步驟，並忽略任何內部間隔。"
+
+msgid ""
+"This calculation uses %1$s of %2$s observation steps: steps %3$s to %4$s in "
+"analysis order. The data and saved values are unchanged."
+msgstr ""
+"此計算使用 %2$s 個觀察步驟中的 %1$s 個：分析順序中的第 %3$s 至第 %4$s 個步驟"
+"。資料與已儲存的值維持不變。"
+
+msgid "%2$s has more than %1$s distinct values and is omitted."
+msgid_plural ""
+"The following variables have more than %1$s distinct values and are omitted: "
+"%2$s."
+msgstr[0] "下列變數包含 %1$s 個以上的不同數值，故略過: %2$s。"
+
+msgid "The decimal point is %s digit to the right of the |"
+msgid_plural "The decimal point is %s digits to the right of the |"
+msgstr[0] "小數點位數為 | 右邊 %s 位數"
+
+msgid "The decimal point is %s digit to the left of the |"
+msgid_plural "The decimal point is %s digits to the left of the |"
+msgstr[0] "小數點位數為 | 左邊 %s 位數"
+
+#~ msgid "Theoretical Quantiles"
+#~ msgstr "理論分位值"
+
+#~ msgid "Sample Quantiles"
+#~ msgstr "樣本分位数"
+
+#~ msgid "Density Plots"
+#~ msgstr "密度圖"
+
+#~ msgid "The mode is computed assuming that variables are discrete."
+#~ msgstr "計算眾數時假設變數為間斷型。"
+
+#~ msgid "The mode is computed assuming that variables are discreet."
+#~ msgstr "計算眾數時假設變數為間斷型。"
+
+#~ msgid "Not all values are available for <i>Nominal Text</i> variables"
+#~ msgstr "<i>Nominal Text</i> 變項有些數值次數為零"
+
+#~ msgid "More than one mode exists, only the first is reported"
+#~ msgstr "有多個眾數值，僅報告第一個眾數值"
+
+#~ msgid ""
+#~ "Infimum (minimum) of an empty set is %s, supremum (maximum) of an empty "
+#~ "set is %s."
+#~ msgstr "空集合的最小下界為 %s, 最大上界為 %s."

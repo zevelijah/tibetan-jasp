@@ -1,0 +1,836 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: 2026-11-07 03:18\n"
+"PO-Revision-Date: 2026-11-09 02:10+0000\n"
+"Last-Translator: ecadrian <ecadrian@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Galician <https://hosted.weblate.org/projects/jasp/"
+"jaspdescriptives-r/gl/>\n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.11.2.dev0\n"
+"X-Virgin-Header: remove this line if you change anything in the header.\n"
+"X-Language: gl_ES\n"
+"X-Source-Language: C\n"
+
+msgid "Time Series Plot"
+msgstr "Gráfica de Serie temporal"
+
+msgid "Lag Plot"
+msgstr "Gráfica de retardos"
+
+msgid ""
+"The specified lag, %1$s, is too large given the %2$s observations in the "
+"data. Please choose a smaller lag."
+msgstr ""
+"O retardo especificado, %1$s, é grande de máis dadas as %2$s observacións "
+"nos datos. Por favor, elixe un retardo máis pequeno."
+
+msgid "Autocorrelation Function"
+msgstr "Función de Autocorrelación"
+
+msgid "Partial Autocorrelation Function"
+msgstr "Función de Autocorrelación Parcial"
+
+msgid "Descriptive Statistics"
+msgstr "Estatísticos Descritivos"
+
+msgid "Valid"
+msgstr "Válido"
+
+msgid "Missing"
+msgstr "Ausente"
+
+msgid "Mean"
+msgstr "Media"
+
+msgid "Std. Deviation"
+msgstr "Desvío padrón"
+
+msgid "Variance"
+msgstr "Varianza"
+
+msgid "Range"
+msgstr "Rango"
+
+msgid "Minimum"
+msgstr "Mínimo"
+
+msgid "Maximum"
+msgstr "Máximo"
+
+msgid "Start"
+msgstr "Inicio"
+
+msgid "End"
+msgstr "Fin"
+
+msgid "Lag 1 Autocorrelation"
+msgstr "Autocorrelación de nivel 1"
+
+msgid "The time series data should be equally-spaced."
+msgstr "Os datos de series temporais deben estar equidistantes."
+
+msgid "The time variable should have unique values only."
+msgstr "A variable de tempo debe ter só valores que non se repitan."
+
+msgid ""
+"The 'Time' variable has a date-like format, please filter by date instead."
+msgstr ""
+"A variable 'Tempo' ten un formato que se asemella ao de datas; por favor, "
+"mellor filtre por data."
+
+msgid ""
+"The 'Time' variable is not in a date-like format (e.g., yyyy-mm-dd "
+"hh:mm:ss). Try to filter by time index instead."
+msgstr ""
+"A variable 'Tempo' non ten un formato que se asemelle ao de datas (p.e. aaaa-"
+"mm-dd hh:mm:ss). Mellor trata de filtrar mediante un índice temporal."
+
+msgid "'Start' must be in a date-like format (e.g., yyyy-mm-dd hh:mm:ss)."
+msgstr ""
+"'Inicio' debe estar nun formato semellante ao de datas (p.e. aaaa-mm-dd "
+"hh:mm:ss)."
+
+msgid "The 'Start' value of the filter should be before last observation."
+msgstr "O valor de 'Inicio' do filtro debe ser anterior á última observación."
+
+msgid "'End' must be in a date-like format (e.g., yyyy-mm-dd hh:mm:ss)."
+msgstr ""
+"'Fin' debe estar nun formato semellante ao de datas (p.e. aaaa-mm-dd "
+"hh:mm:ss)."
+
+msgid ""
+"The 'End' value of the filter should be larger/later than the 'Start' value."
+msgstr ""
+"O valor de 'Fin' do filtro debe ser maior/posterior ao valor de 'Inicio'."
+
+msgid ""
+"Autocorrelation could not be calculated for the selected observations. "
+"Select a longer complete range with varying values."
+msgstr ""
+"Non se pode calcular a autocorrelación para as observacións seleccionadas. "
+"Elixe un rango completo máis longo con valores que varíen."
+
+msgid "Lag"
+msgstr "Retardo"
+
+msgid "Association %s"
+msgstr "Asociación %s"
+
+msgid "Frequency Tables"
+msgstr "Táboas de frecuencias"
+
+msgid "Correlation plots"
+msgstr "Gráficas de correlación"
+
+msgid "Correlation plot"
+msgstr "Gráfica de correlación"
+
+msgid "Distribution Plots"
+msgstr "Gráficas de distribucións"
+
+msgid "Boxplots"
+msgstr "Diagramas de caixa"
+
+msgid "Q-Q Plots"
+msgstr "Gráficas Q-Q"
+
+msgid "Q-Q Plot"
+msgstr "Gráfica Q-Q"
+
+msgid "Plotting is not possible: Variable only contains NA!"
+msgstr "Non é posible facer a gráfica: a variable só contén NA!"
+
+msgid "Pie charts"
+msgstr "Gráficas circulares"
+
+msgid "Stem and Leaf"
+msgstr "Talo e Folla"
+
+msgid "Scatter Plots"
+msgstr "Gráficas de dispersión"
+
+msgid "Interval plots"
+msgstr "Gráficas de intervalo"
+
+msgid "Dot Plots"
+msgstr "Gráficas de puntos"
+
+msgid "Heatmaps"
+msgstr "Mapas de calor"
+
+msgid "Pareto Plots"
+msgstr "Gráficas de Pareto"
+
+msgid "Frequency Plots"
+msgstr "Gráficas de frecuencias"
+
+msgid "Likert Plots"
+msgstr "Gráficas de Likert"
+
+msgid ""
+"Excluded %1$i rows from the analysis that correspond to the missing values "
+"of the split-by variable %2$s"
+msgstr ""
+"Excluíronse %1$i filas da análise, que se corresponden cos valores ausentes "
+"da variable %2$s de división"
+
+msgid "%s%% Confidence Interval Mean"
+msgstr "Media de Intervalos co %s%% de Confianza"
+
+msgid "%s%% Confidence Interval Std. Dev."
+msgstr "Desv. Pad. de Intervalos con %s%% de Confianza"
+
+msgid "%s%% Confidence Interval Variance"
+msgstr "Varianza de Intervalos con %s%% de Confianza"
+
+msgid "Upper"
+msgstr "Superior"
+
+msgid "Lower"
+msgstr "Inferior"
+
+msgid "%s%% CI A. Mean Upper"
+msgstr "Superior da Media A. dos IC co %s%%"
+
+msgid "%s%% CI A. Mean Lower"
+msgstr "Inferior da Media A. dos IC co %s%%"
+
+msgid "%s%% CI Std. Dev. Upper"
+msgstr "Superior do Desv. Pad. dos IC co %s%%"
+
+msgid "%s%% CI Std. Dev. Lower"
+msgstr "Inferior do Desv. Pad. dos IC co %s%%"
+
+msgid "%s%% CI Variance Upper"
+msgstr "Superior de Varianza dos IC co %s%%"
+
+msgid "%s%% CI Variance Lower"
+msgstr "Inferior de Varianza dos IC co %s%%"
+
+msgid "Mode"
+msgstr "Moda"
+
+msgid "Median"
+msgstr "Mediana"
+
+msgid "Mean (arithmetic)"
+msgstr "Media (aritmética)"
+
+msgid "Std. Error of A. Mean"
+msgstr "Erro Padrón da Media A."
+
+msgid "Mean (geometric)"
+msgstr "Media (xeométrica)"
+
+msgid "Mean (harmonic)"
+msgstr "Media (harmónica)"
+
+msgid "Coefficient of variation"
+msgstr "Coeficiente de variación"
+
+msgid "MAD"
+msgstr "DAM (MAD)"
+
+msgid "MAD robust"
+msgstr "DAM (MAD) robusta"
+
+msgid "IQR"
+msgstr "RIC(IQR)"
+
+msgid "Skewness"
+msgstr "Asimetría"
+
+msgid "Std. Error of Skewness"
+msgstr "Erro Padrón da Asimetría"
+
+msgid "Kurtosis"
+msgstr "Curtose"
+
+msgid "Std. Error of Kurtosis"
+msgstr "Erro Padrón da Curtose"
+
+msgid "Shapiro-Wilk"
+msgstr "Shapiro-Wilk"
+
+msgid "P-value of Shapiro-Wilk"
+msgstr "Valor P de Shapiro-Wilk"
+
+msgid "25th percentile"
+msgstr "Primeiro cuartil"
+
+msgid "50th percentile"
+msgstr "Segundo cuartil (mediana)"
+
+msgid "75th percentile"
+msgstr "Terceiro cuartil"
+
+msgid "%gth percentile"
+msgstr "Percentil do %g por cento"
+
+msgid "Error in Percentiles, all values should >=0 and <=100"
+msgstr "Fallo nos Percentiles: tódolos valores deben ser >=0 e <=100"
+
+msgid "Sum"
+msgstr "Suma"
+
+msgid "All values are identical"
+msgstr "Todos os valores son idénticos"
+
+msgid ""
+"Infimum (minimum) of an empty set is %1$s, supremum (maximum) of an empty "
+"set is %2$s."
+msgstr ""
+"O máis pequeno (mínimo) dun conxunto vacío é %1$s; o máis grande (máximo) "
+"dun conxunto vacío é %2$s."
+
+msgid ""
+"More than one mode exists. For nominal and ordinal data, the first mode is "
+"reported. For continuous data, the mode with the highest density estimate is "
+"reported but multiple modes may exist. We recommend visualizing the data to "
+"check for multimodality."
+msgstr ""
+"Existe máis dunha moda. Para datos nominais e ordinais, infórmase da "
+"primeira moda. Para datos continuos, infórmase da moda coa estimación da "
+"densidade máis alta, pero poden existir varias modas. Aconsellamos "
+"visualizar os datos para verificar a multimodalidade."
+
+msgid ""
+"Geometric and harmonic means are defined only for strictly positive "
+"variables, but the data contain some non-positive values."
+msgstr ""
+"As Medias Xeométrica e Harmónica defínense só para variables estritamente "
+"positivas; mais os datos conteñen algúns valores non positivos."
+
+msgid ""
+"For ordinal variables, quantile type 3 was used because the selected type is "
+"not supported."
+msgstr ""
+"Para variables ordinais, utilizouse o tipo 3 de cuantil porque o tipo "
+"seleccionado non se admite."
+
+msgid "Total"
+msgstr "Total"
+
+msgid "All variables have more than %1$s distinct values"
+msgstr "Todas as variables teñen máis de %1$s valores distintos"
+
+msgid "Frequencies"
+msgstr "Frecuencias"
+
+msgid "Frequencies for %s"
+msgstr "Frecuencias para %s"
+
+msgid "Frequency"
+msgstr "Frecuencia"
+
+msgid "Percent"
+msgstr "Porcentaxe"
+
+msgid "Valid Percent"
+msgstr "Porcentaxe Válida"
+
+msgid "Cumulative Percent"
+msgstr "Porcentaxe acumulada"
+
+msgid "Plotting not possible: %s"
+msgstr "Non é posible facer a gráfica: %s"
+
+msgid "Plotting is not possible: No plot type selected!"
+msgstr "Non é posible facer a gráfica: Non se elixiu o tipo de gráfica!"
+
+msgid "Counts"
+msgstr "Recontos"
+
+msgid "Density"
+msgstr "Densidade"
+
+msgid "No non-missing values!"
+msgstr "Non hai valores non ausentes!"
+
+msgid ""
+"Association cannot be computed due to missing values. Try a different 'Use' "
+"setting."
+msgstr ""
+"A asociación non se pode calcular debido a valores ausentes. Intenta unha "
+"configuración distinta de 'Usar'."
+
+msgid ""
+"Some associations cannot be computed due to missing values. Try a different "
+"'Use' setting."
+msgstr ""
+"Algunhas asociacións non se poden calcular debido a valores ausentes. "
+"Intenta unha configuración distinta de 'Usar'."
+
+msgid ""
+"Plotting not possible: Variable '%s' has fewer than 2 valid (non-missing) "
+"observations."
+msgstr ""
+"Non puido facerse o diagrama: A variable '%s' ten menos de 2 observacións "
+"válidas (non ausentes)."
+
+msgid "Stem"
+msgstr "Talo"
+
+msgid "Leaf"
+msgstr "Folla"
+
+msgid ""
+"A stem and leaf table could not be made because there are fewer than 2 non-"
+"missing observations"
+msgstr ""
+"Non puido facerse un diagrama de talo e folla porque hai menos de 2 "
+"observacións non ausentes"
+
+msgid "The decimal point is at the |"
+msgstr "O punto decimal está no |"
+
+msgid ""
+"There must be a unique value per combination of levels of horizontal and "
+"vertical axis!"
+msgstr ""
+"Debe haber un único valor por cada combinación dos niveis do eixe horizontal "
+"cos do vertical!"
+
+msgid "All categorical variables must have the same number of levels!"
+msgstr "Tódalas variables con categorías deben ter o mesmo número de niveis!"
+
+msgid "Items must have 2 or more levels!"
+msgstr "Os elementos deben ter 2 ou máis niveis!"
+
+msgid ""
+"The variable used for counts must be different from the variable used for "
+"categories."
+msgstr ""
+"A variable utilizada para recontos debe ser diferente da variable utilizada "
+"para categorías."
+
+msgid "Percentage (%%)"
+msgstr "Porcentaxe (%%)"
+
+msgid "Levels within variable require at least two or more data points!"
+msgstr ""
+"Os niveis nunha variable requiren dous ou máis puntos de datos, cando menos!"
+
+msgid ""
+"Please assign a variable to every RM factor (defined in Repeated Measures "
+"Factors) within Repeated Measures Cells."
+msgstr ""
+"Por favor, asigna unha variable a cada factor MR (definido en Factores de "
+"Medidas Repetidas) dentro das Celas de Medidas Repetidas."
+
+msgid "Plots"
+msgstr "Gráficas"
+
+msgid "Available Plot IDs"
+msgstr "IDs das gráficas dispoñibles"
+
+msgid "Plot Grid"
+msgstr "Grella da gráfica"
+
+msgid "Raincloud Plots"
+msgstr "Gráficas de nube chovendo"
+
+msgid "Not shown are %s observations due to missing data."
+msgstr "Hai %s observacións que non se amosan debido a datos ausentes."
+
+msgid "Interval around mean is custom."
+msgstr "O intervalo arredor da media é personalizado."
+
+msgid ""
+"<span style = 'color: darkorange'>Error with custom interval: Specified "
+"number of clouds does not match clouds in plot.</span>"
+msgstr ""
+"<span style = 'color: darkorange'>Fallo no intervalo personalizado: O número "
+"indicado de nubes non coincide coas nubes da gráfica.</span>"
+
+msgid "Interval around mean represents ± 1 standard error"
+msgstr "O intervalo arredor da media representa ± 1 erro padrón."
+
+msgid "Interval around mean represents ± 1 standard deviation"
+msgstr "O intervalo arredor da media representa ± 1 desvío padrón."
+
+msgid "Interval around mean represents %d%% confidence interval."
+msgstr "O intervalo arredor da media representa o %d%% de confianza."
+
+msgid "Points are slightly jittered from their true values."
+msgstr "Os puntos oscilan lixeiramente respecto dos seus valores verdadeiros."
+
+msgid ""
+"<span style = 'color: darkorange'> Warning! Some data is not "
+"shown<br>because it lies outside of the interval set by the custom axis "
+"limits.</span>"
+msgstr ""
+"<span style = 'color: darkorange'> Aviso! Algúns datos non se "
+"amosan<br>porque caen fóra do intervalo marcado polos límites personalizados "
+"dos eixes.</span>"
+
+msgid ""
+"<span style = 'color: darkorange'> Error with custom orientation: Specified "
+"number of clouds does not match clouds in plot.<br>Reverted to default all "
+"'R'. Point nudge set to 0.</span>"
+msgstr ""
+"<span style = 'color: darkorange'> Fallo na orientación personalizada: O "
+"número indicado de nubes non coincide coas nubes da gráfica.<br>Volta de "
+"todo 'R' ao predeterminado. Empurrón aos puntos establecido en 0.</span>"
+
+msgid ""
+"<span style = 'color: darkorange'> Error with custom color: Specified number "
+"of clouds does not match clouds in plot.<br>Ignoring custom color input.</"
+"span>"
+msgstr ""
+"<span style = 'color: darkorange'> Fallo na cor personalizada: O número "
+"indicado de nubes non coincide coas nubes da gráfica.<br>Ignorando a entrada "
+"personalizada de cor.</span>"
+
+msgid "Statistics"
+msgstr "Estatísticos"
+
+msgid "Primary Factor"
+msgstr "Factor primario"
+
+msgid "Secondary Factor"
+msgstr "Factor secundario"
+
+msgid "<i>N</i>"
+msgstr "<i>N</i>"
+
+msgid "Lower Whisker"
+msgstr "Bigote inferior"
+
+msgid "25th Percentile"
+msgstr "Primeiro cuartil"
+
+msgid "75th Percentile"
+msgstr "Terceiro cuartil"
+
+msgid "Upper Whisker"
+msgstr "Bigote superior"
+
+msgid "%s%% CI for Mean Difference"
+msgstr "IC do %s%% para a Diferenza de Medias"
+
+msgid "Standard Error"
+msgstr "Erro Padrón"
+
+msgid "Standard Deviation"
+msgstr "Desvío padrón"
+
+msgid "<i>N</i><sub>Total</sub> = %s."
+msgstr "<i>N</i><sub>Total</sub> = %s."
+
+msgid "This excludes %s observations due to missing data."
+msgstr "Isto exclúe %s observacións debido a datos ausentes."
+
+msgid "<br>Interval around mean is custom."
+msgstr "<br>O intervalo arredor da media é personalizado."
+
+msgid "<br>Interval around mean represents %d%% confidence interval."
+msgstr "<br>O intervalo arredor da media representa o %d%% de confianza."
+
+msgid ""
+"Warning: Time could represent decimal numbers or year.month dates, giving "
+"conflicting orders or ties. Time was ignored, and the analysis used "
+"spreadsheet row order. Use a numeric (Scale) variable for decimal indices, "
+"or dates in year-month-day order (YYYY-MM-DD). Leave Time empty to use "
+"spreadsheet row order."
+msgstr ""
+"Advertencia: 'Tempo' podería representar datas con números decimais ou "
+"ano.mes, indicando ordes ou empates contradictorios. 'Tempo' ignorouse, e a "
+"análise utilizou a orde de filas das follas de cálculo. Utiliza unha "
+"variable numérica (Escala) para índices decimais, ou datas na orde ano-mes-"
+"día (AAAA-MM-DD). Deixa 'Tempo' baleiro para utilizar a orde de filas das "
+"follas de cálculo."
+
+msgid ""
+"Warning: Time contains missing or non-finite values. Time was ignored, and "
+"the analysis used spreadsheet row order. Select a complete numeric variable "
+"or one containing complete, unambiguous dates, or leave Time empty to use "
+"spreadsheet row order."
+msgstr ""
+"Advertencia: 'Tempo' contén valores ausentes ou non finitos. 'Tempo' "
+"ignorouse, e a análise utilizou a orde de filas das follas de cálculo. "
+"Selecciona unha variable toda numérica ou unha que teña datas todas "
+"inequívocas; ou deixa 'Tempo' baleiro para utilizar a orde de filas das "
+"follas de cálculo."
+
+msgid ""
+"Warning: Time contains inconsistent day/month ordering. Time was ignored, "
+"and the analysis used spreadsheet row order. Use dates in year-month-day "
+"order (YYYY-MM-DD), for example 2020-10-01 for 1 October 2020, or leave Time "
+"empty to use spreadsheet row order."
+msgstr ""
+"Advertencia: 'Tempo' contén unha ordenación inconsistente día/mes. 'Tempo' "
+"ignorouse, e a análise utilizou a orde de filas das follas de cálculo. "
+"Utiliza datas na orde ano-mes-día (AAAA-MM-DD), por exemplo 2020-10-01 para "
+"o 1 de outubro de 2020; ou deixa 'Tempo' baleiro para utilizar a orde de "
+"filas das follas de cálculo."
+
+msgid ""
+"Warning: The date format in Time is ambiguous. Time was ignored, and the "
+"analysis used spreadsheet row order. Use dates in year-month-day order (YYYY-"
+"MM-DD), for example 2020-10-01 for 1 October 2020, or leave Time empty to "
+"use spreadsheet row order."
+msgstr ""
+"Advertencia: O formato temporal de 'Tempo' é ambiguo. 'Tempo' ignorouse, e a "
+"análise utilizou a orde de filas das follas de cálculo. Utiliza datas na "
+"orde ano-mes-día (AAAA-MM-DD), por exemplo 2020-10-01 para o 1 de outubro de "
+"2020; ou deixa 'Tempo' baleiro para utilizar a orde de filas das follas de "
+"cálculo."
+
+msgid ""
+"Warning: The selected Time variable contains values that cannot be "
+"interpreted as numbers or dates. Time was ignored, and the analysis used "
+"spreadsheet row order. Select a numeric variable or one containing "
+"unambiguous dates, or leave Time empty to use spreadsheet row order."
+msgstr ""
+"Advertencia: A variable seleccionada 'Tempo' contén valores que non poden "
+"interpretarse como números ou datas. 'Tempo' ignorouse, e a análise utilizou "
+"a orde de filas das follas de cálculo. Selecciona unha variable numérica ou "
+"unha que conteña datas inequívocas; ou deixa 'Tempo' baleiro para utilizar a "
+"orde de filas das follas de cálculo."
+
+msgid "Affected spreadsheet rows (first few): %s."
+msgstr "Filas afectadas da folla de cálculo (as primeiras): %s."
+
+msgid "Warning: Time ignored"
+msgstr "Advertencia: Tempo ignorado"
+
+msgid "year-month-day (YYYY-MM-DD), for example 2020-01-10 as 10 January 2020"
+msgstr ""
+"ano-mes-día (AAAA-MM-DD), por exemplo 2020-01-10 para o 10 de xaneiro de 2020"
+
+msgid "day-month-year (DD-MM-YYYY), for example 10-01-2020 as 10 January 2020"
+msgstr ""
+"día-mes-ano (DD-MM-AAAA), por exemplo 10-01-2020 para o 10 de xaneiro de 2020"
+
+msgid "month-day-year (MM-DD-YYYY), for example 01-10-2020 as 10 January 2020"
+msgstr ""
+"mes-día-ano (MM-DD-AAAA), por exemplo 01-10-2020 para o 10 de xaneiro de 2020"
+
+msgid "Time was interpreted in %s."
+msgstr "Tempo interpretouse en %s."
+
+msgid "Dates in Time were interpreted using these date orders: %s."
+msgstr ""
+"As datas en 'Tempo' interpretáronse utilizando estas ordes de datas: %s."
+
+msgid "Date interpretation"
+msgstr "Interpretación de datas"
+
+msgid "Repeated time values"
+msgstr "Valores repetidos de tempo"
+
+msgid ""
+"Time contains repeated values. Spreadsheet row order is retained within tied "
+"values. Tied observations are analysed as successive steps in that order."
+msgstr ""
+"Tempo contén valores repetidos. A orde de filas das follas de cálculo "
+"mantense cos valores vencellados. As observacións vencelladas analízanse "
+"como etapas sucesivas nesa orde."
+
+msgid "Time ordering"
+msgstr "Ordenación de Tempo"
+
+msgid "Observations were sorted by Time for this analysis."
+msgstr "As observacións ordeáronse segundo 'Tempo' para esta análise."
+
+msgid "The selected filter contains no observations. Adjust the filter limits."
+msgstr ""
+"O filtro seleccionado non contén ningunha observaión. Axusta os límites do "
+"filtro."
+
+msgid ""
+"Filtering by Time requires a usable numeric or date variable assigned to "
+"Time. Select an appropriate Time variable, choose Row number to filter "
+"spreadsheet rows, or disable filtering."
+msgstr ""
+"Filtrar por 'Tempo' require unha variable utilizable, numérica ou de datas, "
+"asignada a 'Tempo'. Selecciona unha variable 'Tempo' axeitada, elixe o "
+"número de Fila para filtrar as filas das follas de cálculo, ou inhabilita o "
+"filtrado."
+
+msgid ""
+"The selected Time variable contains dates. Choose Date to filter it, or "
+"assign a numeric variable to Time."
+msgstr ""
+"A variable 'Tempo' seleccionada contén datas. Elixe Data para filtralos, ou "
+"asigna unha variable numérica a 'Tempo'."
+
+msgid ""
+"Assign a date variable to Time, or choose Time index to filter the selected "
+"numeric variable."
+msgstr ""
+"Asignar unha variable de datas a 'Tempo', ou elixir un índice de Tempo para "
+"filtrar a variable numérica seleccionada."
+
+msgid ""
+"Enter Start in year-month-day order (YYYY-MM-DD), for example 2020-10-01 for "
+"1 October 2020. For a specific time, use YYYY-MM-DD HH:MM:SS."
+msgstr ""
+"Introducir Inicio na orde ano-mes-día (AAAA-MM-DD), por exemplo 2020-10-01 "
+"para o 1 de outubro de 2020. Para un momento concreto, utiliza AAAA-MM-DD "
+"HH:MM:SS."
+
+msgid ""
+"Enter End in year-month-day order (YYYY-MM-DD), for example 2020-10-01 for 1 "
+"October 2020. For a specific time, use YYYY-MM-DD HH:MM:SS."
+msgstr ""
+"Introducir Fin na orde ano-mes-día (AAAA-MM-DD), por exemplo 2020-10-01 para "
+"o 1 de outubro de 2020. Para un momento concreto, utiliza AAAA-MM-DD "
+"HH:MM:SS."
+
+msgid "Filter limits must be valid, finite values."
+msgstr "Os límites do filtro deben ser válidos (valores finitos)."
+
+msgid ""
+"No observations have Time values between %1$s and %2$s. The selected Time "
+"variable ranges from %3$s to %4$s. Adjust the limits, or choose Row number "
+"to filter spreadsheet rows."
+msgstr ""
+"Ningunha observación ten valores de 'Tempo' entre %1$s e %2$s. A variable "
+"'Tempo' seleccionada abrangue desde %3$s a %4$s. Axusta os límites, ou elixe "
+"o número de Fila para filtrar filas das follas de cálculo."
+
+msgid ""
+"No observations have dates within the selected range. The selected Time "
+"variable ranges from %1$s to %2$s (UTC). Adjust the date limits, or choose "
+"Row number to filter spreadsheet rows."
+msgstr ""
+"Ningunha observación ten a data dentro do rango seleccionado. A variable "
+"seleccionada 'Tempo' abrangue desde %1$s ata %2$s (UTC). Axusta os límites "
+"das datas, ou escolle un número de Fila para filtrar as filas das follas de "
+"cálculo."
+
+msgid "Warning: Filtering"
+msgstr "Advertencia: Filtrando"
+
+msgid ""
+"Warning: The selected spreadsheet rows skip observations within Time order. "
+"The selected observations are analysed as successive steps. Use a Time or "
+"date filter to select a continuous block in Time order."
+msgstr ""
+"Advertencia: As filas seleccionadas das follas de cálculo omiten "
+"observacións dentro da orde de 'Tempo'. As observacións seleccionadas "
+"analízanse como etapas sucesivas. Utiliza un filtro de 'Tempo' ou de datas "
+"para seleccionar un bloque continuo na orde de 'Tempo'."
+
+msgid ""
+"The series contains infinite values. Resolve these values before calculating "
+"this output."
+msgstr ""
+"A serie contén valores infinitos. Arranxa eses valores antes de calcular "
+"este resultado."
+
+msgid "The selected series contains no observed values."
+msgstr "A serie seleccionada non contén valores observados."
+
+msgid ""
+"The selected observations contain fewer than two values. Select a range with "
+"more observed values."
+msgstr ""
+"As observacións seleccionadas conteñen menos de dous valores. Selecciona un "
+"rango con máis valores observados."
+
+msgid ""
+"The selected observations contain no variation. This calculation requires "
+"varying observations."
+msgstr ""
+"As observacións seleccionadas non teñen ningunha variación. Este cálculo "
+"require observacións que varíen."
+
+msgid ""
+"Missing observations were omitted for this calculation (%1$s of %2$s "
+"observations retained), so the remaining observations are treated as "
+"consecutive time steps and any internal gaps are ignored."
+msgstr ""
+"Para este cálculo omitíronse observacións ausentes (mantivéronse %1$s "
+"observacións de %2$s), polo que as observacións que quedan trátanse como "
+"etapas temporais consecutivas e se ignora calquera baleiro interno."
+
+msgid ""
+"This calculation uses %1$s of %2$s observation steps: steps %3$s to %4$s in "
+"analysis order. The data and saved values are unchanged."
+msgstr ""
+"Este cálculo utiliza %1$s de %2$s etapas de observacións: etapas %3$s a %4$s "
+"na orde da análise. Os datos e os valores gardados non se trocan."
+
+msgid "%2$s has more than %1$s distinct values and is omitted."
+msgid_plural ""
+"The following variables have more than %1$s distinct values and are omitted: "
+"%2$s."
+msgstr[0] "%2$s ten máis de %1$s valores distintos, e suprímese."
+msgstr[1] ""
+"As seguintes variables teñen máis de %1$s valores distintos, e suprímense: "
+"%2$s."
+
+msgid "The decimal point is %s digit to the right of the |"
+msgid_plural "The decimal point is %s digits to the right of the |"
+msgstr[0] "O punto decimal está no díxito %s á dereita do |"
+msgstr[1] "O punto decimal está a %s díxitos á dereita do |"
+
+msgid "The decimal point is %s digit to the left of the |"
+msgid_plural "The decimal point is %s digits to the left of the |"
+msgstr[0] "O punto decimal está no díxito %s á esquerda do |"
+msgstr[1] "O punto decimal está %s díxitos á esquerda do |"
+
+#~ msgid "Theoretical Quantiles"
+#~ msgstr "Cuantiles Teóricos"
+
+#~ msgid "Sample Quantiles"
+#~ msgstr "Cuantiles da Mostra"
+
+#~ msgid ""
+#~ "The variable used for categories must not have duplicated values when a "
+#~ "count variable is specified."
+#~ msgstr ""
+#~ "A variable utilizada para categorías non debe ter valores duplicados "
+#~ "cando se especifica unha variable de recontos."
+
+#~ msgid "Density Plots"
+#~ msgstr "Gráficas de Densidade"
+
+#~ msgid "The mode is computed assuming that variables are discrete."
+#~ msgstr "A moda calcúlase asumindo que as variables son discretas."
+
+#~ msgid "The mode is computed assuming that variables are discreet."
+#~ msgstr "A moda calcúlase asumindo que as variables son discretas."
+
+#~ msgid "Not all values are available for <i>Nominal Text</i> variables"
+#~ msgstr ""
+#~ "Non están dispoñibles todos os valores para as variables <i>Nominal Text</"
+#~ "i>"
+
+#~ msgid ""
+#~ "Interval around mean represents %d%% confidence interval;<br>confidence "
+#~ "intervals were computed independently for each group."
+#~ msgstr ""
+#~ "O intervalo arredor da media representa o intervalo de confianza do %d%%;"
+#~ "<br>os intervalos de confianza calculáronse independentemente para cada "
+#~ "grupo."
+
+#~ msgid "Lower Interval Limit"
+#~ msgstr "Límite inferior do intervalo"
+
+#~ msgid "Upper Interval Limit"
+#~ msgstr "Límite superior do intervalo"
+
+#~ msgid ""
+#~ "<br>Interval around mean represents %d%% confidence interval;"
+#~ "<br>confidence intervals were computed independently for each group."
+#~ msgstr ""
+#~ "<br>O intervalo arredor da media representa o intervalo de confianza do "
+#~ "%d%%;<br>os intervalos de confianza calcúlanse independentemente para "
+#~ "cada grupo."
+
+#~ msgid "More than one mode exists, only the first is reported"
+#~ msgstr "Existe máis dunha moda; só se informa da primeira"

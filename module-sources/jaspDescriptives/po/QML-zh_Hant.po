@@ -1,0 +1,4810 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Language: zh_Hant\n"
+"X-Qt-Contexts: true\n"
+
+msgctxt "Description|"
+msgid "Descriptives"
+msgstr "描述性統計"
+
+msgctxt "Description|"
+msgid "Descriptive Statistics"
+msgstr "描述性統計"
+
+msgctxt "Description|"
+msgid "Explore the data with tables and plots"
+msgstr "以統計量或圖表描述資料的特性"
+
+msgctxt "Description|"
+msgid "Time Series Descriptives"
+msgstr "時間序列描述性統計"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid ""
+"Time Series Descriptives allows the user to obtain descriptive statistics "
+"and descriptive plots for univariate time-series."
+msgstr ""
+"時間序列描述性統計功能允許使用者為單變量時間序列獲取描述性統計數據和描述性圖"
+"表。"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Variable"
+msgstr "變量"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "A variable that is measured repeatedly over time."
+msgstr "一個隨時間重複測量的變量。"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Time"
+msgstr "時間"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Transpose descriptives table"
+msgstr "將描述性統計表「行列轉置」"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Filter by"
+msgstr "篩選條件"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Row number"
+msgstr "列序號"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Start"
+msgstr "開始"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "End"
+msgstr "結束"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Time index"
+msgstr "時間指標"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Date"
+msgstr "日期"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Plots"
+msgstr "圖"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Time series plot"
+msgstr "時間序列圖"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Plots the dependent variable (y-axis) over time (x-axis)."
+msgstr "將依變項（Y 軸）對時間（X 軸）繪圖。"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Points"
+msgstr "資料點"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Line"
+msgstr "線"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Both"
+msgstr "兩者"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Distribution"
+msgstr "分配"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Density"
+msgstr "密度"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Histogram"
+msgstr "直方圖"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "None"
+msgstr "不顯示統計圖"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Lag plot"
+msgstr "滯後圖"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid ""
+"Plots the dependent variable (y-axis) against a lagged version of itself (x-"
+"axis). The lag stands for the amount of observations in between the "
+"dependent variable and the lagged version of itself. The regression line is "
+"the autoregression at the specified lag."
+msgstr ""
+"將依變項（Y 軸）對其自身之落後版本（X 軸）繪圖。落後期數代表依變項與其落後版"
+"本之間相隔之觀察值個數。迴歸線即為指定落後期數下之自我迴歸線。"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Lag"
+msgstr "滯後"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Add regression line"
+msgstr "顯示(簡單)迴歸線"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Smooth"
+msgstr "平滑線"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Linear"
+msgstr "直線"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Confidence interval"
+msgstr "信賴區間"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Autocorrelation function"
+msgstr "自我相關函數"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Maximum lag"
+msgstr "最大落後期數"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Zero lag"
+msgstr "零期落後"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid ""
+"Plots the autocorrelation for a specified number of lags. The confidence "
+"interval may be given assuming either a white noise process, or assuming for "
+"a lag q a moving average process of order q - 1."
+msgstr ""
+"繪製指定滯後數之自相關函數。信賴區間可在假設為白噪聲過程，或對於某一滯後 q 假"
+"設為階數 q−1 之移動平均過程下給定。"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Based on white noise"
+msgstr "基於白噪音"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Based on moving average"
+msgstr "基於移動平均"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Partial autocorrelation function"
+msgstr "偏自我相關函數"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Plots the partial autocorrelation for a specified number of lags."
+msgstr "繪製指定落後期數之偏自我相關係數。"
+
+msgctxt "Description|"
+msgid "Flexplot"
+msgstr "彈性的繪圖工具"
+
+msgctxt "FlexplotForm|"
+msgid "Dependent Variable"
+msgstr "依變項"
+
+msgctxt "FlexplotForm|"
+msgid "Independent Variable(s)"
+msgstr "自變項"
+
+msgctxt "FlexplotForm|"
+msgid "Paneled Variable(s)"
+msgstr "分組變項"
+
+msgctxt "FlexplotForm|"
+msgid "Options"
+msgstr "選項"
+
+msgctxt "FlexplotForm|"
+msgid "Point transparency"
+msgstr "資料點透明度"
+
+msgctxt "FlexplotForm|"
+msgid "Jitter in X"
+msgstr "X軸抖動量"
+
+msgctxt "FlexplotForm|"
+msgid "Jitter in Y"
+msgstr "Y軸抖動量"
+
+msgctxt "FlexplotForm|"
+msgid "Plot confidence bands"
+msgstr "繪製信賴區間帶"
+
+msgctxt "FlexplotForm|"
+msgid "Loess"
+msgstr "局部加權迴歸平滑法"
+
+msgctxt "FlexplotForm|"
+msgid "Regression"
+msgstr "迴歸"
+
+msgctxt "FlexplotForm|"
+msgid "Quadratic"
+msgstr "二次項"
+
+msgctxt "FlexplotForm|"
+msgid "Cubic"
+msgstr "三次項"
+
+msgctxt "FlexplotForm|"
+msgid "None"
+msgstr "不顯示統計圖"
+
+msgctxt "FlexplotForm|"
+msgid "Fitted line (scatterplots)"
+msgstr "配適線（散佈圖）"
+
+msgctxt "FlexplotForm|"
+msgid "Quartiles"
+msgstr "四分位數"
+
+msgctxt "FlexplotForm|"
+msgid "Standard deviations"
+msgstr "標準差"
+
+msgctxt "FlexplotForm|"
+msgid "Intervals (categorical predictors)"
+msgstr "區間（類別預測變項）"
+
+msgctxt "FlexplotForm|"
+msgid "JASP"
+msgstr ""
+
+msgctxt "FlexplotForm|"
+msgid "Black and white"
+msgstr "黑白模式"
+
+msgctxt "FlexplotForm|"
+msgid "Minimal"
+msgstr "精簡模式"
+
+msgctxt "FlexplotForm|"
+msgid "Classic"
+msgstr "經典模式"
+
+msgctxt "FlexplotForm|"
+msgid "Dark"
+msgstr "暗色模式"
+
+msgctxt "FlexplotForm|"
+msgid "GGplot theme"
+msgstr "GGplot 主題"
+
+msgctxt "FlexplotForm|"
+msgid "GGplot Default"
+msgstr "GGplot 預設"
+
+msgctxt "FlexplotForm|"
+msgid "Nature"
+msgstr "自然風格"
+
+msgctxt "FlexplotForm|"
+msgid "AAAS"
+msgstr ""
+
+msgctxt "FlexplotForm|"
+msgid "Lancet"
+msgstr "刺胳針"
+
+msgctxt "FlexplotForm|"
+msgid "JCO"
+msgstr ""
+
+msgctxt "FlexplotForm|"
+msgid "Color Palette"
+msgstr "調色盤"
+
+msgctxt "FlexplotForm|"
+msgid "Convert to grayscale"
+msgstr "轉換為灰階"
+
+msgctxt "FlexplotForm|"
+msgid "Ghost lines"
+msgstr "淡色格線"
+
+msgctxt "FlexplotForm|"
+msgid "Plot Labels"
+msgstr "圖形標籤"
+
+msgctxt "FlexplotForm|"
+msgid "X Axis Label"
+msgstr "X 軸標籤"
+
+msgctxt "FlexplotForm|"
+msgid "Y Axis Label"
+msgstr "Y 軸標籤"
+
+msgctxt "FlexplotForm|"
+msgid "Legend Label"
+msgstr "圖例標籤"
+
+msgctxt "FlexplotForm|"
+msgid "Column Panel Label"
+msgstr "欄面板標籤"
+
+msgctxt "FlexplotForm|"
+msgid "Row Panel Label"
+msgstr "列面板標籤"
+
+msgctxt "Description|"
+msgid "Raincloud Plots"
+msgstr "繪製雨雲圖"
+
+msgctxt "FlexplotForm|"
+msgid ""
+"Flexplot allows the user to create graphical displays of data, using "
+"barcharts and histograms for univariate data, and various different types of "
+"scatterplots for bivariate and multivariate data."
+msgstr ""
+"Flexplot 讓使用者能夠以長條圖與直方圖呈現單變量資料，並以多種不同類型的散佈圖"
+"呈現雙變量與多變量資料，進而建立資料的圖形化展示。"
+
+msgctxt "FlexplotForm|"
+msgid "References"
+msgstr "參照"
+
+msgctxt "FlexplotForm|"
+msgid "Example"
+msgstr "範例"
+
+#, qt-format
+msgctxt "FlexplotForm|"
+msgid "For more details about flexplot in JASP, watch this %1videa%2"
+msgstr "有關 JASP 中 flexplot 之更多詳細資訊，請觀看此%1影片%2"
+
+msgctxt "FlexplotForm|"
+msgid "Input"
+msgstr "輸入"
+
+msgctxt "FlexplotForm|"
+msgid ""
+"The variable of interest. This is also called the outcome variable. If only "
+"an outcome variable is specified, Flexplot will produce a histogram for "
+"numeric data and a barchart for categorical data. If independent variable(s) "
+"and/or panelled variable(s) are specified, this variable will be displayed "
+"on the Y axis."
+msgstr ""
+"關注之變項，亦稱為結果變項。若僅指定結果變項，Flexplot 將對數值資料產生直方"
+"圖，對類別資料產生長條圖。若有指定自變項及／或分組變項，則此變項將顯示於 Y "
+"軸。"
+
+msgctxt "FlexplotForm|"
+msgid ""
+"The variable(s) for which we wish to visually assess relationships with the "
+"DV. The first variable chosen shows up on the X axis, either as a "
+"scatterplot (for numeric predictors) or as a beeswarm plot (for categorical "
+"variables). The second variable chosen will show up as different colors/"
+"lines/symbols. If the second varaible chosen is numeric, it will be binned "
+"first."
+msgstr ""
+"欲視覺化評估其與依變項關係之變項。所選之第一個變項將顯示於 X 軸，數值預測變項"
+"以散佈圖呈現，類別變項則以蜂群圖呈現。所選之第二個變項將以不同顏色、線條或符"
+"號呈現。若第二個變項為數值型，則會先進行分組。"
+
+msgctxt "FlexplotForm|"
+msgid ""
+"Variables specified in these boxes will be binned (if numeric) then "
+"displayed as different subplots. The first variable specified as a panelled "
+"variable will form the column plots, while the second will form the row "
+"plots."
+msgstr ""
+"於此方框中指定之變項，若為數值型則會先進行分組，再以不同子圖呈現。指定為分組"
+"變項之第一個變項將形成欄圖形，第二個變項則形成列圖形。"
+
+msgctxt "FlexplotForm|"
+msgid "Point controls"
+msgstr "資料點控制項"
+
+msgctxt "FlexplotForm|"
+msgid "The degree of transparency of the dots in the graphics"
+msgstr "圖形中資料點之透明度程度"
+
+msgctxt "FlexplotForm|"
+msgid ""
+"The maximal amount of \"jittering\" used on the X axis to remove overlap "
+"between datapoints. The maximal amount of jittering is proportional to the "
+"density of the data. In other words, the maximum jittering will occur at the "
+"mode of the dataset, and little to no jittering will occur in locations "
+"where there is no overlap."
+msgstr ""
+"用於 X 軸上以減少資料點重疊之最大「抖動」量。最大抖動量與資料密度成比例。換言"
+"之，最大抖動將發生於資料之眾數處，而在無重疊之區域則幾乎不進行抖動。"
+
+msgctxt "FlexplotForm|"
+msgid ""
+"The maximal amount of \"jittering\" used on the Y axis to remove overlap "
+"between datapoints. The maximal amount of jittering is proportional to the "
+"density of the data. In other words, the maximum jittering will occur at the "
+"mode of the dataset, and little to no jittering will occur in locations "
+"where there is no overlap."
+msgstr ""
+"用於 Y 軸上以減少資料點重疊之最大「抖動」量。最大抖動量與資料密度成比例。換言"
+"之，最大抖動將發生於資料之眾數處，而在無重疊之區域則幾乎不進行抖動。"
+
+msgctxt "FlexplotForm|"
+msgid "Visual Statistics"
+msgstr "視覺化統計"
+
+msgctxt "FlexplotForm|"
+msgid "Should 95% confidence intervals be displayed?"
+msgstr "是否應顯示95%的信賴區間？"
+
+msgctxt "FlexplotForm|"
+msgid "A non-parametric loess line"
+msgstr "無母數局部加權迴歸平滑線"
+
+msgctxt "FlexplotForm|"
+msgid "A straight (regression) line"
+msgstr "直線（迴歸）"
+
+msgctxt "FlexplotForm|"
+msgid ""
+"A line that includes both a linear effect and a quadratic (squared) term"
+msgstr "同時包含線性效果與二次項（平方項）之曲線"
+
+msgctxt "FlexplotForm|"
+msgid "A line that includes a linear, squared, and cubed term"
+msgstr "包含線性、平方及立方項之曲線"
+
+msgctxt "FlexplotForm|"
+msgid "No line"
+msgstr "不加線"
+
+msgctxt "FlexplotForm|"
+msgid ""
+"The type of fitted line displayed when the x axis is a numeric variable. "
+"These can be one of the following:"
+msgstr "當 X 軸為數值變項時所顯示之配適線類型，可選項目如下："
+
+msgctxt "FlexplotForm|"
+msgid ""
+"Horizontal lines are displayed at the 25/75th percentiles, with a dot for "
+"the median"
+msgstr "於第 25／75 百分位數處顯示水平線，並以圓點標示中位數"
+
+msgctxt "FlexplotForm|"
+msgid ""
+"Horizontal lines are displayed at +1/-1 standard deviations from the mean, "
+"with a dot for the mean"
+msgstr "於平均數正負一個標準差處顯示水平線，並以圓點標示平均數"
+
+msgctxt "FlexplotForm|"
+msgid "Other Plot Controls"
+msgstr "其他圖表控制選項"
+
+msgctxt "FlexplotForm|"
+msgid ""
+"the type of GGplot theme to use when displaying the data. Can be one of the "
+"following:"
+msgstr "顯示資料時所使用之 GGplot 主題類型，可選項目如下："
+
+msgctxt "FlexplotForm|"
+msgid ""
+"Ghost lines are a visual aid that can be used when doing panelled plots. "
+"Ghost lines simply repeat the fitted line from one panel across the other "
+"panels to make it easier to make comparisons across panels."
+msgstr ""
+"淡色格線為進行分組繪圖時可使用之視覺輔助工具。淡色格線係將某一子圖中之配適線"
+"複製至其他子圖中，以利於跨子圖進行比較。"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"The output is a raincloud plot for each dependent variable. Optionally, "
+"there is a table with statistics for each plot."
+msgstr "輸出結果為每個依變項之雨雲圖。另可選擇輸出每個圖形對應之統計量表格。"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"How can I re-use my elaborate, customized plot settings for a different "
+"dataset?"
+msgstr "如何將我精心設定之自訂圖形選項套用至不同的資料集？"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"Suppose that you have two datasets A and B (in separate JASP files) for "
+"which you want to create the same raincloud plot.<br>Further, suppose that "
+"you already have a raincloud plot for dataset A and now you want the same "
+"one for dataset B.<br>There are two ways in which you can achieve this "
+"without having to specify the custom plot settings all over again."
+msgstr ""
+"假設您有兩個資料集 A 與 B（分別儲存於不同 JASP 檔案中），且希望為兩者建立相同"
+"之雨雲圖。<br>再假設您已為資料集 A 建立好雨雲圖，現在希望為資料集 B 建立相同"
+"之圖形。<br>有兩種方式可達成此目的，而無需重新設定所有自訂圖形選項。"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"1) If dataset B only has a different dependent variable but is otherwise "
+"identical,<br>then you can copy and paste this variable from the JASP file "
+"for dataset B into the JASP file for dataset A (see Edit Data header menu in "
+"JASP).<br>Next, select the newly created dependent variable in dataset A as "
+"an additional dependent variable for the raincloud plot."
+msgstr ""
+"1) 若資料集 B 僅依變項不同，其餘結構完全相同，<br>則可將資料集 B 之 JASP 檔案"
+"中的該變項複製並貼入資料集 A 之 JASP 檔案中（請參閱 JASP 中「編輯資料」標題選"
+"單）。<br>接著，在資料集 A 中選取此新建之依變項，作為雨雲圖之額外依變項。"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"2) If dataset B is rather different from dataset A<br>(e.g. primary factor "
+"has different name and additional levels or there are fewer observations "
+"with different IDs),<br>then you have to take a different approach."
+"<br>First, make a copy of the JASP file for dataset A (called target file in "
+"the following).<br>Second, open this target file. It should show the "
+"raincloud plot as specified for dataset A.<br>Third, go to the Edit Data "
+"header menu and _delete the entire dataset A_.<br>Fourth, go to the JASP "
+"file for dataset B and copy-paste its data to the target file.<br>Fifth, "
+"choose the dependent variables, primary and secondary factor, covariate, and "
+"ID for the raincloud plot.<br>Importantly, though, all the other "
+"specifications like point spread or custom interval limits should still be "
+"present from the raincloud plot for dataset A."
+msgstr ""
+"2) 若資料集 B 與資料集 A 差異較大<br>（例如：主要因子名稱不同或新增水準，或觀"
+"察值較少且 ID 不同），<br>則需採用不同之處理方式。<br>首先，複製資料集 A 之 "
+"JASP 檔案（以下稱為目標檔案）。<br>第二，開啟此目標檔案。此時應顯示為資料集 "
+"A 所設定之雨雲圖。<br>第三，前往「編輯資料」標題選單，並 _刪除整個資料集 A_。"
+"<br>第四，開啟資料集 B 之 JASP 檔案，將其資料複製並貼入目標檔案中。<br>第五，"
+"選取雨雲圖所需之依變項、主要因子、次要因子、共變量及 ID。<br>重點在於，資料"
+"集 A 雨雲圖中所有其他設定（如資料點散佈程度或自訂區間界限）應仍保留於目標檔案"
+"中。"
+
+msgctxt "raincloudPlots|"
+msgid "References"
+msgstr "參照"
+
+msgctxt "raincloudPlots|"
+msgid "Input"
+msgstr "輸入"
+
+msgctxt "raincloudPlots|"
+msgid "Dependent Variables"
+msgstr "依變項"
+
+msgctxt "raincloudPlots|"
+msgid "Select all the variables that you want to plot."
+msgstr "選取您欲繪圖之所有變項。"
+
+msgctxt "raincloudPlots|"
+msgid "Primary Factor"
+msgstr "主要因子"
+
+msgctxt "raincloudPlots|"
+msgid "Its levels are shown on the x-axis (y-axis for horizontal plot)."
+msgstr "其各水準顯示於 X 軸（水平繪圖時則為 Y 軸）。"
+
+msgctxt "raincloudPlots|"
+msgid "Secondary Factor"
+msgstr "次要因子"
+
+msgctxt "raincloudPlots|"
+msgid "Its levels are color coded."
+msgstr "其各水準以顏色標示。"
+
+msgctxt "raincloudPlots|"
+msgid "Covariate"
+msgstr "共變量"
+
+msgctxt "raincloudPlots|"
+msgid "Points are color coded according to this."
+msgstr "資料點依此變項進行顏色編碼。"
+
+msgctxt "raincloudPlots|"
+msgid "ID"
+msgstr ""
+
+msgctxt "raincloudPlots|"
+msgid ""
+"Select a participant/observation ID in your dataset, to connect individual "
+"observations (points) accross the levels of the primary factor. Otherwise, "
+"you do not need this."
+msgstr ""
+"選取資料集中之參與者／觀察值 ID，以連結主要因子各水準下之個別觀察值（資料"
+"點）。若無此需求，則可不選。"
+
+msgctxt "raincloudPlots|"
+msgid "General"
+msgstr "一般設定"
+
+msgctxt "raincloudPlots|"
+msgid "Color palette"
+msgstr "調色盤"
+
+msgctxt "raincloudPlots|"
+msgid "How to color code the levels of the secondary factor."
+msgstr "如何為次要因子的水準進行顏色編碼。"
+
+msgctxt "raincloudPlots|"
+msgid "Covariate palette"
+msgstr "共變量調色盤"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"How to color code the covariate. 'Viridis' works good for both discrete and "
+"continuous covariates."
+msgstr "共變量之顏色編碼方式。「Viridis」色板適用於離散型與連續型共變量。"
+
+msgctxt "raincloudPlots|"
+msgid "Apply color palette to primary factor"
+msgstr "將調色盤應用於主要因子"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"Applies the color palette to the levels of the primary factor. Otherwise, "
+"the plot stays black and white.<br>This option is superseeded by a secondary "
+"factor; then color coding is according to that."
+msgstr ""
+"將色彩調色盤套用至主要因子的各層級。否則，圖表將保持黑白顯示。<br>若有次要因"
+"子存在，則此選項會被覆蓋，顏色編碼將依次要因子設定。"
+
+msgctxt "raincloudPlots|"
+msgid "Horizontal plot"
+msgstr "水平作圖"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"Plots the dependent variable axis horizontally, at the bottom of the plot."
+"<br>This is where the raincloud plot gets its name from: It will look like "
+"the points are raining from the violin and box (cloud)."
+msgstr ""
+"將依變項軸繪製於圖形底部之水平方向。<br>此即雨雲圖名稱之由來：資料點看起來如"
+"同從小提琴圖與盒鬚圖（雲）中落下之雨滴。"
+
+msgctxt "raincloudPlots|"
+msgid "Table with statistics"
+msgstr "附帶統計數據的表格"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"Shows a table under the plot with statistics per cloud, like number of "
+"observations or median.<br>If you select 'Mean' or 'Interval around mean' "
+"(see Advanced Section), they will also be shown here."
+msgstr ""
+"於圖形下方顯示每個雲之統計量表格，例如觀察值個數或中位數。<br>若您選取「平均"
+"數」或「平均數區間」（請參閱進階區段），這些統計量亦會顯示於此。"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"Shows the box statistics in the table: lower whisker, 25th percentile, "
+"median, 75th percentile, upper whisker.<br>It can be helpful to un-check "
+"this if you are also working with 'Interval around mean' (see Advanced "
+"Section)."
+msgstr ""
+"於表格中顯示盒鬚圖統計量：下鬚、第 25 百分位數、中位數、第 75 百分位數、上"
+"鬚。<br>若同時使用「平均數區間」（請參閱進階區段），取消勾選此項可能有所幫"
+"助。"
+
+msgctxt "raincloudPlots|"
+msgid "Cloud Elements"
+msgstr "雲圖元素設定"
+
+msgctxt "raincloudPlots|"
+msgid "Show violin"
+msgstr "顯示小提琴圖"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"Whether or not the violin should be shown. If un-checked, opacity is set to "
+"0 and outline to 'none'."
+msgstr "是否顯示小提琴圖。若取消勾選，透明度將設為 0，邊框則設為「無」。"
+
+msgctxt "raincloudPlots|"
+msgid "Show box"
+msgstr "顯示箱形圖"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"Whether or not the box should be shown. If un-checked, opacity is set to 0 "
+"and outline to 'none'.<br>An interval around the mean disables the box "
+"altogether."
+msgstr ""
+"是否顯示盒鬚圖。若取消勾選，透明度將設為 0，邊框則設為「無」。<br>選取平均數"
+"區間時，盒鬚圖將完全停用。"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"Whether or not the points of a cloud should be shown. If un-checked, opacity "
+"is set to 0.<br>If you have many, many points, it can be helpful to hide "
+"them."
+msgstr ""
+"是否顯示雲之資料點。若取消勾選，透明度將設為 0。<br>若資料點數量極多，隱藏資"
+"料點可能有所幫助。"
+
+msgctxt "raincloudPlots|"
+msgid "Element Settings"
+msgstr "元素設定"
+
+msgctxt "raincloudPlots|"
+msgid "Nudge"
+msgstr "微調位置"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"The nudge for violin, box, and point determines how far the elements are "
+"nudged from the center (axis tick).<br>By default, the box is in the center "
+"(nudge = 0) and the violin is nudged to the right. The points are nudged to "
+"the left of the box.<br>With a custom orientation (see Advanced section), "
+"the points get centered (nudge fixed to 0). Violin and box are nudged "
+"depending on orientation: left or right."
+msgstr ""
+"小提琴圖、盒鬚圖與資料點之偏移量，決定各元素自中心（軸刻度）偏移之距離。<br>"
+"預設情況下，盒鬚圖位於中心（偏移量 = 0），小提琴圖向右偏移，資料點則向左偏移"
+"至盒鬚圖左側。<br>若採用自訂方向（請參閱進階區段），資料點將置中（偏移量固定"
+"為 0），小提琴圖與盒鬚圖則依方向向左或向右偏移。"
+
+msgctxt "raincloudPlots|"
+msgid "Height, Width, and Spread"
+msgstr "高度、寬度與散佈程度"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"These settings determine the respective properties of the elements:"
+"<br><br>How high should the violin peak? (Does not change the proportions of "
+"the probability density.)<br>With a custom orientation to the left (see "
+"Advanced Section), it can be helpful to decrease the height if the violin "
+"overlaps with axis ticks.<br><br>How wide should the box be?<br><br>How wide "
+"should the points spread? I.e., how jittered should they be along the x-axis "
+"(y-axis if horizontal plot?.<br>Note, that this still correctly shows the "
+"values of the points on the dependent variable axis.<br>(If you would also "
+"like y-jitter see the 'Jitter' option for points.)"
+msgstr ""
+"這些設定決定元素之相應屬性：<br><br>小提琴圖之峰值應多高？（不改變機率密度之"
+"比例。）<br>若採用向左之自訂方向（請參閱進階區段），當小提琴圖與軸刻度重疊"
+"時，降低高度可能有所幫助。<br><br>盒鬚圖之寬度應為多少？<br><br>資料點之散佈"
+"程度應多寬？亦即，資料點沿 X 軸（水平繪圖時則為 Y 軸）之抖動程度應為何？<br>"
+"請注意，此設定仍能正確顯示資料點在依變項軸上之數值。<br>（若亦需要 Y 軸抖動，"
+"請參閱資料點之「抖動」選項。）"
+
+msgctxt "raincloudPlots|"
+msgid "Box Padding"
+msgstr "盒鬚圖內縮距離"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"With a secondary factor, there will be a box for each factor level. With the "
+"padding, you can change the spacing between theses boxes.<br>Increasing the "
+"padding will - visually - decrease the box width. If you want to keep box "
+"width constant, also increase the box width."
+msgstr ""
+"若有次要因子，則每個因子水準將各自對應一個盒鬚圖。透過內縮距離，可調整這些盒"
+"鬚圖之間距。<br>增加內縮距離在視覺上會減小盒鬚圖之寬度。若希望保持盒鬚圖寬度"
+"不變，請同時增加盒鬚圖之寬度。"
+
+msgctxt "raincloudPlots|"
+msgid "Point Size"
+msgstr "資料點大小"
+
+msgctxt "raincloudPlots|"
+msgid "We recommend a greater size, the fewer points you have."
+msgstr "資料點越少，建議使用越大之尺寸。"
+
+msgctxt "raincloudPlots|"
+msgid "Opacity"
+msgstr "透明度"
+
+msgctxt "raincloudPlots|"
+msgid "Increase this to _decrease_ the transparency of the respective element."
+msgstr "增加此值將 _降低_ 該元素之透明度。"
+
+msgctxt "raincloudPlots|"
+msgid "Outline and Outline Width"
+msgstr "輪廓線與輪廓線寬度"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"Would you like the outline to match the 'Color palette', be 'black', or have "
+"'none' at all?<br>The width determines how thick the outline is."
+msgstr ""
+"您希望邊框與「色彩調色盤」一致、為「黑色」，還是完全「無邊框」？<br>寬度則決"
+"定邊框的粗細。"
+
+msgctxt "raincloudPlots|"
+msgid "Violin Smoothing"
+msgstr "小提琴圖平滑程度"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"This percentage determines the smoothness of the probability density.<br>The "
+"lower, the stronger it is influenced by the presence/absence of individual "
+"points."
+msgstr ""
+"此百分比決定機率密度之平滑程度。<br>數值越低，平滑程度越容易受個別資料點之有"
+"無影響。"
+
+msgctxt "raincloudPlots|"
+msgid "Point Jitter"
+msgstr "資料點抖動"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"Use this with care!<br>It slightly jitters the points along the dependent "
+"variable axis. This means that the position of the points no longer matches "
+"the values of the observations.<br>If you want to have less overlap between "
+"the points while keeping an accurate visualization, increases the point "
+"spread.<br>Using point jitter can be useful in some cases. For example, if "
+"you are working with likert data."
+msgstr ""
+"請謹慎使用此功能！<br>此功能會將資料點沿依變項軸進行輕微抖動，這表示資料點之"
+"位置將不再對應於觀察值之實際數值。<br>若希望在保持準確視覺化之同時減少資料點"
+"重疊，請增加資料點散佈程度。<br>在某些情況下，使用資料點抖動仍可能有所幫助，"
+"例如處理 Likert 量表資料時。"
+
+msgctxt "raincloudPlots|"
+msgid "ID Lines Width"
+msgstr "ID 連線寬度"
+
+msgctxt "raincloudPlots|"
+msgid "Determines how thick the lines are."
+msgstr "決定線條之粗細。"
+
+msgctxt "raincloudPlots|"
+msgid "Violin"
+msgstr "小提琴外觀"
+
+msgctxt "raincloudPlots|"
+msgid "Height"
+msgstr "高度"
+
+msgctxt "raincloudPlots|"
+msgid "Outline"
+msgstr "輪廓"
+
+msgctxt "raincloudPlots|"
+msgid "black"
+msgstr "黑色"
+
+msgctxt "raincloudPlots|"
+msgid "none"
+msgstr "無"
+
+msgctxt "raincloudPlots|"
+msgid "Outline width"
+msgstr "輪廓寬度"
+
+msgctxt "raincloudPlots|"
+msgid "Smoothing"
+msgstr "平滑度"
+
+msgctxt "raincloudPlots|"
+msgid "Box"
+msgstr "箱形外觀"
+
+msgctxt "raincloudPlots|"
+msgid "Width"
+msgstr "寬度"
+
+msgctxt "raincloudPlots|"
+msgid "Padding"
+msgstr "內邊距"
+
+msgctxt "raincloudPlots|"
+msgid "Point"
+msgstr "點圖外觀"
+
+msgctxt "raincloudPlots|"
+msgid "Spread"
+msgstr "散布範圍"
+
+msgctxt "raincloudPlots|"
+msgid "Size"
+msgstr "點的大小"
+
+msgctxt "raincloudPlots|"
+msgid "Jitter"
+msgstr "輕微偏移"
+
+msgctxt "raincloudPlots|"
+msgid "ID lines"
+msgstr "ID線"
+
+msgctxt "raincloudPlots|"
+msgid "Axes, Caption, and Plot Size"
+msgstr "座標軸、標題和圖表大小的設定"
+
+msgctxt "raincloudPlots|"
+msgid "Custom limits for dependent variable axis:"
+msgstr "設定依變數軸(縱軸)的範圍："
+
+msgctxt "raincloudPlots|"
+msgid ""
+"Use this with care!<br>If your dataset has observations that lie outside of "
+"the specified, the plot will be truncated and it will not show these "
+"observations.<br>The limits you specify may only be applied approximately. "
+"For further fine-tuning of the axis, click the title of the plot where it "
+"says the name of dependent variable.<br>Then select 'Edit Image' in the drop "
+"down menu and then go to the headers 'x-axis' or 'y-axis'."
+msgstr ""
+"使用時請小心！<br> 如果資料集中的觀測值超出了指定的範圍，圖表將被截斷，並且這"
+"些觀測值將不再顯示。<br> 你指定的範圍可能僅會近似應用。如果需要進一步微調坐標"
+"軸，可以點擊圖表標題中顯示依變數名稱的部分。<br> 然後在下拉式功能表中選擇“編"
+"輯統計圖”，然後再去進行“x 軸”或“y 軸”的設定。"
+
+msgctxt "raincloudPlots|"
+msgid "from"
+msgstr "從"
+
+msgctxt "raincloudPlots|"
+msgid "to"
+msgstr "到"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"Limits may only be applied approximately.\n"
+"For further fine-tuning of the axis, click the title of the plot\n"
+"where it says the name of dependent variable.\n"
+"Then select 'Edit Image' in the drop down menu and\n"
+"then go to the headers 'x-axis' or 'y-axis'."
+msgstr ""
+"界限可能僅能近似套用。\n"
+"如需進一步微調軸線，請點選圖形標題處\n"
+"顯示依變項名稱之位置。\n"
+"接著於下拉選單中選取「編輯圖像」，\n"
+"再前往「X 軸」或「Y 軸」標題處進行調整。"
+
+msgctxt "raincloudPlots|"
+msgid "Show caption"
+msgstr "顯示標題"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"The caption provides important information about the plot such as warnings, "
+"if there are any.<br>We strongly recommend to leave this checkbox checked "
+"and to only un-check it if you are otherwise happy with the plot and want to "
+"export it."
+msgstr ""
+"標題提供關於圖表的重要資訊，例如警告（如果有的話）。<br>我們強烈建議保留該核"
+"取方塊的勾選狀態，只有在您對圖表滿意並且想要匯出時，才取消勾選。"
+
+msgctxt "raincloudPlots|"
+msgid "Plot Size: Width and Height"
+msgstr "圖的尺寸：寬度和高度"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"This also includes the legend (if there is color coding) and the caption."
+"<br>While you can also change the size of a JASP plot with your mouse, the "
+"precise specification of width and height allows you to exactly reproduce a "
+"plot."
+msgstr ""
+"這也包括圖例（如果有顏色編碼）和標題。<br>雖然你也可以透過滑鼠調整 JASP 圖表"
+"的尺寸，但設定寬度和高度，可以確保圖表的精確度。"
+
+msgctxt "raincloudPlots|"
+msgid "Plot Size"
+msgstr "圖的尺寸"
+
+msgctxt "raincloudPlots|"
+msgid "Advanced"
+msgstr "進階設定"
+
+msgctxt "raincloudPlots|"
+msgid "Mean"
+msgstr "平均數"
+
+msgctxt "raincloudPlots|"
+msgid "Whether to also show a mean for each cloud."
+msgstr "是否要顯示每個數據雲的平均數。"
+
+msgctxt "raincloudPlots|"
+msgid "Position"
+msgstr "位置"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"Use a 'Custom' position to have the mean placed inside of the box - even if "
+"you do not show the box.<br>In fact, the mean nudge and distance fields are "
+"synchronized with the box nudge and box fields, respectively.<br>Use the 'On "
+"axis ticks' position to have all means for each primary factor level on top "
+"of each other.<br>This can be useful if you want to show the change of "
+"secondary factor levels (e.g. groups) across the primary factor levels (e.g. "
+"time)."
+msgstr ""
+"使用「自定義」位置可以將平均數放置在箱形圖內——即使您不顯示箱形圖。實際上，平"
+"均數位置的微調和距離欄位與箱形圖的微調和箱形圖的欄位是同步的。<br>使用“在軸刻"
+"度上”位置，則可以將每個主因素水準的所有平均數放置在彼此的頂部。這在您想要展示"
+"次要因素水準（例如不同組別）隨主要因素水準（例如時間）變化時非常有用。"
+
+msgctxt "raincloudPlots|"
+msgid "Try different values to make your plot especially pretty."
+msgstr "嘗試不同數值，使您的圖形更加美觀。"
+
+msgctxt "raincloudPlots|"
+msgid "Mean Lines: Width"
+msgstr "平均數線：寬度"
+
+msgctxt "raincloudPlots|"
+msgid "See outline width of box and violin as well as ID lines width."
+msgstr "請參閱盒鬚圖與小提琴圖之輪廓線寬度，以及 ID 連線寬度。"
+
+msgctxt "raincloudPlots|"
+msgid "Custom"
+msgstr "自定義"
+
+msgctxt "raincloudPlots|"
+msgid "Distance"
+msgstr "距離"
+
+msgctxt "raincloudPlots|"
+msgid "On axis ticks"
+msgstr "在軸刻度上"
+
+msgctxt "raincloudPlots|"
+msgid "Connect means with lines"
+msgstr "以直線連接各平均數"
+
+msgctxt "raincloudPlots|"
+msgid "Interval around mean"
+msgstr "平均數周圍的區間"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"Whether to also show an interval around the mean.<br>This hides and disables "
+"the box."
+msgstr "是否顯示平均數周圍的區間。這將隱藏並禁用箱形圖。"
+
+msgctxt "raincloudPlots|"
+msgid "Confidence interval"
+msgstr "信賴區間"
+
+msgctxt "raincloudPlots|"
+msgid "Interval line width"
+msgstr "區間線寬度"
+
+msgctxt "raincloudPlots|"
+msgid "Determines the thickness of the interval lines."
+msgstr "設定區間線的粗細。"
+
+msgctxt "raincloudPlots|"
+msgid "Width of interval whiskers depends on mean distance."
+msgstr "區間鬍鬚的寬度，取決於平均數距離。"
+
+msgctxt "raincloudPlots|"
+msgid "Custom Cloud Orientation, Mean Interval Limits, and Cloud Color"
+msgstr "自訂雲圖方向、平均數區間限制和雲圖顏色"
+
+msgctxt "raincloudPlots|"
+msgid "How many clouds are currently shown?"
+msgstr "目前顯示了多少個雲圖？"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"To apply custom cloud orientation or custom mean intervals, you first must "
+"specify the number of clouds that are currently shown in the plot.<br>If the "
+"number you entered does not match the number of clouds in the plot, the plot "
+"caption will show a warning and you can correct your entry.<br>The number "
+"you specify determines the number of rows in the table."
+msgstr ""
+"若要套用自訂之雲方向或自訂平均數區間，您必須先指定圖形中目前顯示之雲的數量。"
+"<br>若輸入之數量與圖形中雲的數量不符，圖形標題處將顯示警告，屆時您可修正輸入"
+"值。<br>所指定之數量將決定表格中列數之多寡。"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"In the table, you can then specify the custom orientation ('L' vs. 'R') for "
+"each cloud as well as custom lower and upper interval limits for each mean."
+"<br>Make sure to also check the corresponding checkboxes 'Apply custom "
+"orientation' or 'Apply custom mean interval limits'.<br>Otherwise, your "
+"input into the table will not be applied."
+msgstr ""
+"於表格中，您可為每個雲指定自訂方向（「L」代表左，「R」代表右），以及每個平均"
+"數之自訂區間下限與上限。<br>請務必同時勾選對應之核取方塊「套用自訂方向」或"
+"「套用自訂平均數區間界限」。<br>否則，您在表格中之輸入將不會被套用。"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"The order in which the rows of the table are mapped to the clouds in the "
+"plot is as follows:<br>Suppose, there are three times of measurement "
+"(primary factor): pre, post, and follow-up.<br>Further, there are two "
+"species (secondary factor): alpha and beta.<br>This means that there are 6 "
+"clouds, in the following order:<br>pre-alpha<br>pre-beta<br>post-"
+"alpha<br>post-beta<br>follow-up-alpha<br>follow-up-beta<br><br>In this "
+"example you could now specify the odd rows as 'L' and the even rows as 'R'."
+"<br>That way, at each time point, the left cloud would be alpha and the "
+"right cloud would be beta."
+msgstr ""
+"表格中各列對應至圖形中各雲之順序如下：<br>假設有三個測量時間點（主要因子）："
+"前測、後測與追蹤。<br>另有兩個物種（次要因子）：alpha 與 beta。<br>此表示共"
+"有 6 個雲，其順序如下：<br>前測-alpha<br>前測-beta<br>後測-alpha<br>後測-"
+"beta<br>追蹤-alpha<br>追蹤-beta<br><br>在此範例中，您可以將奇數列指定為"
+"「L」，偶數列指定為「R」。<br>如此一來，在每個時間點上，左側之雲即為 alpha，"
+"右側之雲即為 beta。"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"If you have a 2x2 design (e.g. no follow-up in as primary factor), then a "
+"useful custom orientation could be LLRR.<br>That way, both the alpha and the "
+"beta cloud at time point pre would be left and at time point they would be "
+"right.<br>Combine this with ID input to connect the individual observations "
+"over time.<br>They will then run between the two clouds on the left to the "
+"two clouds on the right."
+msgstr ""
+"若為 2x2 設計（例如主要因子中無追蹤測量），則實用之自訂方向可設為 LLRR。<br>"
+"如此一來，前測時間點之 alpha 雲與 beta 雲均位於左側，而後測時間點則均位於右"
+"側。<br>將此設定與 ID 輸入相結合，可連結個別觀察值在不同時間點之變化。<br>屆"
+"時連線將從左側兩個雲之間延伸至右側兩個雲之間。"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"Any custom orientation or mean intervals will be applied to the plot of "
+"every dependent variable.<br>How can you specify different custom mean "
+"intervals for two dependent variables?<br>For this, you can duplicate the "
+"analysis (see symbol: white plus on green background),<br>only select one "
+"dependent variable in each version, and specify the custom intervals "
+"separately."
+msgstr ""
+"任何自訂方向或平均數區間將套用至每個依變項之圖形。<br>若要為兩個依變項分別指"
+"定不同之自訂平均數區間，該如何處理？<br>為此，您可以複製分析（請參閱綠色背景"
+"上之白色加號符號），<br>於每個版本中僅選取一個依變項，並分別指定自訂區間。"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"For custom cloud colors, just enter the hexcode you want. This features only "
+"works when there is no Secondary Factor."
+msgstr ""
+"若要自訂雲之顏色，請直接輸入所需之十六進位色碼。此功能僅在無次要因子時方可使"
+"用。"
+
+msgctxt "raincloudPlots|"
+msgid "Apply custom orientation"
+msgstr "運用自定義方向"
+
+msgctxt "raincloudPlots|"
+msgid "Apply custom mean interval limits"
+msgstr "運用自定義的平均數區間限制"
+
+msgctxt "raincloudPlots|"
+msgid "Apply custom colors"
+msgstr "運用自定義的顏色"
+
+msgctxt "raincloudPlots|"
+msgid "Cloud"
+msgstr "雲"
+
+msgctxt "raincloudPlots|"
+msgid "Orientation"
+msgstr "方向"
+
+msgctxt "raincloudPlots|"
+msgid "Lower Limit"
+msgstr "下限"
+
+msgctxt "raincloudPlots|"
+msgid "Upper Limit"
+msgstr "上限"
+
+msgctxt "raincloudPlots|"
+msgid "Color"
+msgstr "顏色"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"For customization, the cloud order is as follows:\n"
+"For each level of the Primary Factor,\n"
+"go through all levels of the Secondary Factor.\n"
+"For example, with a 2 (Primary: X, Y) x 2 (Secondary: i, ii) design,\n"
+"there are four clouds, A to D, with:\n"
+"A = Xi, B = Xii, C = Yi, D = Yii.\n"
+"\n"
+"Custom orientation:\n"
+"Per default, all violins are right of the boxes.\n"
+"To customize this, specify 'L' or 'R' for each cloud.\n"
+"Applying the custom orientation sets Point Nudge to 0.\n"
+"\n"
+"Custom Color:\n"
+"Specify a hexcode. Only works when there is no Secondary Factor."
+msgstr ""
+"關於自訂，雲之順序如下：\n"
+"針對主要因子之每個水準，\n"
+"依序遍歷次要因子之所有水準。\n"
+"例如，在 2（主要因子：X, Y）× 2（次要因子：i, ii）設計中，\n"
+"共有四個雲，編號 A 至 D，分別為：\n"
+"A = Xi, B = Xii, C = Yi, D = Yii。\n"
+"\n"
+"自訂方向：\n"
+"預設情況下，所有小提琴圖均位於盒鬚圖之右側。\n"
+"若要自訂此設定，請為每個雲指定「L」或「R」。\n"
+"套用自訂方向時，資料點偏移量將設為 0。\n"
+"\n"
+"自訂顏色：\n"
+"請指定十六進位色碼。僅在無次要因子時方可使用。"
+
+msgctxt "FlexplotForm|"
+msgid "95% confidende intervals"
+msgstr "95% 信賴區間"
+
+msgctxt "FlexplotForm|"
+msgid ""
+"Horizontal lines are displayed marking 95% confidence intervals for the mean"
+msgstr "顯示水平線標示平均數的95%信賴區間"
+
+msgctxt "raincloudPlots|"
+msgid "Show legend"
+msgstr "顯示圖例"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"Shows the legend for the color-coding of the primary factor.<br>This option "
+"is superseeded by a secondary factor; then the legend is always added."
+msgstr ""
+"顯示主要因子顏色對應之圖例。<br>此選項在設有次要因子時將被取代；屆時圖例將一"
+"律顯示。"
+
+msgctxt "raincloudPlots|"
+msgid "Show points"
+msgstr "顯示點圖"
+
+msgctxt "raincloudPlots|"
+msgid "Standard error"
+msgstr "標準誤"
+
+msgctxt "FlexplotForm|"
+msgid "Tron"
+msgstr ""
+
+msgctxt "raincloudPlots|"
+msgid "If you use this module, please cite it as:"
+msgstr "若您使用此模組，請引用如下："
+
+msgctxt "raincloudPlots|"
+msgid ""
+"You can choose between a confidence interval, ±1 standard error, or ±1  "
+"standard deviation.<br>For the computation of the confidence interval/se/sd, "
+"within and between factors are determined based on the specifciation of the "
+"ID variable<br><h4>"
+msgstr ""
+"您可以選擇顯示信賴區間、±1標準誤或±1標準差。  <br>在計算信賴區間、標準誤或標"
+"準差時，組內與組間因子將依據 ID 變項的指定方式來決定<br><h4>"
+
+msgctxt "raincloudPlots|"
+msgid "Standard deviation"
+msgstr "標準差"
+
+msgctxt "jaspPlotBuilder|"
+msgid "References"
+msgstr "參照"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Plot 1"
+msgstr "圖 1"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Repeated measurements"
+msgstr "重複測量"
+
+msgctxt "jaspPlotBuilder|"
+msgid "No"
+msgstr "否"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Yes"
+msgstr "是"
+
+msgctxt "jaspPlotBuilder|"
+msgid "X-Axis Variable"
+msgstr "X 軸變項"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Y-Axis Variable"
+msgstr "Y 軸變項"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Group Variable"
+msgstr "分組變項"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Split (Columns)"
+msgstr "分欄"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Split (Rows)"
+msgstr "分列"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Grid"
+msgstr "網格"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Repeated Measures Factors"
+msgstr "重複測量因子"
+
+msgctxt "jaspPlotBuilder|"
+msgid "RM Factor"
+msgstr "重複測量因子"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Repeated Measures Cells"
+msgstr "重複測量細格"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Between Subject Factors"
+msgstr "受試者間因子"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Covariates"
+msgstr "共變量"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Assign repeated measures components"
+msgstr "指派重複測量成分"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Repeated Measures Components"
+msgstr "重複測量成分"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Data and geometries"
+msgstr "資料與幾何物件"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Individual data points"
+msgstr "個別資料點"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Required: X AND Y-Axis Variables"
+msgstr "必填：X 軸與 Y 軸變項"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Point size"
+msgstr "資料點大小"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Jitter height"
+msgstr "抖動高度"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Jitter width"
+msgstr "抖動寬度"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Transparency"
+msgstr "透明度"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Dodge"
+msgstr "並排"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Black outline"
+msgstr "黑色輪廓線"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Empty circles"
+msgstr "空心圓點"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Connect data points (requires repeated measures)"
+msgstr "連結資料點（需有重複測量）"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Line width"
+msgstr "線條寬度"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Distributions (histogram, boxplot, violin)"
+msgstr "分佈圖（直方圖、盒鬚圖、小提琴圖）"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Required: X OR Y-Axis Variable (histogram); X AND Y-Axis Variables (boxplot, "
+"violin)"
+msgstr "必填：X 軸或 Y 軸變項（直方圖）；X 軸與 Y 軸變項（盒鬚圖、小提琴圖）"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Histogram"
+msgstr "直方圖"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Check this option to create histogram for x or y variables. Histogram "
+"requires either X-Axis or X-Axis variable, but not both."
+msgstr ""
+"勾選此選項以為 X 軸或 Y 軸變項建立直方圖。直方圖需要 X 軸或 Y 軸變項其中一"
+"項，但不可兩者同時選取。"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Number of bins"
+msgstr "組數 (條數)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Boxplot"
+msgstr "盒鬚圖"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Boxplot width"
+msgstr "盒鬚圖寬度"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Whiskers width"
+msgstr "鬚線寬度"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Show outliers"
+msgstr "顯示離異值"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Outlier coef"
+msgstr "離異值係數"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Outlier size"
+msgstr "離異值大小"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Violin plot"
+msgstr "小提琴圖"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Check this option to add a violin plot to your visualization. Boxplot and "
+"violin plot require both x-axis and y-axis variables."
+msgstr ""
+"勾選此選項以在小提琴圖中加入視覺化呈現。盒鬚圖與小提琴圖皆需要 X 軸與 Y 軸變"
+"項。"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Scale method"
+msgstr "尺度方法"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Area"
+msgstr "面積"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Count"
+msgstr "計次"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Width"
+msgstr "寬度"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Draw quantiles"
+msgstr "繪製分位數"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Trim violins"
+msgstr "修剪小提琴圖"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Amounts (count and sum)"
+msgstr "數量（計數與總和）"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Required: X OR Y-Axis Variable"
+msgstr "必填：X 軸或 Y 軸變項"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Count bar"
+msgstr "計數長條圖"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Enable to add a count bar to the plot."
+msgstr "啟用此選項以在圖形中新增計數長條圖。"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Bar width"
+msgstr "長條寬度"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Count dash"
+msgstr "計數虛線"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Enable to add dashed lines to the plot."
+msgstr "啟用此選項以在圖形中新增虛線。"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Dash width"
+msgstr "虛線寬度"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Black dash"
+msgstr "黑色虛線"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Count dot"
+msgstr "計數圓點"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Dot size"
+msgstr "圓點大小"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Count line"
+msgstr "計數折線圖"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Black line"
+msgstr "黑色線條"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Count area"
+msgstr "計數面積圖"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Count value"
+msgstr "計數值"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Font size"
+msgstr "字型大小"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Accuracy"
+msgstr "精確度"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Horizontal justification"
+msgstr "水平對齊"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Vertical justification"
+msgstr "垂直對齊"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Black text"
+msgstr "黑色文字"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Sum bar"
+msgstr "總和長條圖"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Enable to add a sum bar to the plot."
+msgstr "啟用此選項以在圖形中新增總和長條圖。"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Sum dash"
+msgstr "總和虛線"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Sum dot"
+msgstr "總和圓點"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Enable to add sum dots to the plot."
+msgstr "啟用此選項以在圖形中新增總和圓點。"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Sum line"
+msgstr "總和折線圖"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Enable to add a sum line to the plot."
+msgstr "啟用此選項以在圖形中新增總和折線圖。"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Sum area"
+msgstr "總和面積圖"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Enable to add a sum area to the plot."
+msgstr "啟用此選項以在圖形中新增總和面積圖。"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Sum value"
+msgstr "總和值"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Enable to add sum values to the plot."
+msgstr "啟用此選項以在圖形中新增總和值。"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Proportions"
+msgstr "比例"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Proportion mode"
+msgstr "比例模式"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Absolute"
+msgstr "絕對值"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Relative"
+msgstr "相對值"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Bar stack"
+msgstr "堆疊長條圖"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Reverse order"
+msgstr "反向順序"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Area stack"
+msgstr "堆疊面積圖"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Replace N/A"
+msgstr "取代 N/A"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Show as percentages"
+msgstr "以百分比顯示"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Mean"
+msgstr "平均數"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Mean bar"
+msgstr "平均數長條圖"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Mean dash"
+msgstr "平均數虛線"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Mean dot"
+msgstr "平均數圓點"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Mean line"
+msgstr "平均數折線圖"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Mean area"
+msgstr "平均數面積圖"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Mean value"
+msgstr "平均數值"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Median"
+msgstr "中位數"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Median bar"
+msgstr "中位數長條圖"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Median dash"
+msgstr "中位數虛線"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Median dot"
+msgstr "中位數圓點"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Median line"
+msgstr "中位數折線圖"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Median area"
+msgstr "中位數面積圖"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Median value"
+msgstr "中位數值"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Error bars and ribbons (range, SD, SEM, 95% CI)"
+msgstr "誤差線與誤差帶（全距、標準差、標準誤、95% 信賴區間）"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"The optimal dodge value is 0 if both X and Y-Axis Variables are continuous"
+msgstr "若 X 軸與 Y 軸變項皆為連續變項，最佳並排值為 0"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Range error bar"
+msgstr "全距誤差線"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Black lines"
+msgstr "黑色線條"
+
+msgctxt "jaspPlotBuilder|"
+msgid "SD error bar"
+msgstr "標準差誤差線"
+
+msgctxt "jaspPlotBuilder|"
+msgid "SEM error bar"
+msgstr "平均數標準誤誤差線"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Range ribbon"
+msgstr "全距誤差帶"
+
+msgctxt "jaspPlotBuilder|"
+msgid "SD ribbon"
+msgstr "標準差誤差帶"
+
+msgctxt "jaspPlotBuilder|"
+msgid "SEM ribbon"
+msgstr "平均數標準誤誤差帶"
+
+msgctxt "jaspPlotBuilder|"
+msgid "95% CI ribbon"
+msgstr "95% 信賴區間誤差帶"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Curve fit and reference lines"
+msgstr "曲線配適與參考線"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Required: individual data points (Curve fit)"
+msgstr "必填：個別資料點（曲線配適）"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add curve fit"
+msgstr "新增曲線配適線"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Method"
+msgstr "方法"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Linear"
+msgstr "直線"
+
+msgctxt "jaspPlotBuilder|"
+msgid "LOESS"
+msgstr "局部加權迴歸平滑法"
+
+msgctxt "jaspPlotBuilder|"
+msgid "SE"
+msgstr "標準誤"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add reference line"
+msgstr "新增參考線"
+
+msgctxt "jaspPlotBuilder|"
+msgid "X-axis intercept"
+msgstr "X 軸截距"
+
+msgctxt "jaspPlotBuilder|"
+msgid "e.g. 0.5, or c(1,2)"
+msgstr "例如 0.5，或 c(1,2)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Y-axis intercept"
+msgstr "Y 軸截距"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Line color"
+msgstr "線條顏色"
+
+msgctxt "jaspPlotBuilder|"
+msgid "e.g. black, #ff5733"
+msgstr "例如 黑色, #ff5733"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add identity line"
+msgstr "新增恆等線"
+
+#, qt-format
+msgctxt "jaspPlotBuilder|"
+msgid "Note: For available colors, see %1this page%2"
+msgstr "注意：可用顏色請參閱%1此頁面%2"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Axis settings and annotations"
+msgstr "軸線設定與註釋"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Title"
+msgstr "標題"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Enter x-axis title"
+msgstr "輸入 X 軸標題"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Limits"
+msgstr "界限"
+
+msgctxt "jaspPlotBuilder|"
+msgid "From"
+msgstr "從"
+
+msgctxt "jaspPlotBuilder|"
+msgid "To"
+msgstr "到"
+
+msgctxt "jaspPlotBuilder|"
+msgid "By"
+msgstr "間隔"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Labels"
+msgstr "標籤"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Shorten"
+msgstr "縮短"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Sort"
+msgstr "排序"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Order"
+msgstr "順序"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Rename labels"
+msgstr "重新命名標籤"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Original label"
+msgstr "原始標籤"
+
+msgctxt "jaspPlotBuilder|"
+msgid "New label"
+msgstr "新標籤"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Enter y-axis title"
+msgstr "輸入 Y 軸標題"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Breaks"
+msgstr "斷點"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Rotate"
+msgstr "旋轉"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Enter the plot title here"
+msgstr "請於此處輸入圖形標題"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Caption"
+msgstr "圖說"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Annotation "
+msgstr "註釋 "
+
+msgctxt "jaspPlotBuilder|"
+msgid "Label"
+msgstr "標籤"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Text"
+msgstr "文字"
+
+msgctxt "jaspPlotBuilder|"
+msgid "e.g. p = 0.1, $italic(p)==0.1$"
+msgstr "例如 p = 0.1, $italic(p)==0.1$"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Position"
+msgstr "位置"
+
+msgctxt "jaspPlotBuilder|"
+msgid "X-Axis"
+msgstr "X 軸"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Y-Axis"
+msgstr "Y 軸"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Column"
+msgstr "行"
+
+msgctxt "jaspPlotBuilder|"
+msgid "<No Value>"
+msgstr "<無值>"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Row"
+msgstr "列"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Appearance"
+msgstr "外觀設定"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Size"
+msgstr "點的大小"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Color"
+msgstr "顏色"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Theme, colors, size, and legend"
+msgstr "主題、顏色、大小與圖例"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Theme and color"
+msgstr "主題與顏色"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Theme"
+msgstr "主題"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Font base size"
+msgstr "字型基準大小"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Color settings"
+msgstr "顏色設定"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Color by"
+msgstr "顏色區分依據"
+
+msgctxt "jaspPlotBuilder|"
+msgid "None"
+msgstr "不顯示統計圖"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Group variable"
+msgstr "分組變項"
+
+msgctxt "jaspPlotBuilder|"
+msgid "X variable"
+msgstr "X 變項"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Y variable"
+msgstr "Y 變項"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Split (column)"
+msgstr "分割（行）"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Split (rows)"
+msgstr "分割（列）"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Color schemes"
+msgstr "配色方案"
+
+msgctxt "jaspPlotBuilder|"
+msgid "JASP colors: jaspPalette"
+msgstr "JASP 色彩：jaspPalette"
+
+msgctxt "jaspPlotBuilder|"
+msgid "JASP colors: colorblind"
+msgstr "JASP 顏色：色盲友善"
+
+msgctxt "jaspPlotBuilder|"
+msgid "JASP colors: colorblind2"
+msgstr "JASP 顏色：色盲友善2"
+
+msgctxt "jaspPlotBuilder|"
+msgid "JASP colors: colorblind3"
+msgstr "JASP 顏色：色盲友善3"
+
+msgctxt "jaspPlotBuilder|"
+msgid "JASP colors: sportsTeamsNBA"
+msgstr "JASP 顏色：NBA 球隊配色"
+
+msgctxt "jaspPlotBuilder|"
+msgid "JASP colors: ggplot2"
+msgstr "JASP 顏色：ggplot2 預設配色"
+
+msgctxt "jaspPlotBuilder|"
+msgid "JASP colors: grandBudapest"
+msgstr "JASP 顏色：布達佩斯大飯店配色"
+
+msgctxt "jaspPlotBuilder|"
+msgid "JASP colors: gray"
+msgstr "JASP 顏色：灰階配色"
+
+msgctxt "jaspPlotBuilder|"
+msgid "JASP colors: blue"
+msgstr "JASP 顏色：藍色配色"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Discrete: Friendly"
+msgstr "離散色板：Friendly"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Discrete: Seaside"
+msgstr "離散色板：海濱"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Discrete: Apple"
+msgstr "離散色板：Apple"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Discrete: Friendly Long"
+msgstr "離散色板：Friendly Long"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Discrete: Okabe Ito"
+msgstr "離散色板：Okabe Ito"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Discrete: IBM"
+msgstr "離散色板：IBM"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Discrete: Metro"
+msgstr "離散色板：都會"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Discrete: Candy"
+msgstr "離散色板：Candy"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Discrete: Alger"
+msgstr "離散色板：Alger"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Discrete: Rainbow"
+msgstr "離散色板：彩虹"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Continuous: Viridis"
+msgstr "連續色板：Viridis"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Continuous: Magma"
+msgstr "連續色板：Magma"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Continuous: Inferno"
+msgstr "連續色板：Inferno"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Continuous: Plasma"
+msgstr "連續色板：Plasma"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Continuous: Cividis"
+msgstr "連續色板：Cividis"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Continuous: Rocket"
+msgstr "連續色板：Rocket"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Continuous: Mako"
+msgstr "連續色板：Mako"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Continuous: Turbo"
+msgstr "連續色板：Turbo"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Continuous: Blue Pink Yellow"
+msgstr "連續色板：藍粉黃漸層"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Diverging: Blue to Red"
+msgstr "發散色板：藍到紅"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Diverging: Blue to Brown"
+msgstr "發散色板：藍到棕"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Diverging: BuRd"
+msgstr "發散色板：BuRd"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Diverging: BuYlRd"
+msgstr "發散色板：BuYlRd"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Diverging: Spectral"
+msgstr "發散色板：光譜"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Diverging: Icefire"
+msgstr "發散色板：Icefire"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Custom colors"
+msgstr "自訂顏色"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Plot size"
+msgstr "圖形尺寸"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Width (px)"
+msgstr "寬度（px）"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Height (px)"
+msgstr "高度（px）"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Margins"
+msgstr "邊界距離"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Top"
+msgstr "上方"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Bottom"
+msgstr "下方"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Left"
+msgstr "左方"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Right"
+msgstr "右方"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Legend"
+msgstr "圖例"
+
+msgctxt "jaspPlotBuilder|"
+msgid "No legend"
+msgstr "無圖例"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Remove title"
+msgstr "移除標題"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Split and grid control"
+msgstr "分割與網格控制項"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Split control"
+msgstr "分割控制項"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Scale and axis settings"
+msgstr "尺度與軸線設定"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Scale range"
+msgstr "尺度範圍"
+
+msgctxt "jaspPlotBuilder|"
+msgid "shared across all facets"
+msgstr "跨所有分面共用"
+
+msgctxt "jaspPlotBuilder|"
+msgid "vary across X"
+msgstr "依 X 變化"
+
+msgctxt "jaspPlotBuilder|"
+msgid "vary across Y"
+msgstr "依 Y 變化"
+
+msgctxt "jaspPlotBuilder|"
+msgid "vary across both axes"
+msgstr "依兩軸變化"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Show axis lines"
+msgstr "顯示軸線"
+
+msgctxt "jaspPlotBuilder|"
+msgid "only on outer panels"
+msgstr "僅在外側面板顯示"
+
+msgctxt "jaspPlotBuilder|"
+msgid "on all X axes"
+msgstr "在所有 X 軸上顯示"
+
+msgctxt "jaspPlotBuilder|"
+msgid "on all Y axes"
+msgstr "在所有 Y 軸上顯示"
+
+msgctxt "jaspPlotBuilder|"
+msgid "on all axes"
+msgstr "在所有軸上顯示"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Axis label visibility"
+msgstr "軸標籤可見性"
+
+msgctxt "jaspPlotBuilder|"
+msgid "show on all axes"
+msgstr "在所有軸上顯示"
+
+msgctxt "jaspPlotBuilder|"
+msgid "only on outer axes"
+msgstr "僅在外側軸顯示"
+
+msgctxt "jaspPlotBuilder|"
+msgid "only on interior X axes"
+msgstr "僅在內側 X 軸顯示"
+
+msgctxt "jaspPlotBuilder|"
+msgid "only on interior Y axes"
+msgstr "僅在內側 Y 軸顯示"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Layout settings"
+msgstr "佈局設定"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Highest value at"
+msgstr "最高值位於"
+
+msgctxt "jaspPlotBuilder|"
+msgid "bottom right"
+msgstr "右下角"
+
+msgctxt "jaspPlotBuilder|"
+msgid "top right"
+msgstr "右上角"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Panel size adjustment"
+msgstr "面板尺寸調整"
+
+msgctxt "jaspPlotBuilder|"
+msgid "same size"
+msgstr "相同尺寸"
+
+msgctxt "jaspPlotBuilder|"
+msgid "free width (X)"
+msgstr "自由寬度（X）"
+
+msgctxt "jaspPlotBuilder|"
+msgid "free height (Y)"
+msgstr "自由高度（Y）"
+
+msgctxt "jaspPlotBuilder|"
+msgid "free width and height"
+msgstr "自由寬度與高度"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Include marginal plots"
+msgstr "包含邊際圖形"
+
+msgctxt "jaspPlotBuilder|"
+msgid "X axis title"
+msgstr "X 軸標題"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Enter a label for the X axis"
+msgstr "請輸入 X 軸標籤"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Y axis title"
+msgstr "Y 軸標題"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Enter a label for the Y axis"
+msgstr "請輸入 Y 軸標籤"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Grid control"
+msgstr "網格控制項"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Number of columns"
+msgstr "欄數"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Number of rows"
+msgstr "列數"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Scales and strip settings"
+msgstr "尺度與分面標籤設定"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Strip position"
+msgstr "分面標籤位置"
+
+msgctxt "jaspPlotBuilder|"
+msgid "top"
+msgstr "上方"
+
+msgctxt "jaspPlotBuilder|"
+msgid "bottom"
+msgstr "下方"
+
+msgctxt "jaspPlotBuilder|"
+msgid "left"
+msgstr "左方"
+
+msgctxt "jaspPlotBuilder|"
+msgid "right"
+msgstr "右方"
+
+msgctxt "jaspPlotBuilder|"
+msgid "P value and comparison lines"
+msgstr "P 值與比較線條"
+
+msgctxt "jaspPlotBuilder|"
+msgid "P value brackets"
+msgstr "P 值括弧標記"
+
+msgctxt "jaspPlotBuilder|"
+msgid "P value color"
+msgstr "P 值顏色"
+
+msgctxt "jaspPlotBuilder|"
+msgid "P value size"
+msgstr "P 值大小"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Y-Axis position of the first P value"
+msgstr "第一個 P 值之 Y 軸位置"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Step distance"
+msgstr "步階距離"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Note: If custom Y-Axis limits are set, the starting\n"
+"position for the P value must fall within the defined interval"
+msgstr "注意：若已設定自訂 Y 軸界限，P 值之起始位置必須落在所定義之區間內"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Pairwise comparisons table"
+msgstr "成對比較表"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Bracket "
+msgstr "括弧標記 "
+
+msgctxt "jaspPlotBuilder|"
+msgid "Compared groups"
+msgstr "比較組別"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Group 1"
+msgstr "組別 1"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Group 2"
+msgstr "組別 2"
+
+msgctxt "jaspPlotBuilder|"
+msgid "P value and brackets"
+msgstr "P 值與括弧標記"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Tip length"
+msgstr "標記尖端長度"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Bracket size"
+msgstr "括弧標記尺寸"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Group"
+msgstr "組別"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Custom comparison lines"
+msgstr "自訂比較線條"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add annotation lines"
+msgstr "新增註釋線條"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Line "
+msgstr "線條 "
+
+msgctxt "jaspPlotBuilder|"
+msgid "X-Axis start"
+msgstr "X 軸起點"
+
+msgctxt "jaspPlotBuilder|"
+msgid "X-Axis end"
+msgstr "X 軸終點"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Y-Axis start"
+msgstr "Y 軸起點"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Y-Axis end"
+msgstr "Y 軸終點"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Label size"
+msgstr "標籤尺寸"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Label distance"
+msgstr "標籤距離"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Plot layout"
+msgstr "圖形佈局"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Arrange plots by column"
+msgstr "依欄排列圖形"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Relative column widths"
+msgstr "相對欄寬"
+
+msgctxt "jaspPlotBuilder|"
+msgid "1,1"
+msgstr ""
+
+msgctxt "jaspPlotBuilder|"
+msgid "Specify layout"
+msgstr "指定佈局"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Column "
+msgstr "欄 "
+
+msgctxt "jaspPlotBuilder|"
+msgid "Plot IDs"
+msgstr "圖形編號"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Plot 1, Plot 2, ..."
+msgstr "圖 1, 圖 2, ..."
+
+msgctxt "jaspPlotBuilder|"
+msgid "Plot heights"
+msgstr "圖形高度"
+
+msgctxt "jaspPlotBuilder|"
+msgid "A, B, C, ..."
+msgstr ""
+
+msgctxt "jaspPlotBuilder|"
+msgid "Collect legend"
+msgstr "合併圖例"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Arrange plots by row"
+msgstr "依列排列圖形"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Relative row heights"
+msgstr "相對列高"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Row "
+msgstr "列 "
+
+msgctxt "jaspPlotBuilder|"
+msgid "Plot widths"
+msgstr "圖形寬度"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Note: If you have column and row arrangement,\n"
+"the column will be the top part of the layout\n"
+"and the row will be the bottom part of the layout."
+msgstr ""
+"注意：若同時設定依欄與依列排列，\n"
+"則欄排列將位於佈局之上半部，\n"
+"列排列位於下半部。"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Label settings"
+msgstr "標籤設定"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Horizontal position"
+msgstr "水平位置"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Vertical position"
+msgstr "垂直位置"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Additional settings"
+msgstr "其他設定"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Column heights/row widths"
+msgstr "欄高／列寬"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Height"
+msgstr "高度"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Spacing"
+msgstr "間距設定"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Collect legend across layout"
+msgstr "跨佈局合併圖例"
+
+#, qt-format
+msgctxt "raincloudPlots|"
+msgid "This module has a %1 YouTube tutorial"
+msgstr "此模組提供%1 YouTube 教學影片"
+
+#, qt-format
+msgctxt "raincloudPlots|"
+msgid ""
+"Note: This module has a %1 YouTube tutorial %2 & requires data in long "
+"format."
+msgstr "注意：此模組提供%1 YouTube 教學影片%2，且資料須為長格式。"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"The <b>Plot Builder (beta)</b> lets you assemble a complete figure in just a "
+"few clicks.<br/><br/><ol><li><b>Decide on design:</b> At the very top choose "
+"<i>Repeated measurements → Yes</i> if the same subjects are measured more "
+"than once (e.g., across time-points or conditions); otherwise leave <i>No</"
+"i> selected. </li><li><b>Map your variables:</b> Drag variables from the "
+"list on the left into the fields on the right (X-Axis, Y-Axis, etc). </"
+"li><li><b>Choose what to display:</b> Expand the <i>Data and geometries</i> "
+"accordion to add layers such as raw points, histograms/box-/violin plots, "
+"counts, proportions, Mean or Median summaries, etc.</li><li><b>Polish the "
+"figure:</b> Use the remaining accordions to fine-tune axes, titles, "
+"annotations, themes, colors, sizing, and legend placement.</li>"
+msgstr ""
+"<b>繪圖產生器（測試版）</b>讓您僅需點擊幾下即可組合成完整圖形。<br/><br/"
+"><ol><li><b>決定設計：</b>若同一群受試者經過多次測量（例如跨時間點或實驗條"
+"件），請在最上方選擇 <i>重複測量 → 是</i>；否則請維持 <i>否</i> 之選取狀態。"
+"</li><li><b>對應變項：</b>將左側清單中之變項拖曳至右側對應欄位（X 軸、Y 軸"
+"等）。</li><li><b>選擇顯示內容：</b>展開 <i>資料與幾何物件</i> 摺疊區塊，以新"
+"增圖層，例如原始資料點、直方圖／盒鬚圖／小提琴圖、計數、比例、平均數或中位數"
+"摘要等。</li><li><b>美化圖形：</b>使用其餘摺疊區塊來微調軸線、標題、註釋、主"
+"題、顏色、尺寸及圖例位置。</li>"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"The basic setup: decide on the design (repeated-measures or non-repeated-"
+"measures) and select the variables"
+msgstr "基本設定：決定設計類型（重複測量或非重複測量）並選取變項"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Select whether you want to create a repeated-measures plot or a non-repeated-"
+"measures plot"
+msgstr "選擇欲建立重複測量圖形或非重複測量圖形"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Select this to create a non-repeated-measures plot"
+msgstr "選取此項以建立非重複測量圖形"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Select this to create a repeated-measures plot"
+msgstr "選取此項以建立重複測量圖形"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"ON (listwise deletion): if a case is missing even one of the selected "
+"variables, the whole case is excluded.OFF: keep every case and ignore only "
+"the specific values that are missing"
+msgstr ""
+"ON（完整刪除）：若某一案例在選取之變項中至少有一項缺失，則該整個案例將被排"
+"除。OFF：保留所有案例，僅忽略特定缺失之數值"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Delete missing values listwise"
+msgstr "以完全排除法處理缺失值"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Input for non-repeated measures plot"
+msgstr "非重複測量圖形之輸入設定"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Select the variable for the X-Axis"
+msgstr "選取 X 軸之變項"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Select the variable for the Y-Axis"
+msgstr "選取 Y 軸之變項"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Select the variable for data grouping, which will also determine the "
+"coloring."
+msgstr "選取資料分組之變項，此變項亦將決定顏色區分。"
+
+msgctxt "jaspPlotBuilder|"
+msgid "You can choose a variable to split the plots into columns"
+msgstr "可選取一個變項，將圖形分割為多欄顯示"
+
+msgctxt "jaspPlotBuilder|"
+msgid "You can choose a variable to split the plots into rows"
+msgstr "可選取一個變項，將圖形分割為多列顯示"
+
+msgctxt "jaspPlotBuilder|"
+msgid "You can choose a variable to make a grid"
+msgstr "可選取一個變項以建立網格"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Input for repeated measures plot"
+msgstr "重複測量圖形之輸入設定"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Here you can specify the factor for the repeated measures. For example, it "
+"could be time (e.g., 24 h, 48 h, 72 h) or conditions like before and after"
+msgstr ""
+"此處可指定重複測量之因子。例如，可為時間（如 24 小時、48 小時、72 小時）或實"
+"驗前後等條件"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Assign the variables that correspond to each level of the repeated measures "
+"factor. For example, if the factor is time, assign variables like '24h', "
+"'48h', and '72h'"
+msgstr ""
+"指派對應於重複測量因子各水準之變項。例如，若因子為時間，則指派如「24h」、"
+"「48h」及「72h」等變項"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Select the between-subject factors that distinguish different groups of "
+"subjects, such as treatment group, gender, or genotype. These variables must "
+"be categorical (nominal) with at least two levels"
+msgstr ""
+"選取可區分不同受試者組別之受試者間因子，例如實驗處理組別、性別或基因型。這些"
+"變項必須為具有至少兩個水準之類別變項（名義變項）"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Select continuous variables that may influence the outcome and should be "
+"included as covariates in the analysis"
+msgstr "選取可能影響結果之連續變項，並將其作為共變量納入分析"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Select the variable for data grouping, which will also determine the coloring"
+msgstr "選取資料分組之變項，此變項亦將決定顏色區分"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Check this option to show individual data points on the plot"
+msgstr "勾選此選項以在圖形上顯示個別資料點"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Set the point size"
+msgstr "設定資料點大小"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Size by variable"
+msgstr "依變項調整大小"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Choose this if you want the point size to be determined by a variable rather "
+"than a fixed constant"
+msgstr "若希望資料點大小由變項決定而非固定常數，請選擇此項"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Shape by variable"
+msgstr "依變項調整形狀"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Choose this if you want the point shape to be determined by a variable"
+msgstr "若希望資料點形狀由變項決定，請選擇此項"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Set the transparency"
+msgstr "設定透明度"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Adjusts the horizontal “dodge” spacing between subgroup geometric elements. "
+"Only takes effect when a grouping variable is mapped (e.g., male vs. female "
+"within each species). A value of 0 overlays the elements; higher values push "
+"the subgroups farther apart"
+msgstr ""
+"調整子群組幾何物件之間的水平「並排」間距。僅在已對應分組變項（例如各物種內之"
+"雄性與雌性）時生效。數值為 0 時各元素重疊；數值越大，子群組間距離越遠"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add a black outline/border to the elements"
+msgstr "為幾何物件添加黑色輪廓線／邊框"
+
+msgctxt "jaspPlotBuilder|"
+msgid "White outline"
+msgstr "白色輪廓線"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add a white outline/border to the elements"
+msgstr "為幾何物件添加白色輪廓線／邊框"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Remove the fill"
+msgstr "移除填充顏色"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Point Size Variable"
+msgstr "資料點大小變項"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Min point size"
+msgstr "最小資料點尺寸"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Max point size"
+msgstr "最大資料點尺寸"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Point Shape Variable"
+msgstr "資料點形狀變項"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add ellipse"
+msgstr "添加橢圓"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Add a statistical ellipse around the points.'Ellipse type' controls the "
+"method:\"t\" assumes a multivariate t-distribution,\"Normal\" assumes a "
+"multivariate normal distribution,and \"Euclidean\" draws a circle whose "
+"radius equals the value of 'Level'"
+msgstr ""
+"在資料點周圍添加統計橢圓。「橢圓類型」控制計算方法：\"t\" 假設多變量 t 分配，"
+"\"Normal\" 假設多變量常態分配，\"Euclidean\" 則繪製半徑等於「水準」數值之圓形"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Ellipse type"
+msgstr "橢圓類型"
+
+msgctxt "jaspPlotBuilder|"
+msgid "t"
+msgstr ""
+
+msgctxt "jaspPlotBuilder|"
+msgid "Normal"
+msgstr "常態"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Euclidean"
+msgstr "歐幾里得"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Level"
+msgstr "水準"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Confidence level (for t and normal ellipse type) or radius (euclidean "
+"ellipse type)"
+msgstr "信賴水準（適用於 t 與常態橢圓類型）或半徑（適用於歐氏距離橢圓類型）"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Sets the number of bins used to divide the data range in histograms.More "
+"bins give finer detail, fewer bins give a more general overview"
+msgstr ""
+"設定直方圖中用於分割資料範圍之區間數。區間數越多可呈現更細緻之細節，區間數越"
+"少則提供更整體之概觀"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Density"
+msgstr "密度"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Check this option to overlay a density estimate on the histogram. Density "
+"can be shown as scaled (0–1) or on the histogram count scale."
+msgstr ""
+"勾選此選項以在直方圖上疊加密度估計值。密度可以標準化形式（0–1）或原始直方圖計"
+"數尺度呈現。"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Density overlay mode"
+msgstr "密度疊加模式"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Choose whether the density curve is scaled to the histogram count ('Count'), "
+"or normalized to a maximum of 1 ('Scaled')"
+msgstr ""
+"選擇密度曲線是縮放至直方圖計數（「計數」），還是正規化至最大值為 1（「標準"
+"化」）"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Show density on the histogram count scale (area under the curve equals total "
+"count)"
+msgstr "以直方圖計數尺度顯示密度（曲線下面積等於總計數）"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Scaled (0–1)"
+msgstr "標準化（0–1）"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Show density scaled so that the maximum of the curve is 1"
+msgstr "顯示密度曲線，並將其最大值縮放為 1"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Set the transparency for the density overlay"
+msgstr "設定密度疊加圖層之透明度"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Set the line width for the density overlay"
+msgstr "設定密度疊加圖層之線條寬度"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Check this option to create boxplot. Boxplot and violin plot require both X-"
+"Axis and Y-Axis variables."
+msgstr "勾選此選項以建立盒鬚圖。盒鬚圖與小提琴圖皆需要 X 軸與 Y 軸變項。"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Sets the line width of the geometric element (e.g., boxplot, violin, error "
+"bar). Increase for thicker outlines, decrease for thinner ones"
+msgstr ""
+"設定幾何物件（例如盒鬚圖、小提琴圖、誤差線）之線條寬度。數值增加可使輪廓線變"
+"粗，數值減少則變細"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Set the width of the boxplots"
+msgstr "設定盒鬚圖之寬度"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Sets the horizontal width of the whiskers in a boxplot"
+msgstr "設定盒鬚圖中鬚線之水平寬度"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Displays individual outlier points beyond the whiskers in a boxplot. "
+"Outliers are defined as values that fall outside the range of Q1 − coef × "
+"IQR and Q3 + coef × IQR"
+msgstr ""
+"於盒鬚圖中顯示超出鬚線範圍之個別離異值。離異值定義為落在 Q1 − coef × IQR 與 "
+"Q3 + coef × IQR 範圍以外之數值"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Sets the multiplier (coef) used to define outliers in a boxplot. Outliers "
+"are values beyond Q1 − coef × IQR or Q3 + coef × IQR"
+msgstr ""
+"設定盒鬚圖中用於定義離異值之乘數（coef）。離異值為超出 Q1 − coef × IQR 或 Q3 "
+"+ coef × IQR 之數值"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Set the size of the outliers"
+msgstr "設定離異值之大小"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Controls how the width of each violin is scaled:<b>Area</b>: all violins "
+"have the same area (default in ggplot2).<b>Count</b>: violins are scaled by "
+"the number of observations in each group.<b>Width</b>: all violins have the "
+"same maximum width, regardless of group size."
+msgstr ""
+"控制各小提琴圖之寬度縮放方式：<b>面積</b>：所有小提琴圖具有相同面積（ggplot2 "
+"預設值）。<b>計數</b>：小提琴圖依各組觀察值個數進行縮放。<b>寬度</b>：無論組"
+"別大小，所有小提琴圖具有相同之最大寬度。"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Draws horizontal lines at the specified quantiles inside each violin. Use "
+"comma-separated values between 0 and 1 (e.g., 0.25, 0.5, 0.75) to show "
+"quartiles or other custom quantiles."
+msgstr ""
+"在各小提琴圖內部之指定分位數處繪製水平線。請使用介於 0 與 1 之間以逗號分隔之"
+"數值（例如 0.25, 0.5, 0.75）來顯示四分位數或其他自訂分位數。"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"If checked, the violins are trimmed to the range of the data. If unchecked, "
+"the density tails may extend beyond the observed values."
+msgstr ""
+"若勾選此項，小提琴圖將修剪至資料範圍內。若未勾選，密度之尾端可能延伸至觀察值"
+"範圍之外。"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"This section adds layers that visualise amounts. <b>Dodge</b> shifts "
+"subgroup geoms sideways so they don’t overlap. <b>Size / Width</b> sets the "
+"thickness of bars and lines or the radius of dots. <b>Transparency (alpha)</"
+"b> controls opacity: 0 = invisible, 1 = solid. <b>Outline (black / white)</"
+"b> toggles a border around the shape. "
+msgstr ""
+"本區段新增用於視覺化數量之圖層。<b>並排</b>將子群組幾何物件橫向偏移，以避免重"
+"疊。<b>尺寸／寬度</b>設定長條與線條之粗細，或圓點之半徑。<b>透明度（alpha）</"
+"b>控制不透明度：0 = 完全透明，1 = 完全不透明。<b>輪廓線（黑色／白色）</b>切換"
+"形狀周圍之邊框。 "
+
+msgctxt "jaspPlotBuilder|"
+msgid "Enable to add dashed lines to the plot"
+msgstr "啟用此選項以在圖形中新增虛線"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Enable to add count dots to the plot"
+msgstr "啟用此選項以在圖形中新增計數圓點"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Enable to add count lines to the plot"
+msgstr "啟用此選項以在圖形中新增計數折線圖"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Enable to add a count area to the plot"
+msgstr "啟用此選項以在圖形中新增計數面積圖"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Enable to add count values to the plot"
+msgstr "啟用此選項以在圖形中新增計數值"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Visualise how each subgroup contributes to the whole Requires one Group "
+"variable plus either an X- or Y-axis variable Absolute mode stacks raw "
+"counts; Relative mode rescales each stack to 0-1 or 0-100 % Common controls: "
+"Transparency sets opacity, Reverse order flips the stack sequence, Line "
+"width outlines area stacks, Replace N/A turns missing groups into a separate "
+"slice"
+msgstr ""
+"視覺化各子群組對整體之貢獻。需要一個分組變項，加上 X 軸或 Y 軸變項。絕對值模"
+"式堆疊原始計數；相對值模式將各堆疊重新縮放為 0–1 或 0–100%。常用控制項：透明"
+"度設定不透明度，反向順序翻轉堆疊順序，線條寬度勾勒面積圖堆疊之輪廓，取代 N/A "
+"將缺失群組轉為獨立區塊"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Required: Group Variable AND X- or Y-Axis Variable"
+msgstr "必填：分組變項以及 X 軸或 Y 軸變項"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Stack heights show raw counts"
+msgstr "堆疊高度顯示原始計數"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Each stack is rescaled so its total height equals 100 %"
+msgstr "每個堆疊重新縮放，使其總高度等於 100%"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add stacked bars for each category using the selected proportion mode"
+msgstr "使用所選之比例模式，為各類別添加堆疊長條圖"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add stacked areas connected across categories"
+msgstr "添加跨類別相連之堆疊面積圖"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Treat missing groups as a separate slice"
+msgstr "將缺失群組視為獨立區塊"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Format the relative scale from 0 % to 100 % instead of 0 to 1"
+msgstr "將相對尺度格式化為 0% 至 100%，而非 0 至 1"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Summary layers that display the arithmetic mean of the Y variable for every "
+"X (or vice versa). Requires both X and Y axes mapped. Mean can be rendered "
+"as bar, line, dot, dash, area, or value. Common controls: <b>Dodge</b> "
+"separates sub-groups, <b>Transparency</b> sets opacity, <b>Size/width</b> "
+"changes thickness, <b>Outline</b> toggles borders"
+msgstr ""
+"顯示每個 X（或每個 Y）之 Y 變項算術平均數的摘要圖層。需要同時對應 X 軸與 Y "
+"軸。平均數可以長條、折線、圓點、虛線、面積或數值形式呈現。常用控制項：<b>並排"
+"</b>分隔子群組，<b>透明度</b>設定不透明度，<b>尺寸／寬度</b>改變粗細，<b>輪廓"
+"線</b>切換邊框"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add mean bars"
+msgstr "新增平均數長條圖"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add dashed mean lines"
+msgstr "新增平均數虛線"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add mean dots"
+msgstr "新增平均數圓點"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add mean profile lines"
+msgstr "新增平均數輪廓線"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add filled mean areas"
+msgstr "新增填色平均數面積圖"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add numeric mean labels"
+msgstr "新增平均數數值標籤"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Sets the rounding increment for the mean value; 0.1 gives one decimal, 0.01 "
+"gives two"
+msgstr "設定平均數數值之四捨五入增量；0.1 表示取一位小數，0.01 表示取兩位小數"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Summary layers that display the median of the Y variable for every X (or "
+"vice versa). Requires both X and Y axes mapped. Median can be rendered as "
+"bar, line, dot, dash, area, or value. Common controls: <b>Dodge</b> "
+"separates sub-groups, <b>Transparency</b> sets opacity, <b>Size/width</b> "
+"changes thickness, <b>Outline</b> toggles borders"
+msgstr ""
+"顯示每個 X（或每個 Y）之 Y 變項中位數的摘要圖層。需要同時對應 X 軸與 Y 軸。中"
+"位數可以長條、折線、圓點、虛線、面積或數值形式呈現。常用控制項：<b>並排</b>分"
+"隔子群組，<b>透明度</b>設定不透明度，<b>尺寸／寬度</b>改變粗細，<b>輪廓線</b>"
+"切換邊框"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add median bars"
+msgstr "新增中位數長條圖"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add dashed median lines"
+msgstr "新增中位數虛線"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add median dots"
+msgstr "新增中位數圓點"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add median profile lines"
+msgstr "新增中位數輪廓線"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add filled median areas"
+msgstr "新增填色中位數面積圖"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add numeric median labels"
+msgstr "新增中位數數值標籤"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Sets the rounding increment for the median value; 0.1 gives one decimal, "
+"0.01 gives two"
+msgstr "設定中位數數值之四捨五入增量；0.1 表示取一位小數，0.01 表示取兩位小數"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Shows variability with vertical bars or shaded ribbons. Choose <b>Range</b> "
+"(min–max), <b>SD</b>, <b>SEM</b>, or <b>95 % CI</b>. Common controls: "
+"<b>Dodge</b> offsets overlapping groups, <b>Width/Line width</b> adjusts "
+"thickness, <b>Transparency</b> sets opacity, <b>Black lines</b> toggles "
+"outlines"
+msgstr ""
+"以垂直誤差棒或陰影帶呈現變異程度。可選擇 <b>範圍</b>（最小值–最大值）、<b>標"
+"準差（SD）</b>、<b>標準誤（SEM）</b> 或 <b>95% 信賴區間（CI）</b>。常用控制"
+"項：<b>Dodge</b> 用於錯開重疊群組，<b>寬度／線寬</b> 用於調整粗細，<b>透明度"
+"</b> 設定不透明度，<b>黑色邊線</b> 用於切換外框顯示"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add range error bars"
+msgstr "新增全距誤差線"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add SD error bars"
+msgstr "新增標準差誤差線"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add SEM error bars"
+msgstr "新增平均數標準誤差線"
+
+msgctxt "jaspPlotBuilder|"
+msgid "95% CI error bar"
+msgstr "95% 信賴區間誤差線"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add 95 % CI error bars"
+msgstr "新增 95% 信賴區間誤差線"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add range ribbons"
+msgstr "新增全距誤差帶"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add SD ribbons"
+msgstr "新增標準差誤差帶"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add SEM ribbons"
+msgstr "新增平均數標準誤差帶"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add 95 % CI ribbons"
+msgstr "新增 95% 信賴區間誤差帶"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Fit trend lines or statistical models and add reference or identity lines "
+"for comparison. Curve fitting requires individual data points. Common "
+"controls: <b>Method</b> chooses the model, <b>Line width</b> adjusts "
+"thickness, <b>Dodge</b> separates groups, <b>Transparency</b> sets opacity, "
+"and <b>Color</b> selects the line colour"
+msgstr ""
+"配適趨勢線或統計模型，並添加參考線或恆等線以進行比較。曲線配適需要個別資料"
+"點。常用控制項：<b>方法</b>選擇模型，<b>線條寬度</b>調整粗細，<b>並排</b>分隔"
+"群組，<b>透明度</b>設定不透明度，<b>顏色</b>選取線條顏色"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Fit a model to the data points"
+msgstr "將模型配適至資料點"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add reference lines"
+msgstr "新增參考線"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add identity line (y = x)"
+msgstr "新增恆等線（y = x）"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Reverse direction"
+msgstr "反轉方向"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Fine-tune the x-axis"
+msgstr "微調 X 軸"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Adds a heading"
+msgstr "新增標題"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Sets the range"
+msgstr "設定範圍"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Positions tick marks"
+msgstr "設定刻度標記位置"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Handle rotation, shortening and sorting"
+msgstr "處理旋轉、縮短與排序"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Shorten axis labels using K for thousand, M for million, and so on"
+msgstr "使用 K 代表千、M 代表百萬等縮寫來縮短軸標籤"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Lets you edit them manually"
+msgstr "讓您手動編輯標籤"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Fine-tune the y-axis: <b>Title</b> adds a heading, <b>Limits</b> sets the "
+"range, <b>Breaks</b> positions tick marks, <b>Labels</b> handle rotation, "
+"shortening and sorting, and <b>Rename labels</b> lets you edit them manually"
+msgstr ""
+"微調 Y 軸：<b>標題</b>新增標題，<b>界限</b>設定範圍，<b>斷點</b>定位刻度標"
+"記，<b>標籤</b>處理旋轉、縮短與排序，<b>重新命名標籤</b>讓您手動編輯標籤"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Title, caption"
+msgstr "標題、圖說"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Use these fields to add text to your figure. <b>Title</b> appears above the "
+"plot, while <b>Caption</b> appears below"
+msgstr ""
+"使用這些欄位為您的圖形添加文字。<b>標題</b>顯示於圖形上方，<b>圖說</b>顯示於"
+"圖形下方"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Annotation and data label"
+msgstr "註釋與資料標籤"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Label points automatically or place custom annotations anywhere. <b>Label "
+"variable</b> shows each point’s value; <b>Custom annotations</b> add free-"
+"form text with position controls. Common controls: <b>Size</b> adjusts text "
+"height, <b>White background</b> improves legibility, colour fields accept "
+"named or hex colours"
+msgstr ""
+"自動標示資料點標籤或於任意位置放置自訂註釋。<b>標籤變項</b>顯示每個資料點之數"
+"值；<b>自訂註釋</b>添加自由格式文字並可控制位置。常用控制項：<b>大小</b>調整"
+"文字高度，<b>白色背景</b>提升可讀性，顏色欄位接受顏色名稱或十六進位色碼"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Label data by variable"
+msgstr "依變項標示資料"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Label variable"
+msgstr "標籤變項"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Variable whose values will be shown next to each point"
+msgstr "其數值將顯示於每個資料點旁之變項"
+
+msgctxt "jaspPlotBuilder|"
+msgid "White background"
+msgstr "白色背景"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Custom annotations"
+msgstr "自訂註釋"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Choose an overall visual style and how colours are assigned. <b>Theme</b> "
+"applies a preset look, while <b>Font base size</b> scales all text. <b>Color "
+"settings</b> lets you map colour to a variable, pick a palette, or enter "
+"custom colours"
+msgstr ""
+"選擇整體視覺風格與顏色指派方式。<b>主題</b>套用預設外觀，<b>字型基準大小</b>"
+"縮放所有文字。<b>顏色設定</b>讓您將顏色對應至變項、選取色板或輸入自訂顏色"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Decide which variable drives colours and select a palette or provide custom "
+"hex/named colours"
+msgstr "決定哪個變項決定顏色，並選取色板或提供自訂之十六進位色碼／顏色名稱"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Choose what determines element colours"
+msgstr "選擇決定元素顏色之依據"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Uniform colors"
+msgstr "單一顏色"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Coloring by Group variable"
+msgstr "依分組變項著色"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Coloring by X variable"
+msgstr "依 X 變項著色"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Coloring by Y variable"
+msgstr "依 Y 變項著色"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Apply separate colours in different splits"
+msgstr "在不同分割中套用不同顏色"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Here you can specify custom colors separated by commas"
+msgstr "此處可用逗號分隔指定自訂顏色"
+
+msgctxt "jaspPlotBuilder|"
+msgid "e.g. red, blue, #ff5733"
+msgstr "例如 紅, 藍, #ff5733"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Size, margins and plot orientation"
+msgstr "尺寸、邊界與圖形方向"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Control the canvas dimensions and whitespace. <b>Plot size</b> sets the "
+"pixel width × height, <b>Axis padding</b> adds proportional space inside the "
+"axes, <b>Margins</b> add outer whitespace, and <b>Plot orientation</b> can "
+"flip X and Y"
+msgstr ""
+"控制畫布尺寸與空白區域。<b>圖形尺寸</b>設定像素寬度 × 高度，<b>軸內邊距</b>在"
+"軸線內部增加比例空間，<b>邊界距離</b>增加外部空白區域，<b>圖形方向</b>可交換 "
+"X 軸與 Y 軸"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Width and height of the exported figure in pixels"
+msgstr "匯出圖形之寬度與高度（以像素為單位）"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Axis padding"
+msgstr "軸內邊距"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Fraction of the data range to leave empty inside each axis (0 – 1)"
+msgstr "在軸線內部保留之資料範圍比例（0 – 1）"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Outer whitespace around the plot (pts)"
+msgstr "圖形周圍之外部空白區域（單位：點）"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Plot orientation"
+msgstr "圖形方向"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Flip swaps the X and Y axes"
+msgstr "交換選項會互換 X 軸與 Y 軸"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Flip plot"
+msgstr "交換圖形軸線"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Control where the legend appears and what it shows. Use <b>Position</b> to "
+"dock the legend or hide it. <b>Remove title</b> hides the legend heading"
+msgstr ""
+"控制圖例出現之位置及其顯示內容。使用<b>位置</b>將圖例固定於某處或隱藏圖例。"
+"<b>移除標題</b>可隱藏圖例之標題"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Edit the text of individual legend entries"
+msgstr "編輯個別圖例項目之文字"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Order of geometries"
+msgstr "幾何物件之順序"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"point: Point<br>histogram: Histogram<br>boxplot: Boxplot<br>violin: Violin "
+"plot<br>count_bar: Count bar<br>count_dash: Count dash<br>count_line: Count "
+"line<br>count_area: Count area<br>count_dot: Count dot<br>count_value: Count "
+"value<br>sum_bar: Sum bar<br>sum_dash: Sum dash<br>sum_line: Sum "
+"line<br>sum_area: Sum area<br>sum_dot: Sum dot<br>sum_value: Sum "
+"value<br>barstack: Bar stack<br>areastack: Area stack<br>mean_bar: Mean "
+"bar<br>mean_dash: Mean dash<br>mean_line: Mean line<br>mean_area: Mean "
+"area<br>mean_dot: Mean dot<br>mean_value: Mean value<br>median_bar: Median "
+"bar<br>median_dash: Median dash<br>median_line: Median line<br>median_area: "
+"Median area<br>median_dot: Median dot<br>median_value: Median "
+"value<br>range_errorbar: Range error bar<br>sd_errorbar: SD error "
+"bar<br>sem_errorbar: SEM error bar<br>ci95_errorbar: 95% CI error "
+"bar<br>range_ribbon: Range ribbon<br>sd_ribbon: SD ribbon<br>sem_ribbon: SEM "
+"ribbon<br>ci95_ribbon: 95% CI ribbon<br>curve_fit: Curve "
+"fit<br>stat_ellipse: Stat ellipse<br>rm_lines: RM lines<br>reference_lines: "
+"Reference lines<br>identity_line: Identity line<br>point_labels: Point labels"
+msgstr ""
+"point：資料點<br>histogram：直方圖<br>boxplot：盒鬚圖<br>violin：小提琴圖"
+"<br>count_bar：計數長條圖<br>count_dash：計數虛線<br>count_line：計數折線圖"
+"<br>count_area：計數面積圖<br>count_dot：計數圓點<br>count_value：計數值"
+"<br>sum_bar：總和長條圖<br>sum_dash：總和虛線<br>sum_line：總和折線圖"
+"<br>sum_area：總和面積圖<br>sum_dot：總和圓點<br>sum_value：總和值"
+"<br>barstack：堆疊長條圖<br>areastack：堆疊面積圖<br>mean_bar：平均數長條圖"
+"<br>mean_dash：平均數虛線<br>mean_line：平均數折線圖<br>mean_area：平均數面積"
+"圖<br>mean_dot：平均數圓點<br>mean_value：平均數值<br>median_bar：中位數長條"
+"圖<br>median_dash：中位數虛線<br>median_line：中位數折線圖<br>median_area：中"
+"位數面積圖<br>median_dot：中位數圓點<br>median_value：中位數值"
+"<br>range_errorbar：全距誤差線<br>sd_errorbar：標準差誤差線<br>sem_errorbar："
+"平均數標準誤差線<br>ci95_errorbar：95% 信賴區間誤差線<br>range_ribbon：全距誤"
+"差帶<br>sd_ribbon：標準差誤差帶<br>sem_ribbon：平均數標準誤差帶"
+"<br>ci95_ribbon：95% 信賴區間誤差帶<br>curve_fit：曲線配適<br>stat_ellipse："
+"統計橢圓<br>rm_lines：重複測量連線<br>reference_lines：參考線"
+"<br>identity_line：恆等線<br>point_labels：資料點標籤"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"You can set the order of the added geometric/data layers here, similar to "
+"the example shown in the text field.\n"
+"The order of the layers is defined from left to right—meaning the rightmost "
+"layer will be drawn on top."
+msgstr ""
+"您可於此處設定已添加之幾何／資料圖層的順序，如同文字欄位中所示範例。\n"
+"圖層順序由左至右定義，亦即最右側之圖層將繪製於最上層。"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Layer order"
+msgstr "圖層順序"
+
+msgctxt "jaspPlotBuilder|"
+msgid "point, boxplot"
+msgstr "資料點, 盒鬚圖"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Adjust how faceted panels share scales, axes and space. <b>Scale and axis "
+"settings</b> decide whether panels use the same range, which axis lines are "
+"drawn and where labels appear. <b>Layout settings</b> control panel sizes, "
+"the position of the highest-value table, optional marginal plots and custom "
+"axis titles"
+msgstr ""
+"調整分面圖面板之間如何共用尺度、座標軸與空間。<b>尺度與座標軸設定</b>用於決定"
+"面板是否使用相同範圍、繪製哪些座標軸線，以及標籤顯示的位置。<b>版面配置設定</"
+"b>則用於控制面板大小、最高值表的位置、是否顯示邊際圖，以及自訂座標軸標題"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Choose whether facet panels share a common scale (<i>fixed</i>) or get "
+"individual ranges"
+msgstr "選擇分面圖面板是否共用相同尺度（<i>固定</i>），或各自使用獨立範圍"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Decide which facet panels display axis lines"
+msgstr "決定哪些分面圖面板顯示座標軸線"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Control which tick-label texts are shown"
+msgstr "控制顯示哪些刻度標籤文字"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Controls where the summary table of highest values is placed inside each "
+"facet"
+msgstr "控制每個分面中最高值摘要表的位置"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Allow facet panels to stretch freely along X, Y or both axes"
+msgstr "允許分面圖面板沿 X 軸、Y 軸或兩者自由伸展"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Adds aggregated rows/columns at the edges of the facet grid"
+msgstr "在分面圖網格邊緣新增彙總列或彙總欄"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Arrange panels when a grid variable is mapped. <b>Layout settings</b> set "
+"the facet grid’s rows, columns and where the highest-values table appears, "
+"<b>Scales and strip settings</b> decide whether panels share axes and where "
+"the facet label strip is placed"
+msgstr ""
+"當分面變項被映射時，排列面板位置。<b>版面配置設定</b>用於設定分面網格的列、行"
+"以及最高值表的位置，<b>尺度與標籤帶設定</b>則決定面板是否共用座標軸以及分面標"
+"籤帶的位置"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Fixed number of facet columns; 0 lets the layout pick automatically"
+msgstr "固定分面列數；設為 0 則由版面自動決定"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Fixed number of facet rows; 0 lets the layout pick automatically"
+msgstr "固定分面行數；設為 0 則由版面自動決定"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Choose the corner where the summary table of highest values is drawn"
+msgstr "選擇最高值摘要表繪製的角落位置"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Fixed panels share axes; free panels get independent X and/or Y scales"
+msgstr "固定面板共用座標軸；自由面板則擁有獨立的 X 軸和／或 Y 軸尺度"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Location of the facet label strip"
+msgstr "分面標籤帶的位置"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Add brackets with P values to show pairwise significance.\n"
+"Set colour, text size and vertical spacing, then list each comparison in the "
+"table below"
+msgstr ""
+"新增帶有 P 值的括號以顯示兩兩比較的顯著性。\n"
+"設定顏色、文字大小及垂直間距，然後在下表列出每個比較項目"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Colour and font size of the P-value text"
+msgstr "P 值文字的顏色與字型大小"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Named or hex colour for the P value text"
+msgstr "P 值文字的命名色或十六進位顏色"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Font size of the P value text"
+msgstr "P 值文字的字型大小"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Starting height and step between stacked brackets (data units)"
+msgstr "堆疊括號的起始高度及間距（資料單位）"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Initial vertical position for the first bracket"
+msgstr "第一個括號的初始垂直位置"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Vertical gap between successive brackets"
+msgstr "連續括號之間的垂直間距"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Labels of the two groups being compared"
+msgstr "正在比較的兩組標籤"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Enter the P value (e.g. 0.03) or a significance symbol (*, **, ***). <b>Tip "
+"length</b> is the size of the bracket tips; <b>Bracket size</b> is the "
+"horizontal width"
+msgstr ""
+"輸入 P 值（例如 0.03）或顯著性符號（*, **, ***）。<b>尖端長度</b>為括號尖端的"
+"大小；<b>括號大小</b>為水平寬度"
+
+msgctxt "jaspPlotBuilder|"
+msgid "P value"
+msgstr "P 值"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Select the facet (group/column/row/grid) where the bracket should appear"
+msgstr "選擇括號應顯示的分面（群組／欄／列／網格）"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Draw manual comparison lines (e.g., <b>min–max bars</b> or custom contrasts) "
+"with optional text labels"
+msgstr ""
+"繪製手動比較線（例如 <b>最小–最大誤差棒</b>或自訂對比），可選擇加上文字標籤"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Note: If custom Y-Axis limits are set, the starting\n"
+"position for the Y-Axis start and end values must fall within the defined "
+"interval"
+msgstr ""
+"注意：若設定自訂 Y 軸範圍，\n"
+"Y 軸起始與結束值的位置必須落在所定義的區間內"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Define one comparison line with optional label, coordinates and appearance"
+msgstr "定義一條比較線，可選擇標籤、座標與外觀設定"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Text shown near the line (leave empty for no label)"
+msgstr "線條附近顯示的文字（留空表示不顯示標籤）"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Start/end coordinates and facet location"
+msgstr "起點／終點座標及分面位置"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Line start on X axis"
+msgstr "線條起點的 X 軸座標"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Line end on X axis"
+msgstr "線條終點的 X 軸座標"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Line start on Y axis"
+msgstr "線條起點的 Y 軸座標"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Line end on Y axis"
+msgstr "線條終點的 Y 軸座標"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Facet column (for split layouts)"
+msgstr "分面欄（用於拆分版面）"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Facet row (for split layouts)"
+msgstr "分面列（用於拆分版面）"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Facet grid cell"
+msgstr "分面網格格子"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Facet column (RM)"
+msgstr "分面欄（重複量數）"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Facet row (RM)"
+msgstr "分面列（重複量數）"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Facet grid cell (RM)"
+msgstr "分面網格格子（重複量數）"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Line colour and label styling"
+msgstr "線條顏色與標籤樣式"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Named or hex colour for the line"
+msgstr "線條的命名色或十六進位顏色"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Font size of the label text"
+msgstr "標籤文字的字型大小"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Vertical offset between the line and its label (data units)"
+msgstr "線條與標籤之間的垂直偏移量（資料單位）"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Combine multiple plots in custom grids. <b>Arrange plots by column</b> "
+"builds the top part of the layout, <b>Arrange plots by row</b> builds the "
+"bottom. Specify plot IDs, relative sizes and optional common legends"
+msgstr ""
+"將多個圖表組合成自訂網格。<b>按欄排列圖表</b>用於構建版面上方部分，<b>按列排"
+"列圖表</b>用於構建下方部分。可指定圖表 ID、相對大小及選用的共用圖例"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Comma-separated numbers that set the width of each column"
+msgstr "以逗號分隔的數字，用於設定每個欄的寬度"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Comma-separated IDs referencing earlier plots"
+msgstr "以逗號分隔的 ID，用於參考先前的圖表"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Relative heights of plots within this column"
+msgstr "此欄內各圖表的相對高度"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Optional plot labels (A, B, …)"
+msgstr "選用圖表標籤（A、B、…）"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Merge legends of all plots in this column"
+msgstr "合併此欄內所有圖表的圖例"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Comma-separated numbers that set the height of each row"
+msgstr "以逗號分隔的數字，用於設定每列的高度"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Relative widths of plots within this row"
+msgstr "此列內各圖表的相對寬度"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Merge legends of all plots in this row"
+msgstr "合併此列內所有圖表的圖例"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Font size of subplot labels"
+msgstr "子圖標籤的字型大小"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Horizontal offset of labels (0–1, relative to plot width)"
+msgstr "標籤的水平偏移量（0–1，相對於圖表寬度）"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Vertical offset of labels (0–1, relative to plot height)"
+msgstr "標籤的垂直偏移量（0–1，相對於圖表高度）"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Relative heights of columns or widths of rows when combining column and row "
+"layouts"
+msgstr "結合欄與列版面時，各欄的相對高度或各列的相對寬度"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Overall width of the assembled layout (pixels)"
+msgstr "組合版面的總寬度（像素）"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Overall height of the assembled layout (pixels)"
+msgstr "組合版面的總高度（像素）"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Gap between plots inside the layout (pixels)"
+msgstr "版面內圖表之間的間距（像素）"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Place a single shared legend for all plots in the layout"
+msgstr "在版面中為所有圖表放置單一共用圖例"
+
+msgctxt "raincloudPlots|"
+msgid "Box statistics"
+msgstr "盒形統計量"
+
+msgctxt "Description|"
+msgid "Plot Builder"
+msgstr "圖表建構器"
+
+msgctxt "Descriptives|"
+msgid ""
+"Descriptives allows the user to obtain basic descriptive statistics, "
+"histograms and density plots, correlation plots, boxplots, and frequency "
+"tables."
+msgstr ""
+"描述統計可讓使用者取得基本描述統計量、直方圖與密度圖、相關圖、箱形圖，以及次"
+"數分配表。"
+
+msgctxt "Descriptives|"
+msgid "References"
+msgstr "參照"
+
+msgctxt "Descriptives|"
+msgid "R Packages"
+msgstr "R 程式套件"
+
+msgctxt "Descriptives|"
+msgid "Input"
+msgstr "輸入"
+
+msgctxt "Descriptives|"
+msgid "Variables"
+msgstr "變項"
+
+msgctxt "Descriptives|"
+msgid "All variables of interest."
+msgstr "所有感興趣的變項。"
+
+msgctxt "Descriptives|"
+msgid "Split"
+msgstr "分割"
+
+msgctxt "Descriptives|"
+msgid "Can be split by a categorical variable such as experimental condition."
+msgstr "可依類別變項進行分組，例如依實驗條件分組。"
+
+msgctxt "Descriptives|"
+msgid "Transpose descriptives table"
+msgstr "將描述性統計表「行列轉置」"
+
+msgctxt "Descriptives|"
+msgid "Tranposes the main table"
+msgstr "轉置主要表格"
+
+msgctxt "Descriptives|"
+msgid "Statistics"
+msgstr "統計量"
+
+msgctxt "Descriptives|"
+msgid "Sample size"
+msgstr "樣本數"
+
+msgctxt "Descriptives|"
+msgid "Valid"
+msgstr "有效"
+
+msgctxt "Descriptives|"
+msgid "Number of valid observations"
+msgstr "有效觀察值數"
+
+msgctxt "Descriptives|"
+msgid "Missing"
+msgstr "缺失值"
+
+msgctxt "Descriptives|"
+msgid "Number of missing observations"
+msgstr "缺失觀察值數"
+
+msgctxt "Descriptives|"
+msgid "Quantiles"
+msgstr "分位數"
+
+msgctxt "Descriptives|"
+msgid "Percentile Values"
+msgstr "百分位數值"
+
+msgctxt "Descriptives|"
+msgid "Type"
+msgstr "類型"
+
+msgctxt "Descriptives|"
+msgid ""
+"Method used to compute quantiles (see Hyndman & Fan, 1996; Langford, 2006, "
+"for more information). The selection carries over to the inter-quartile "
+"range (IQR) and box-plot calculations.  For ordinal variables, only types 1 "
+"and 3 are supported; other types fall back to type 3.\n"
+msgstr ""
+"計算分位數所使用的方法（參見 Hyndman & Fan, 1996；Langford, 2006）。所選方法"
+"也會套用於四分位距（IQR）及箱形圖的計算。對於次序變項，僅支援第 1 型與第 3 "
+"型；其他類型則自動採用第 3 型。\n"
+
+msgctxt "Descriptives|"
+msgid "1"
+msgstr ""
+
+msgctxt "Descriptives|"
+msgid "2 (SAS)"
+msgstr ""
+
+msgctxt "Descriptives|"
+msgid "3"
+msgstr ""
+
+msgctxt "Descriptives|"
+msgid "4"
+msgstr ""
+
+msgctxt "Descriptives|"
+msgid "5"
+msgstr ""
+
+msgctxt "Descriptives|"
+msgid "6 (Minitab, SPSS)"
+msgstr ""
+
+msgctxt "Descriptives|"
+msgid "7 (R)"
+msgstr ""
+
+msgctxt "Descriptives|"
+msgid "8"
+msgstr ""
+
+msgctxt "Descriptives|"
+msgid "9"
+msgstr ""
+
+msgctxt "Descriptives|"
+msgid "Quartiles"
+msgstr "四分位數"
+
+msgctxt "Descriptives|"
+msgid "Displays the 25th, 50th, and 75th percentiles of the data points."
+msgstr "顯示資料點的第 25、50 與 75 百分位數。"
+
+msgctxt "Descriptives|"
+msgid "Cut points for: "
+msgstr "裁切點： "
+
+msgctxt "Descriptives|"
+msgid "Cut points for x equal groups"
+msgstr "將 x 分成等組的切點"
+
+msgctxt "Descriptives|"
+msgid ""
+"Displays the cut points that divide the data into x equal groups; default is "
+"4 equal groups."
+msgstr "顯示將資料分為 x 個等組的切點；預設為分成 4 個等組。"
+
+msgctxt "Descriptives|"
+msgid " equal groups"
+msgstr " 等組"
+
+msgctxt "Descriptives|"
+msgid "Percentiles:"
+msgstr "百分位數："
+
+msgctxt "Descriptives|"
+msgid ""
+"Displays the xth percentile; percentile values must be separated by a blank."
+msgstr "顯示第 x 百分位數；各百分位數值之間必須以空格分隔。"
+
+msgctxt "Descriptives|"
+msgid "Central tendency"
+msgstr "集中趨勢"
+
+msgctxt "Descriptives|"
+msgid "Central Tendency (only for continuous variables)"
+msgstr "集中趨勢（僅適用於連續變項）"
+
+msgctxt "Descriptives|"
+msgid "Mode"
+msgstr "眾數"
+
+msgctxt "Descriptives|"
+msgid ""
+"Mode of the data points; if more than one mode exists, only the first is "
+"reported. For nominal and ordinal data, the mode is the most frequent "
+"observed value. For continuous data, the mode is the value with highest "
+"density estimate (see 'Distribution Plots' -> 'Display density'). If a "
+"footnote about multimodality for continuous variables is reported, we "
+"recommend visualizing the data to check for multimodality."
+msgstr ""
+"資料點的眾數；若存在多個眾數，僅報告第 1 個眾數。對於名義與次序資料，眾數為觀"
+"察值中出現頻率最高的值。對於連續資料，眾數為密度估計值最高的數值（參見「分布"
+"圖」→「顯示密度」）。若連續變項出現多峰分布的註記，建議將資料視覺化，以檢查是"
+"否確實存在多峰現象。"
+
+msgctxt "Descriptives|"
+msgid "Median"
+msgstr "中位數"
+
+msgctxt "Descriptives|"
+msgid "Median of the data points."
+msgstr "資料點的中位數。"
+
+msgctxt "Descriptives|"
+msgid "Mean (arithmetic)"
+msgstr "算術平均數"
+
+msgctxt "Descriptives|"
+msgid ""
+"Arithmetic mean of the data points; otherwise also colloquially called 'the "
+"mean' or 'the average'. Calculated as the sum of all data points divided by "
+"the number of data points."
+msgstr ""
+"資料點的算術平均數；也可通俗地稱為「平均數」或「平均值」。計算方式為所有資料"
+"點的總和除以資料點的個數。"
+
+msgctxt "Descriptives|"
+msgid "Mean (geometric)"
+msgstr "幾何平均數"
+
+msgctxt "Descriptives|"
+msgid ""
+"Geometric mean of the data points; defined only for strictly positive "
+"variables. Calculated as the product of all data points, raised to the power "
+"of 1 divided by the number of points (the n-th root of the product)."
+msgstr ""
+"資料點的幾何平均數；僅適用於嚴格為正值的變項。計算方式為所有資料點的乘積取 n "
+"次方根，即將所有資料點的乘積提高至 1/n 次方。"
+
+msgctxt "Descriptives|"
+msgid "Mean (harmonic)"
+msgstr "調和平均數"
+
+msgctxt "Descriptives|"
+msgid ""
+"Harmonic mean of the data points; defined only for strictly positive "
+"variables. Calculated as the number of data points divided by the sum of the "
+"reciprocals of the data points."
+msgstr ""
+"資料點的調和平均數；僅適用於嚴格為正值的變項。計算方式為資料點個數除以各資料"
+"點倒數之總和。"
+
+msgctxt "Descriptives|"
+msgid "Distribution"
+msgstr "分配"
+
+msgctxt "Descriptives|"
+msgid "Skewness"
+msgstr "偏態"
+
+msgctxt "Descriptives|"
+msgid "Skewness of the distribution of the data points."
+msgstr "資料點分布的偏態程度。"
+
+msgctxt "Descriptives|"
+msgid "Kurtosis"
+msgstr "峰度"
+
+msgctxt "Descriptives|"
+msgid "Kurtosis of the distribution of the data points."
+msgstr "資料點分布的峰度。"
+
+msgctxt "Descriptives|"
+msgid "Shapiro-Wilk test"
+msgstr "Shapiro–Wilk 常態性檢定"
+
+msgctxt "Descriptives|"
+msgid "Sum"
+msgstr "總和"
+
+msgctxt "Descriptives|"
+msgid "Sum of the data points."
+msgstr "資料點的總和。"
+
+msgctxt "Descriptives|"
+msgid "Dispersion"
+msgstr "離散程度"
+
+msgctxt "Descriptives|"
+msgid "Dispersion (only for continuous variables)"
+msgstr "離散程度（僅適用於連續變項）"
+
+msgctxt "Descriptives|"
+msgid "Std. deviation"
+msgstr "標準差"
+
+msgctxt "Descriptives|"
+msgid "Standard deviation of the data points."
+msgstr "資料點的標準差。"
+
+msgctxt "Descriptives|"
+msgid "Coefficient of variation"
+msgstr "變異係數"
+
+msgctxt "Descriptives|"
+msgid ""
+"The Coefficient of variation gives us the relative dispersion of the data, "
+"in contrast to the standard deviation, which gives the absolute dispersion. "
+"For this purpose, the standard deviation is divided by the mean value, so "
+"that the unit is truncated away."
+msgstr ""
+"變異係數可反映資料的相對離散程度，不同於標準差所表示的絕對離散程度。計算時，"
+"以標準差除以平均數，使原本的測量單位消除。"
+
+msgctxt "Descriptives|"
+msgid "MAD"
+msgstr "平均絕對離差（MAD）"
+
+msgctxt "Descriptives|"
+msgid "Median absolute deviation of the data points."
+msgstr "資料點的中位數絕對離差（MAD）。"
+
+msgctxt "Descriptives|"
+msgid "MAD robust"
+msgstr "穩健中位數絕對離差（MAD）"
+
+msgctxt "Descriptives|"
+msgid ""
+"Median absolute deviation of the data points, adjusted by a factor for "
+"asymptotically normal consistency."
+msgstr "經常態常態一致性校正的中位數絕對離差（MAD）。"
+
+msgctxt "Descriptives|"
+msgid "IQR"
+msgstr "四分位距（IQR）"
+
+msgctxt "Descriptives|"
+msgid ""
+"Interquartile range of the data points; 75th percentile - 25th percentile."
+msgstr "資料點的四分位距（IQR）；第 75 百分位數減第 25 百分位數。"
+
+msgctxt "Descriptives|"
+msgid "Variance"
+msgstr "變異數"
+
+msgctxt "Descriptives|"
+msgid "Variance of the data points."
+msgstr "資料點的變異數。"
+
+msgctxt "Descriptives|"
+msgid "Range"
+msgstr "全距"
+
+msgctxt "Descriptives|"
+msgid "Range of the data points; maximum - minimum."
+msgstr "資料點的全距；最大值減最小值。"
+
+msgctxt "Descriptives|"
+msgid "Minimum"
+msgstr "最小值"
+
+msgctxt "Descriptives|"
+msgid "Minimum value of the data points."
+msgstr "資料點的最小值。"
+
+msgctxt "Descriptives|"
+msgid "Maximum"
+msgstr "最大值"
+
+msgctxt "Descriptives|"
+msgid "Maximum value of the data points."
+msgstr "資料點的最大值。"
+
+msgctxt "Descriptives|"
+msgid "Inference"
+msgstr "推論"
+
+msgctxt "Descriptives|"
+msgid "S.E. mean"
+msgstr "平均數的標準誤"
+
+msgctxt "Descriptives|"
+msgid "Standard error of the arithmetic mean."
+msgstr "算術平均數的標準誤。"
+
+msgctxt "Descriptives|"
+msgid "Confidence interval for the arithmetic mean"
+msgstr "算術平均數的信賴區間"
+
+msgctxt "Descriptives|"
+msgid "Width"
+msgstr "寬度"
+
+msgctxt "Descriptives|"
+msgid "width of the confidence interval."
+msgstr "信賴區間寬度。"
+
+msgctxt "Descriptives|"
+msgid "Method"
+msgstr "方法"
+
+#, qt-format
+msgctxt "Descriptives|"
+msgid ""
+"How should the confidence interval be computed? By default, we use a `T "
+"model`, which yields results identical to a one-sample t-test. Alternative "
+"options are a normal model (%1), or `Bootstrap`."
+msgstr ""
+"信賴區間應如何計算？預設使用 `T 分配`，其結果與單一樣本 t 檢定完全一致。其他"
+"選項包括常態模型（%1）或 `拔靴法`。"
+
+msgctxt "Descriptives|"
+msgid "T model"
+msgstr "T 分配"
+
+msgctxt "Descriptives|"
+msgid "Normal model"
+msgstr "常態模型"
+
+msgctxt "Descriptives|"
+msgid "Bootstrap"
+msgstr "拔靴法"
+
+msgctxt "Descriptives|"
+msgid "Confidence interval for std. deviation"
+msgstr "標準差的信賴區間"
+
+msgctxt "Descriptives|"
+msgid ""
+"a confidence interval for the standard deviation based on bootstrap samples."
+msgstr "根據拔靴法自助抽樣估計的標準差信賴區間。"
+
+msgctxt "Descriptives|"
+msgid ""
+"How should the confidence interval be computed? By default, we use an "
+"analytical approach (chi-square). The alternative option is `Bootstrap`"
+msgstr "信賴區間應如何計算？預設使用解析法（卡方分配）。另一個選項為`拔靴法`"
+
+msgctxt "Descriptives|"
+msgid "Analytical (chi-square)"
+msgstr "解析法（卡方分配）"
+
+msgctxt "Descriptives|"
+msgid "Confidence interval for variance"
+msgstr "變異數的信賴區間"
+
+msgctxt "Descriptives|"
+msgid "a confidence interval for the variance based on bootstrap samples."
+msgstr "根據拔靴法自助抽樣估計的變異數信賴區間。"
+
+msgctxt "Descriptives|"
+msgid ""
+"How should the confidence interval be computed? By default, we use a "
+"analytical approach (chi-square). The alternative option is `Bootstrap`"
+msgstr "信賴區間應如何計算？預設使用解析法（卡方分配）。另一個選項為`拔靴法`"
+
+msgctxt "Descriptives|"
+msgid "Bootstrap confidence interval options"
+msgstr "拔靴法信賴區間選項"
+
+msgctxt "Descriptives|"
+msgid "Bootstrap samples"
+msgstr "拔靴法自助抽樣樣本"
+
+msgctxt "Descriptives|"
+msgid "the number of bootstrap samples to be used."
+msgstr "所使用的拔靴法自助抽樣樣本數。"
+
+msgctxt "Descriptives|"
+msgid "Association matrix"
+msgstr "關聯矩陣"
+
+msgctxt "Descriptives|"
+msgid "Covariance"
+msgstr "共變數"
+
+msgctxt "Descriptives|"
+msgid "Covariance value."
+msgstr "共變數值。"
+
+msgctxt "Descriptives|"
+msgid "Correlation"
+msgstr "相關"
+
+msgctxt "Descriptives|"
+msgid "Pearson's correlation coefficient."
+msgstr "Pearson 積差相關係數。"
+
+msgctxt "Descriptives|"
+msgid "Use"
+msgstr "使用"
+
+msgctxt "Descriptives|"
+msgid "How to deal with missing values?"
+msgstr "缺失值的處理方式？"
+
+msgctxt "Descriptives|"
+msgid "Everything"
+msgstr "全部"
+
+msgctxt "Descriptives|"
+msgid "use all observations, resulting in NA when there are missing values."
+msgstr "使用所有觀察值；若存在缺失值，則結果為 NA。"
+
+msgctxt "Descriptives|"
+msgid "Complete observations"
+msgstr "完整觀察值"
+
+msgctxt "Descriptives|"
+msgid ""
+"missing values are handled by casewise deletion (i.e., only use rows of the "
+"data set that are complete)."
+msgstr ""
+"缺失值採逐案刪除法（完全排除）處理，即僅使用資料集中沒有任何缺失值的完整觀察"
+"列。"
+
+msgctxt "Descriptives|"
+msgid "Pairwise compelete observations"
+msgstr "成對完整觀察值"
+
+msgctxt "Descriptives|"
+msgid ""
+"use all complete pairs of observations on those variables. This can result "
+"in covariance or correlation matrices which are not positive semi-definite."
+msgstr ""
+"使用這些變數的所有成對完整觀察值。此方法可能導致共變數矩陣或相關矩陣不是半正"
+"定矩陣。"
+
+msgctxt "Descriptives|"
+msgid "Values are group midpoints"
+msgstr "數值為組中點"
+
+msgctxt "Descriptives|"
+msgid "Basic Plots"
+msgstr "基本統計圖"
+
+msgctxt "Descriptives|"
+msgid "Distribution plots"
+msgstr "分布圖"
+
+msgctxt "Descriptives|"
+msgid ""
+"For continuous variables, displays a histogram and the fit of a "
+"nonparametric density estimator. For nominal and ordinal variables, displays "
+"a frequency distribution."
+msgstr ""
+"對於連續變數，顯示直方圖及非參數密度估計的擬合結果；對於名義變數與次序變數，"
+"則顯示次數分配。"
+
+msgctxt "Descriptives|"
+msgid "Correlation plots"
+msgstr "相關圖"
+
+msgctxt "Descriptives|"
+msgid ""
+"Displays a matrix of plots between continuous variables, with scatterplots "
+"between the variables in the off-diagonal entries, and histograms and "
+"density plots in the diagonal entries. The line represents the fit of a 1st, "
+"2nd, 3rd, or 4th order polynomial (the selection is based on the Bayesian "
+"information criterion; Schwarz, 1978)."
+msgstr ""
+"顯示連續變數之間的繪圖矩陣：對角線位置顯示直方圖與密度圖，非對角線位置則顯示"
+"變數兩兩之間的散布圖。圖中的線條代表多項式迴歸的擬合結果，可為 1、2、3 或 4 "
+"階多項式；階數依據貝葉斯資訊準則（Bayesian information criterion, BIC；"
+"Schwarz, 1978）選定。"
+
+msgctxt "Descriptives|"
+msgid "Display density"
+msgstr "顯示密度曲線"
+
+msgctxt "Descriptives|"
+msgid "Display rug marks"
+msgstr "顯示地毯圖標記"
+
+msgctxt "Descriptives|"
+msgid "Bin width type"
+msgstr "組距類型"
+
+msgctxt "Descriptives|"
+msgid "Sturges"
+msgstr ""
+
+msgctxt "Descriptives|"
+msgid "Scott"
+msgstr ""
+
+msgctxt "Descriptives|"
+msgid "Doane"
+msgstr ""
+
+msgctxt "Descriptives|"
+msgid "Freedman-Diaconis"
+msgstr ""
+
+msgctxt "Descriptives|"
+msgid "Manual"
+msgstr "自訂"
+
+msgctxt "Descriptives|"
+msgid "Number of bins"
+msgstr "組數 (條數)"
+
+msgctxt "Descriptives|"
+msgid "Interval plots"
+msgstr "區間圖"
+
+msgctxt "Descriptives|"
+msgid ""
+"Displays the arithmetic mean and 95%% confidence interval for the arithmetic "
+"mean."
+msgstr "顯示算術平均數及其 95% 信賴區間。"
+
+msgctxt "Descriptives|"
+msgid "Pie charts"
+msgstr "圓餅圖"
+
+msgctxt "Descriptives|"
+msgid ""
+"Displays the distribution of a variable in a pie chart where each unique "
+"color an part of the pie corresponds to a unique observed value. Pie charts "
+"are not shown for scale variables."
+msgstr ""
+"顯示變數的分布情形，以圓餅圖呈現；每個不同的顏色與扇形區塊代表一個不同的觀察"
+"值。對於尺度變數則不顯示圓餅圖。"
+
+msgctxt "Descriptives|"
+msgid "Dot plots"
+msgstr "點圖"
+
+msgctxt "Descriptives|"
+msgid ""
+"Displays a dot plot, where the width of a dot corresponds to the bin width "
+"and the height of the stacked dots represents the number of observation in "
+"each bin."
+msgstr ""
+"顯示點圖，其中每個點的寬度對應於組距，而堆疊點的高度代表各組距中的觀察值數"
+"量。"
+
+msgctxt "Descriptives|"
+msgid "Q-Q plots"
+msgstr "常態 Q-Q 圖"
+
+msgctxt "Descriptives|"
+msgid "Confidence interval"
+msgstr "信賴區間"
+
+msgctxt "Descriptives|"
+msgid "Categorical Plots"
+msgstr "類別圖"
+
+msgctxt "Descriptives|"
+msgid "Pareto plots"
+msgstr "柏拉圖"
+
+msgctxt "Descriptives|"
+msgid ""
+"Displays the counts of each factor/level within the variable in a descending "
+"order. The y-axis represents the frequency (counts as grey bars) of each "
+"factor/level, the x-axis represents the factors/levels of the variable in an "
+"ordered sequence."
+msgstr ""
+"顯示各因素/水準的次數，並依次數由高至低排列。Y 軸表示次數（以灰色長條呈現），"
+"X 軸表示依序排列的因素/水準。"
+
+msgctxt "Descriptives|"
+msgid ""
+"By default, a cumulative line is drawn indicating the proportional "
+"contribution of each factor. A second vertical axis to the right side of the "
+"graph scales with this cumulative line and represents percentages to enable "
+"the description of the cumulative line."
+msgstr ""
+"預設會繪製累積曲線，以表示各因素的累積比例貢獻。圖形右側會增加第 2 個縱軸，依"
+"累積曲線的尺度標示百分比，以便說明累積曲線。"
+
+msgctxt "Descriptives|"
+msgid ""
+"If \"Pareto rule\" is enabled, the two new lines enable a more precise "
+"assessment of factor/level contribution to the overall contribution (in "
+"percent) by using different input numbers."
+msgstr ""
+"若啟用「柏拉圖法則」，新增的 2 條線可透過設定不同的輸入數值，更精確地評估各因"
+"素/水準對整體貢獻比例（百分比）的影響。"
+
+msgctxt "Descriptives|"
+msgid "Pareto rule"
+msgstr "柏拉圖法則"
+
+msgctxt "Descriptives|"
+msgid "Shift accumulation line"
+msgstr "平移累積線"
+
+msgctxt "Descriptives|"
+msgid ""
+"Shifts the cumulative line so that it starts at the top-right corner of the "
+"first bar instead of in the middle. This corresponds to the traditional "
+"Pareto chart layout."
+msgstr ""
+"將累積線平移，使其從第 1 個長條的右上角開始，而非從長條中央開始。此設定對應於"
+"傳統的柏拉圖圖呈現方式。"
+
+msgctxt "Descriptives|"
+msgid "Tilt x-axis labels"
+msgstr "傾斜 x 軸標籤"
+
+msgctxt "Descriptives|"
+msgid ""
+"Tilts the x-axis labels by 45 degrees to improve readability when there are "
+"many long levels."
+msgstr "將 x 軸標籤傾斜 45 度，以便在有許多較長的水準時提升可讀性。"
+
+msgctxt "Descriptives|"
+msgid "Add count variable"
+msgstr "新增計數變數"
+
+msgctxt "Descriptives|"
+msgid ""
+"Allows you to specify an additional variable that contains the counts for "
+"each category instead of letting the analysis compute frequencies "
+"automatically. This is useful when the data are already aggregated (e.g., "
+"each row represents a category with an associated frequency). If left empty, "
+"counts are calculated directly from the selected variable."
+msgstr ""
+"可指定額外的變數，該變數包含各類別的計數，而非由分析程序自動計算次數。當資料"
+"已經彙整時（例如每列代表一個類別，並具有相對應的次數），此功能相當有用。若留"
+"白，則直接根據所選變數計算次數。"
+
+msgctxt "Descriptives|"
+msgid "Likert plots"
+msgstr "Likert 圖"
+
+msgctxt "Descriptives|"
+msgid ""
+"Displays a horizontally stacked bar chart showing the contribution of levels "
+"within a variable in percent. Order of levels depends on defined order in "
+"the JASP data table. A legend below the graph provides an overview of levels "
+"and their respective colors in the graph."
+msgstr ""
+"顯示水平堆疊長條圖，以百分比呈現變數中各水準的貢獻比例。各水準的排列順序依 "
+"JASP 資料表中所定義的順序而定。圖形下方的圖例列出各水準及其在圖中的相應顏色。"
+
+msgctxt "Descriptives|"
+msgid ""
+"The y-axis represents the variables used, the x-axis represents the "
+"percentages. Percentage contribution of all lower-order (below the middle "
+"level) and higher-order (above the middle level) levels are displayed on "
+"their respective side of the graph."
+msgstr ""
+"y 軸表示所使用的變數，x 軸表示百分比。所有較低階水準（低於中間水準）與較高階"
+"水準（高於中間水準）的貢獻比例，分別顯示於圖形的相應兩側。"
+
+msgctxt "Descriptives|"
+msgid ""
+"The graph displays percentages on the x-axis as positive in both directions. "
+"Reason for the chosen display (in two directions) is the graphs usefulness "
+"in survey research where levels often follow a Likert based order (e.g., "
+"high - low, likely - unlikely, agreement - disagreement). Therefore, the "
+"graph contains a split between levels at their median."
+msgstr ""
+"圖形的 x 軸以正值百分比呈現，並同時向左右 2 個方向延伸。採用雙向呈現的原因，"
+"是此圖特別適合用於問卷研究，其中各水準通常具有 Likert 量尺的順序，例如「高－"
+"低」、「可能－不可能」或「同意－不同意」。因此，圖形會以各水準的中位數為界，"
+"將水準分為左右 2 側呈現。"
+
+msgctxt "Descriptives|"
+msgid ""
+"The number of variable levels determines the number of layers displayed. "
+"Layers represent the percentage distribution of the levels of the variable "
+"under investigation."
+msgstr ""
+"變數水準的數量決定所顯示的層數。每一層代表所分析變數各水準的百分比分布。"
+
+msgctxt "Descriptives|"
+msgid ""
+"If the variables contain an uneven amount of levels, the middle level is "
+"displayed as a grey block in the middle of the stacked bar with its "
+"percentage contribution on top."
+msgstr ""
+"若變數包含奇數個水準，則中間水準會以灰色區塊顯示於堆疊長條圖的中央，並在其上"
+"方標示該水準的百分比貢獻。"
+
+msgctxt "Descriptives|"
+msgid "Assume all variables share the same levels"
+msgstr "假設所有變數具有相同的水準"
+
+msgctxt "Descriptives|"
+msgid "Adjustable font size for vertical axis"
+msgstr "可調整垂直軸的字型大小"
+
+msgctxt "Descriptives|"
+msgid "Normal"
+msgstr "常態"
+
+msgctxt "Descriptives|"
+msgid "Small"
+msgstr "小"
+
+msgctxt "Descriptives|"
+msgid "Medium"
+msgstr "中"
+
+msgctxt "Descriptives|"
+msgid "Large"
+msgstr "大"
+
+msgctxt "Descriptives|"
+msgid "Customizable Plots"
+msgstr "可自訂的圖形"
+
+msgctxt "Descriptives|"
+msgid "Boxplots"
+msgstr "箱形圖"
+
+msgctxt "Descriptives|"
+msgid ""
+"For continuous variables, displays a boxplot. Optionally, the outliers are "
+"labelled. Outliers are based on the interquartile range (IQR), i.e., [25th "
+"percentile] - 1.5 × IQR and [75th percentile] + 1.5 × IQR. Can also display "
+"in color, and has selectable boxplot, violin, and jitter elements for "
+"displaying the distribution of the data. This can be split by a categorical "
+"variable such as experimental condition."
+msgstr ""
+"對連續變數顯示箱形圖。可選擇是否標示離群值。離群值根據四分位距（IQR）判定，即"
+"低於 第 25 百分位數 − 1.5 × IQR 或高於 第 75 百分位數 + 1.5 × IQR 的觀察值。"
+"亦可使用顏色呈現，並可選擇箱形圖、小提琴圖（violin plot）及抖動圖（jitter "
+"plot）等元素，以呈現資料分布。此圖也可以依類別變數進行分組，例如依實驗條件分"
+"組。"
+
+msgctxt "Descriptives|"
+msgid "Boxplot element"
+msgstr "箱形圖元素"
+
+msgctxt "Descriptives|"
+msgid "Violin element"
+msgstr "小提琴圖元素"
+
+msgctxt "Descriptives|"
+msgid "Jitter element"
+msgstr "抖動圖元素"
+
+msgctxt "Descriptives|"
+msgid "Use color palette"
+msgstr "使用色彩調色盤"
+
+msgctxt "Descriptives|"
+msgid "Label outliers"
+msgstr "標示離群值"
+
+msgctxt "Descriptives|"
+msgid "Scatter plots"
+msgstr "散布圖"
+
+msgctxt "Descriptives|"
+msgid "Graph above scatter plot"
+msgstr "在散布圖上方繪製圖形"
+
+msgctxt "Descriptives|"
+msgid "Density"
+msgstr "密度"
+
+msgctxt "Descriptives|"
+msgid "Histogram"
+msgstr "直方圖"
+
+msgctxt "Descriptives|"
+msgid "None"
+msgstr "不顯示統計圖"
+
+msgctxt "Descriptives|"
+msgid "Graph right of scatter plot"
+msgstr "在散布圖右側繪製圖形"
+
+msgctxt "Descriptives|"
+msgid "Add regression line"
+msgstr "新增迴歸線"
+
+msgctxt "Descriptives|"
+msgid "Linear"
+msgstr "直線"
+
+msgctxt "Descriptives|"
+msgid "Smooth"
+msgstr "平滑線"
+
+msgctxt "Descriptives|"
+msgid "Show confidence interval"
+msgstr "顯示信賴區間"
+
+msgctxt "Descriptives|"
+msgid "Show legend"
+msgstr "顯示圖例"
+
+msgctxt "Descriptives|"
+msgid "Frequency plots"
+msgstr "次數圖"
+
+msgctxt "Descriptives|"
+msgid ""
+"visualizes data distributions, adapting to the type of variable selected. "
+"For scale variables, it generates histograms or density plots to show "
+"continuous data distributions. For categorical variables, it creates bar "
+"plots displaying counts or proportions of each category."
+msgstr ""
+"對連續變數，產生直方圖或密度圖，以呈現連續資料的分布；對類別變數，產生長條"
+"圖，以顯示各類別的次數或比例。"
+
+msgctxt "Descriptives|"
+msgid "Separate frequencies:"
+msgstr "分開計算次數："
+
+msgctxt "Descriptives|"
+msgid "Type for scale variables:"
+msgstr "尺度變數類型："
+
+msgctxt "Descriptives|"
+msgid "Whether to display a density plot or histogram."
+msgstr "是否顯示密度圖或直方圖。"
+
+msgctxt "Descriptives|"
+msgid "How to combine separate frequencies"
+msgstr "如何合併分開計算的次數"
+
+msgctxt "Descriptives|"
+msgid "Options for separate bins of the histogram"
+msgstr "直方圖分開組距的選項"
+
+msgctxt "Descriptives|"
+msgid "Stack"
+msgstr "堆疊"
+
+msgctxt "Descriptives|"
+msgid ""
+"Stack: Bars are stacked vertically, combining counts across categories "
+"within each bin."
+msgstr "堆疊：長條會垂直堆疊，將每個組距內各類別的次數合併呈現。"
+
+msgctxt "Descriptives|"
+msgid "Identity"
+msgstr "重疊"
+
+msgctxt "Descriptives|"
+msgid ""
+"Identity: Bars are layered on top of each other, with transparency often "
+"used to distinguish overlapping data."
+msgstr "重疊：長條彼此重疊，通常使用透明度來區分重疊的資料。"
+
+msgctxt "Descriptives|"
+msgid "Dodge"
+msgstr "並排"
+
+msgctxt "Descriptives|"
+msgid ""
+"Dodge: Bars are placed side-by-side, allowing for easy comparison of "
+"different categories within each bin."
+msgstr "並排：長條並排顯示，方便比較每個組距內不同類別的資料。"
+
+msgctxt "Descriptives|"
+msgid "Type for categorical variables:"
+msgstr "類別變數類型："
+
+msgctxt "Descriptives|"
+msgid "Counts"
+msgstr "次數"
+
+msgctxt "Descriptives|"
+msgid "Proportions"
+msgstr "比例"
+
+msgctxt "Descriptives|"
+msgid "Conditional proportions"
+msgstr "條件比例"
+
+msgctxt "Descriptives|"
+msgid ""
+"Display counts, proportions, or conditional proportions (conditional for "
+"each category on the x-axis)."
+msgstr "顯示次數、比例或條件比例（以 x 軸上的各類別為條件）。"
+
+msgctxt "Descriptives|"
+msgid "Transparency"
+msgstr "透明度"
+
+msgctxt "Descriptives|"
+msgid "Tile heatmaps for selected variables"
+msgstr "為所選變數繪製方格熱圖"
+
+msgctxt "Descriptives|"
+msgid "Horizontal axis:"
+msgstr "水平軸："
+
+msgctxt "Descriptives|"
+msgid "Vertical axis:"
+msgstr "垂直軸："
+
+msgctxt "Descriptives|"
+msgid "Width to height ratio of tiles"
+msgstr "方格的寬高比"
+
+msgctxt "Descriptives|"
+msgid "Display value"
+msgstr "顯示數值"
+
+msgctxt "Descriptives|"
+msgid "For scale variables"
+msgstr "針對尺度變數"
+
+msgctxt "Descriptives|"
+msgid "Mean"
+msgstr "平均數"
+
+msgctxt "Descriptives|"
+msgid "Value itself"
+msgstr "數值本身"
+
+msgctxt "Descriptives|"
+msgid "Number of observations"
+msgstr "觀察值數"
+
+msgctxt "Descriptives|"
+msgid "For nominal and ordinal variables"
+msgstr "針對名義與次序變數"
+
+msgctxt "Descriptives|"
+msgid "Relative text size"
+msgstr "相對文字大小"
+
+msgctxt "Descriptives|"
+msgid "Display legend"
+msgstr "顯示圖例"
+
+msgctxt "Descriptives|"
+msgid "Tables"
+msgstr "表"
+
+msgctxt "Descriptives|"
+msgid "Frequency tables"
+msgstr "次數表"
+
+msgctxt "Descriptives|"
+msgid "Frequency Tables (nominal and ordinal variables)"
+msgstr "次數表（名義與次序變數）"
+
+msgctxt "Descriptives|"
+msgid "Displays a frequency table for each variable."
+msgstr "每個變數的次數表。"
+
+msgctxt "Descriptives|"
+msgid "Maximum distinct values"
+msgstr "最大不同值數"
+
+msgctxt "Descriptives|"
+msgid "Stem and leaf tables"
+msgstr "莖葉圖"
+
+msgctxt "Descriptives|"
+msgid "Displays the spread of a variable."
+msgstr "顯示變數的分散程度。"
+
+msgctxt "Descriptives|"
+msgid "Stem: the first digit(s)."
+msgstr "莖：最前面的位數。"
+
+msgctxt "Descriptives|"
+msgid "Leaf: the first digit after the stem."
+msgstr "葉：莖之後的第 1 個位數。"
+
+msgctxt "Descriptives|"
+msgid "scale"
+msgstr "縮放"
+
+msgctxt "Descriptives|"
+msgid ""
+"The scale parameter controls how much the table is expanded. For example, "
+"scale = 2 will cause the table to be roughly twice as long as the default "
+"(scale = 1)."
+msgstr ""
+"縮放參數控制表格的展開程度。例如，縮放 = 2 會使表格長度約為預設值（縮放 = 1）"
+"的 2 倍。"
+
+msgctxt "Descriptives|"
+msgid ""
+"Displays the individual observations as points, jittered horizontally to "
+"reduce overlap; their vertical position is unchanged, so each point still "
+"shows its exact value."
+msgstr ""
+"以點表示個別觀察值，並在水平方向加入抖動以減少重疊；垂直位置保持不變，因此每"
+"個點仍代表其確切值。"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid ""
+"Optional. Complete numeric values order observations from smallest to "
+"largest, regardless of gaps. Complete, unambiguous dates and times order "
+"observations chronologically. Use 'YYYY-MM-DD' for dates or 'YYYY-MM-DD "
+"HH:MM:SS' for dates with times; seconds can be omitted. All variables stay "
+"aligned, and spreadsheet row order is unchanged. Tied values retain "
+"spreadsheet row order. If any value is missing or cannot be interpreted, or "
+"dates are ambiguous, Time is ignored for the entire analysis and a warning "
+"is shown. Leave Time empty to use spreadsheet row order. Successive "
+"observations are modeled as equally spaced steps; no rows are added for gaps "
+"in Time."
+msgstr ""
+"選填。完整的數值會依數值大小由小至大排序觀察值，不論其間是否有間隔。完整且無"
+"歧異的日期與時間會依時間先後排序觀察值。日期請使用「YYYY-MM-DD」，含時間的日"
+"期請使用「YYYY-MM-DD HH:MM:SS」；秒可省略。所有變數會保持對齊，試算表的列順序"
+"維持不變。數值相同者會保留試算表的列順序。若有任何數值缺失或無法解讀，或日期"
+"具歧異，則整個分析將忽略「時間」並顯示警告。將「時間」留空以使用試算表的列順"
+"序。相鄰觀察值會建模為等距的步驟；不會為「時間」中的間隔新增列。"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid ""
+"Selects an inclusive range of observations for analysis. Row number refers "
+"to original spreadsheet rows, even when Time changes the analysis order. "
+"Time index filters numeric Time values, including negative values and "
+"decimals. Date filters interpreted dates and times. Date filters use UTC. A "
+"date-only End includes the entire day; an End with a time uses that exact "
+"cutoff. Time or date filtering requires a usable Time variable; otherwise, "
+"select Row number or disable filtering."
+msgstr ""
+"選取一段含頭尾的觀察值範圍進行分析。列號指的是原始試算表的列，即使「時間」改"
+"變了分析順序亦然。時間索引會篩選數值型的「時間」值，包含負值與小數。日期篩選"
+"則會解讀日期與時間。日期篩選使用 UTC。僅含日期的結束值會包含當日整天；含時間"
+"的結束值則以該確切時點為截止。使用時間或日期篩選需要有可用的「時間」變數；否"
+"則請選取列號或停用篩選。"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Use the longest complete segment"
+msgstr "使用最長完整區段"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid ""
+"Applies only to this calculation. Listwise exclusion removes missing "
+"observations and treats the remaining observations as consecutive time "
+"steps, ignoring any internal gaps. Use the longest complete segment selects "
+"the longest consecutive run without missing values, using the earliest run "
+"when tied. When observations are omitted, a note reports the observations "
+"used and any effect on time spacing. The original data and saved values are "
+"unchanged."
+msgstr ""
+"僅適用於此計算。完全排除法會移除缺失的觀察值，並將剩餘觀察值視為連續的時間步"
+"驟，忽略任何內部間隔。「使用最長完整區段」會選取最長且不含缺失值的連續區段，"
+"若長度相同則採用最早出現的區段。當有觀察值被略過時，會以註記說明所使用的觀察"
+"值及對時間間距的任何影響。原始資料與已儲存的值維持不變。"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Exclude cases listwise"
+msgstr "完全排除個案"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Missing values"
+msgstr "缺失值"
