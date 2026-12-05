@@ -76,7 +76,7 @@ const Settings::Setting Settings::Values[] = {
 	{"cranRepositoryURL",			"https://cloud.r-project.org"},
 	{"moduleLibraryURL",			"https://module-library.jasp-stats.org"},
 	{"userHasGitHubAccount",		false},
-	{"preferredLanguage",			"en"},
+	{"preferredLanguage",			"bo"}, // Tibetan by default; saved preferences still take precedence.
 	{"preferredCountry",			QLocale::World},
 	{"useAlternativeLocale",		true},
 	{"alternativeLocLanguage",		QLocale(QLocale::English, QLocale::UnitedStates).nativeLanguageName() },

@@ -61,13 +61,13 @@ The migration would be:
 1. **Fork `jasp-desktop` and choose a stable baseline.**
 2. **Import selected modules as subtrees**, pinned to compatible commits. For example:
 
-   ```bash
-   git subtree add \
-     --prefix=modules/jaspDescriptives \
-     https://github.com/jasp-stats/jaspDescriptives.git \
-     <compatible-commit> \
-     --squash
-   ```
+    ```bash
+    git subtree add \
+      --prefix=modules/jaspDescriptives \
+      https://github.com/jasp-stats/jaspDescriptives.git \
+      <compatible-commit> \
+      --squash
+    ```
 
 3. **Change the build to package these local module sources.** This is the essential integration work: importing the directories alone won’t make Desktop use them. The installer must bundle your local modules rather than download upstream versions.
 4. **Include the required shared JASP packages**, such as `jaspBase` and `jaspGraphs`, where you need their source under your control. Keep ordinary third-party R libraries as pinned build dependencies rather than copying every library into the repository.
