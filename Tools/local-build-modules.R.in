@@ -13,7 +13,7 @@ modules <- file.path(MODULES_SOURCE_ROOT, modules)
 workdir <- file.path(MODULES_DIR, 'jaspLocalBuildWorkdir')
 toolLibpath <- file.path(workdir, 'toolLibpath')
 dir.create(toolLibpath, recursive=TRUE)
-.libPaths(toolLibpath)
+.libPaths(c(toolLibpath, "@JASP_MODULE_BUNDLE_MANAGER_LIBRARY@"))
 
 
 if (!require("remotes", quietly=TRUE))
@@ -22,13 +22,16 @@ remotes::install_github("jasp-stats/jaspModuleTools")
 
 f <- function(mod) {
     jaspModuleTools::compile(mod, workdir=workdir, createBundle=FALSE)
-    modlib <- file.path(workdir, basename(mod))
+    name <- basename(mod)
+    modlib <- file.path(workdir, name)
+    version <- read.dcf(file.path(modlib, name, "DESCRIPTION"), fields="Version")[1, 1]
     module_libs <- file.path(MODULES_DIR, 'module_libs')
-    target <- file.path(module_libs, basename(mod))
+    target <- file.path(module_libs, name)
 
     if(dir.exists(target)) unlink(target, recursive=TRUE)
     dir.create(target, recursive = TRUE)
-    file.copy(modlib, module_libs, recursive=TRUE)
+    if (!file.copy(modlib, module_libs, recursive=TRUE))
+        stop("Could not copy module library: ", modlib)
 
     if (Sys.info()[['sysname']] == 'Darwin') {  
         print("Patching and Signing all Module binaries")
@@ -36,5 +39,11 @@ f <- function(mod) {
         jaspEngineCall     <- paste0(jaspEngineLocation, ' "', target ,'"')
         system(jaspEngineCall)
     }
+
+    # Desktop discovers bundled modules through these manifests.
+    manifests <- file.path(MODULES_DIR, "manifests")
+    dir.create(manifests, recursive=TRUE, showWarnings=FALSE)
+    rjson::toJSON(list(name=name, version=version)) |>
+        writeLines(file.path(manifests, paste0(name, ".json")))
 }
 sapply(modules, f)
