@@ -1,0 +1,1371 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: JASP 0.9.2\n"
+"POT-Creation-Date: 2026-11-28 02:38\n"
+"PO-Revision-Date: 2026-10-02 19:20+0000\n"
+"Last-Translator: ecadrian <ecadrian@hotmail.com>\n"
+"Language-Team: Spanish <https://hosted.weblate.org/projects/jasp/jaspanova-r/"
+"es/>\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.10\n"
+
+msgid ""
+"The WLS weights contain negative and/or zero values.<br><br>(only positive "
+"WLS weights allowed)."
+msgstr ""
+"Las ponderaciones MCP (WLS) contienen valores negativos y/o nulos. <br><br> "
+"(Solo se admiten ponderaciones positivas)."
+
+msgid ""
+"Singular fit encountered; one or more predictor variables are a linear "
+"combination of other predictor variables"
+msgstr ""
+"Se encontró un ajuste raro; alguna(s) variable(s) predictora(s) es(son) una "
+"combinación lineal de otras variables predictoras"
+
+msgid ""
+"Residual sum of squares is 0; this might be due to extremely low variance of "
+"your dependent variable"
+msgstr ""
+"La suma de errores cuadrados es 0; esto podría deberse a una varianza "
+"extremadamente baja de la variable dependiente"
+
+msgid "An error occurred while computing the ANOVA: %s"
+msgstr "Se produjo un fallo al calcular el ANOVA:%s"
+
+msgid ""
+"Your design contains empty cells. Please try a different type of sum of "
+"squares or remove an interaction effect from the model."
+msgstr ""
+"Su diseño contiene celdas vacías. Por favor, pruebe con un tipo diferente de "
+"suma de cuadrados o elimine del modelo un efecto de interacción."
+
+msgid ""
+"The Welch correction could not be computed because '%1$s' has zero variance "
+"after grouping on the following level(s) of '%2$s': %3$s"
+msgstr ""
+"No se puede calcular la corrección de Welch porque '%1$s' tiene varianza "
+"nula, después de la agrupación en los siguientes niveles de '%2$s': %3$s"
+
+msgid ""
+"Due to empty cells in the design, only %1$s of %2$s effects are estimable."
+msgstr ""
+"Debido a las celdas vacías del diseño, solo pueden estimarse %1$s de %2$s "
+"efectos."
+
+msgid ""
+"Some higher-order interaction effects cannot be assessed and are therefore "
+"omitted."
+msgstr ""
+"Algunos efectos de interacción de nivel superior no pueden evaluarse, por lo "
+"que se omiten."
+
+msgid "ANOVA"
+msgstr "ANOVA"
+
+msgid "ANCOVA"
+msgstr "ANCOVA"
+
+msgid "Homogeneity Correction"
+msgstr "Corrección de Homogeneidad"
+
+msgid "Cases"
+msgstr "Casos"
+
+msgid "Sum of Squares"
+msgstr "Suma de Cuadrados"
+
+msgid "df"
+msgstr "gl"
+
+msgid "Mean Square"
+msgstr "Cuadrado Medio"
+
+msgid "F"
+msgstr "F"
+
+msgid "p"
+msgstr "p"
+
+msgid "VS-MPR%s"
+msgstr "VS-MPR%s"
+
+msgid "%s%% CI for η²"
+msgstr "IC del %s%% para η²"
+
+msgid "Lower"
+msgstr "Inferior"
+
+msgid "Upper"
+msgstr "Superior"
+
+msgid "%s%% CI for η²ₚ"
+msgstr "IC del %s%% para η²ₚ"
+
+msgid "%s%% CI for ω²"
+msgstr "IC del %s%% para ω²"
+
+msgid "%s%% CI for ω²ₚ"
+msgstr "IC del %s%% para ω²ₚ"
+
+msgid ""
+"The Brown-Forsythe and Welch corrections are only available for one-way ANOVA"
+msgstr ""
+"Las correcciones de Brown-Forsythe y de Welch solo están disponibles para "
+"ANOVA de un factor"
+
+msgid "Contrast Tables"
+msgstr "Tablas de Contrastes"
+
+msgid "%1$s Contrast - %2$s"
+msgstr "%1$s Contraste - %2$s"
+
+msgid ""
+"Insufficient data to estimate full model/contrasts. Likely empty cells in "
+"between-subjects design (i.e., bad data structure)"
+msgstr ""
+"Datos insuficientes para estimar modelos/contrastes completamente. "
+"Probablemente hay celdas vacías en el diseño entre-sujetos (i.e. estructura "
+"de datos incorrecta)"
+
+msgid "Please specify an additional contrast."
+msgstr "Por favor, especifique un contraste adicional."
+
+msgid "Wrong number of custom contrast matrix rows."
+msgstr "Número incorrecto de filas de la matriz de contraste personalizada."
+
+msgid "Please specify non-zero contrast weights."
+msgstr "Por favor, especifique ponderaciones de contraste no nulas."
+
+msgid "Post Hoc Tests"
+msgstr "Contrastes Post-hoc"
+
+msgid "Standard (HSD)"
+msgstr "Estándar (DSH, HSD)"
+
+msgid "Standard"
+msgstr "Estándar"
+
+msgid "Results are averaged over the levels of: %s"
+msgstr "Los resultados se promedian sobre los niveles de: %s"
+
+msgid "Some parameters were not estimable due to missingness."
+msgstr "Algunos parámetros no eran estimables por falta de datos."
+
+msgid "Mean Difference and Cohen's d estimates"
+msgstr "Estimaciones de la Diferencia de medias y d de Cohen"
+
+msgid "Mean Difference estimates"
+msgstr "Estimaciones de la Diferencia de Medias"
+
+msgid ""
+"Bootstrapping based on %1$s replicates. %2$s are based on the median of the "
+"bootstrap distribution."
+msgstr ""
+"Bootstrapping basado en %1$s repeticiones. %2$s está basada en la mediana de "
+"la distribución con Bootstrap."
+
+msgid "Bias corrected accelerated."
+msgstr "Sesgo corregido acelerado."
+
+msgid "Bootstrapping Post Hoc Test"
+msgstr "Contraste Post-hoc con Bootstrapping"
+
+msgid ""
+"Some confidence intervals could not be computed.\n"
+"Possibly too few bootstrap replicates."
+msgstr ""
+"No se pueden calcular algunos intervalos de confianza.\n"
+"Posiblemente por muy pocas repeticiones del bootstrap."
+
+msgid "Games-Howell"
+msgstr "Games-Howell"
+
+msgid "Games-Howell Post Hoc Comparisons - %s"
+msgstr "Comparaciones Post-hoc de Games-Howell - %s"
+
+msgid "Comparison"
+msgstr "Comparación"
+
+msgid "Mean Difference"
+msgstr "Diferencia de Medias"
+
+msgid "%.0f%% CI for Mean Difference"
+msgstr "IC del %.0f %% para la Diferencia de Medias"
+
+msgid "p<sub>tukey</sub>"
+msgstr "p<sub>Tukey</sub>"
+
+msgid "Results based on uncorrected means."
+msgstr "Resultados basados en medias sin corregir."
+
+msgid "Dunnett"
+msgstr "Dunnett"
+
+msgid "Dunnett Post Hoc Comparisons - %s"
+msgstr "Comparaciones Post-hoc de Dunnett - %s"
+
+msgid "%s%% CI for Mean Difference"
+msgstr "IC del %s%% para la Diferencia de Medias"
+
+msgid "p<sub>Dunnett</sub>"
+msgstr "p<sub>Dunnett</sub>"
+
+msgid ""
+"Confidence interval is too narrow, please select a different confidence "
+"level."
+msgstr ""
+"El intervalo de confianza es demasiado estrecho, por favor, seleccione un "
+"nivel de confianza diferente."
+
+msgid "Assumption Checks"
+msgstr "Verificaciones de supuestos"
+
+msgid "Test for Equality of Variances (Levene's)"
+msgstr "Contraste de Igualdad de Varianzas (de Levene)"
+
+msgid "df1"
+msgstr "gl1"
+
+msgid "df2"
+msgstr "gl2"
+
+msgid ""
+"F-value equal to zero indicating perfect fit.<br><br>(Levene's tests on an "
+"essentially perfect fit are unreliable)"
+msgstr ""
+"Valor de F igual a cero, indicando un ajuste perfecto.<br><br>(Los "
+"contrastes de Levene sobre un ajuste esencialmente perfecto no son fiables)"
+
+msgid "Marginal Means"
+msgstr "Medias Marginales"
+
+msgid "Bootstrapping Marginal Means"
+msgstr "Medias Marginales con Bootstrapping"
+
+msgid ""
+"Some confidence intervals could not be computed. Possibly too few bootstrap "
+"replicates."
+msgstr ""
+"No se pueden calcular algunos intervalos de confianza. Posiblemente por muy "
+"pocas repeticiones del bootstrap."
+
+msgid "Bootstrapping based on %s replicates."
+msgstr "Bootstrapping basado en %s repeticiones."
+
+msgid "Simple Main Effects"
+msgstr "Efectos Principales Simples"
+
+msgid "Simple Main Effects - %s"
+msgstr "Efectos Principales Simples - %s"
+
+msgid "Level of %s"
+msgstr "Nivel de %s"
+
+msgid "Not enough observations in cells %s."
+msgstr "Observaciones insuficientes en las celdas %s."
+
+msgid "Kruskal-Wallis Test"
+msgstr "Contraste de Kruskal-Wallis"
+
+msgid "Factor"
+msgstr "Factor"
+
+msgid "Statistic"
+msgstr "Estadístico"
+
+msgid "Rank %s"
+msgstr "Rango %s"
+
+msgid "%1$i%% CI for Rank %2$s"
+msgstr "IC del %1$i%% para el Rango %2$s"
+
+#, fuzzy
+msgid ""
+"Tests are conducted separately for each factor, without accounting for the "
+"other factors or covariates."
+msgstr ""
+"Los contrastes se realizan por separado para cada variable, sin considerar "
+"efectos multivariantes."
+
+msgid "Dunn"
+msgstr "Dunn"
+
+msgid "Dunn's Post Hoc Comparisons - %s"
+msgstr "Comparaciones Post-hoc de Dunn - %s"
+
+msgid "W<sub>i</sub>"
+msgstr "W<sub>i</sub>"
+
+msgid "W<sub>j</sub>"
+msgstr "W<sub>j</sub>"
+
+msgid "r<sub>rb</sub>"
+msgstr "r<sub>rb</sub>"
+
+msgid "p<sub>Bonf</sub>"
+msgstr "p<sub>Bonf</sub>"
+
+msgid "p<sub>Holm</sub>"
+msgstr "p<sub>Holm</sub>"
+
+msgid "Rank-biserial correlation based on individual Mann-Whitney tests."
+msgstr ""
+"Correlación de rango biserial basada en contrastes de Mann-Whitney "
+"individuales."
+
+msgid ""
+"Error while loading data. Please verify your repeated measures observations."
+msgstr ""
+"Fallo al cargar datos. Por favor, verifique sus observaciones de medidas "
+"repetidas."
+
+msgid ""
+"Data set too big for univariate follow-up test. Try unselecting \"Pool error "
+"term for follow-up tests\" in the Model tab."
+msgstr ""
+"Conjunto de datos demasiado grande para el contraste univariante sucesivo. "
+"Intente anular la selección de \"Agrupar términos de error para los "
+"contrastes sucesivos\" en la pestaña del Modelo."
+
+msgid ""
+"Some parameters are not estimable, most likely due to empty cells of the "
+"design."
+msgstr ""
+"Algunos parámetros no son estimables, probablemente debido a celdas vacías "
+"del diseño."
+
+msgid "Greenhouse-Geisser"
+msgstr "Greenhouse-Geisser"
+
+msgid "Huynh-Feldt"
+msgstr "Huynh-Feldt"
+
+msgid "None"
+msgstr "Ninguna"
+
+msgid "Between Subjects Effects"
+msgstr "Efectos Entre Sujetos"
+
+msgid "%s<sub>G</sub>"
+msgstr "%s<sub>G</sub>"
+
+msgid "Within Subjects Effects"
+msgstr "Efectos Dentro de los Sujetos"
+
+msgid "Sphericity Correction"
+msgstr "Corrección de Esfericidad"
+
+msgid "Sphericity corrections not available for factors with 2 levels."
+msgstr ""
+"Las correcciones de Esfericidad no están disponibles para factores con 2 "
+"niveles."
+
+msgid ""
+"Mauchly's test of sphericity indicates that the assumption of sphericity is "
+"violated (p < .05)."
+msgstr ""
+"El contraste de Esfericidad de Mauchly indica que no se cumple el supuesto "
+"de esfericidad (p <.05)."
+
+msgid ""
+"Cannot perform homogeneity tests because there are no between subjects "
+"factors specified."
+msgstr ""
+"No se pueden realizar los contrastes de Homogeneidad porque no están "
+"especificados los factores entre sujetos."
+
+msgid "Test of Sphericity"
+msgstr "Contraste de Esfericidad"
+
+msgid "Mauchly's W"
+msgstr "W de Mauchly"
+
+msgid "Approx. %s"
+msgstr "Aprox. %s"
+
+msgid "p-value"
+msgstr "Valor P"
+
+msgid "Greenhouse-Geisser %s"
+msgstr "Greenhouse-Geisser %s"
+
+msgid "Huynh-Feldt %s"
+msgstr "Huynh-Feldt %s"
+
+msgid "Lower Bound %s"
+msgstr "Límite Inferior %s"
+
+msgid ""
+"Cannot perform sphericity tests because there are only two levels of the RM "
+"factor, or because the SSP matrix is singular."
+msgstr ""
+"No se pueden realizar los contrastes de Esfericidad porque solo hay dos "
+"niveles del factor MR, o porque la matriz SSP es singular."
+
+msgid ""
+"%s corrected p-values are not appropriate for repeated measures post-hoc "
+"tests (Maxwell, 1980; Field, 2012)."
+msgstr ""
+"Los valores P corregidos de %s no son apropiados para contrastes Post-hoc de "
+"medidas repetidas (Maxwell, 1980; Field, 2012)."
+
+msgid "Bootstrapping based on %s successful replicates."
+msgstr "Bootstrapping basado en %s réplicas acertadas."
+
+msgid "Nonparametrics"
+msgstr "No Paramétricos"
+
+msgid "Friedman Test"
+msgstr "Contraste de Friedman"
+
+msgid "Χ²<sub>F</sub>"
+msgstr "Χ²<sub>F</sub>"
+
+msgid "Kendall's W"
+msgstr "W de Kendall"
+
+#, fuzzy
+msgid "Please specify appropriate terms for the Friedman test."
+msgstr ""
+"Por favor, especifique los términos adecuados para el contraste de Friedman/"
+"Durbin."
+
+msgid ""
+"Not an unreplicated complete block design. The Friedman test is only "
+"available as an alternative to one-way RM ANOVA."
+msgstr ""
+"No es un diseño de bloques completo sin repetir. El contraste de Friedman "
+"solo está disponible como alternativa al ANOVA de MR de un factor."
+
+#, fuzzy
+msgid ""
+"Tests are conducted over all subjects, without accounting for between "
+"subjects factors or covariates."
+msgstr ""
+"Los contrastes se realizan por separado para cada variable, sin considerar "
+"efectos multivariantes."
+
+msgid "Conover Test"
+msgstr "Contraste de Conover"
+
+msgid "Conover's Post Hoc Comparisons - %s"
+msgstr "Comparaciones Post-hoc de Conover - %s"
+
+msgid "T-Stat"
+msgstr "Estadístico-T"
+
+msgid "Grouped by %s."
+msgstr "Agrupado según %s."
+
+msgid "Rank-biserial correlation based on individual signed-rank tests."
+msgstr ""
+"Correlación biserial de rango basada en contrastes de rangos de signos "
+"individuales."
+
+msgid "Moderator factors must also appear in the model terms!"
+msgstr ""
+"¡Los factores de moderación deben aparecer también en los elementos del "
+"modelo!"
+
+msgid "Infinity found in repeated measures cells."
+msgstr "Encontrado el infinito en celdas de medidas repetidas."
+
+msgid "Number of observations is < %s in repeated measures cells"
+msgstr "El número de observaciones es < %s en las celdas de medidas repetidas"
+
+msgid "The variance in the repeated measures cells is 0."
+msgstr "La varianza en las celdas de medidas repetidas es 0."
+
+msgid "Duplicate variables encountered in repeated measures cells, %s"
+msgstr "Se encontraron variables duplicadas en celdas de medidas repetidas, %s"
+
+msgid "Duplicate variables encountered in %s"
+msgstr "Se encontraron variables duplicadas en %s"
+
+msgid "Duplicate participant column added to model terms, %s"
+msgstr "Columna partícipe duplicada añadida a los elementos del modelo, %s"
+
+msgid ""
+"The interaction effect of %1$s has no observations for the combination(s): "
+"%2$s. Please adjust the model and remove any interactions with missing cells"
+msgstr ""
+"El efecto de la interacción de %1$s no tiene observaciones para la(s) "
+"combinación(es): %2$s. Por favor, ajusta el modelo y elimina cualquier "
+"interacción con celdas ausentes"
+
+msgid ""
+"The interaction effect of %1$s has no observations for the combination(s): "
+"%2$s. Only the first 10 missing combinations are shown. Please adjust the "
+"model and remove any interactions with missing cells"
+msgstr ""
+"El efecto de la interacción de %1$s no tiene observaciones para la(s) "
+"combinación(es): %2$s. Solo se muestran las 10 primeras combinaciones "
+"ausentes. Por favor, ajusta el modelo y elimina cualquier interacción con "
+"celdas ausentes"
+
+msgid "Bayes factor is undefined -- all effects are specified as nuisance."
+msgstr ""
+"El factor de Bayes no está definido -- todos los efectos se especifican "
+"molestos."
+
+msgid "Null model"
+msgstr "Modelo nulo"
+
+msgid "Null model (incl. %s)"
+msgstr "Modelo nulo (incl. %s)"
+
+msgid "Computing Bayes factors"
+msgstr "Calculando los factores de Bayes"
+
+msgid ""
+"The Laplace approximation is faster but also less accurate than the "
+"automatic method. This is fine when exploring the data and obtaining a rough "
+"estimate. However, we recommend using the automatic integration method to "
+"obtain the final results."
+msgstr ""
+"La aproximación de Laplace es más rápida pero también menos precisa que el "
+"método automático. Es adecuada para explorar los datos y obtener una "
+"estimación aproximada. Sin embargo, recomendamos utilizar el método de "
+"integración automático para obtener los resultados finales."
+
+msgid "The Laplace approximation does not always provide an error estimate."
+msgstr ""
+"La aproximación de Laplace no siempre proporciona una estimación del error."
+
+msgid ""
+"Bayes factor could not be computed for model: %1$s.\n"
+"The error message was: %2$s."
+msgstr ""
+"No se puede calcular el factor de Bayes para el modelo: %1$s.\n"
+"El mensaje de fallo fue: %2$s."
+
+msgid ""
+"All models include %s, and random slopes for all repeated measures factors."
+msgstr ""
+"Todos los modelos incluyen %s, y pendientes aleatorias para todos los "
+"factores de medidas repetidas."
+
+msgid "Random slopes for repeated measures factors are excluded."
+msgstr ""
+"Se excluyen las pendientes aleatorias para los factores de medidas repetidas."
+
+msgid "All models include %s."
+msgstr "Todos los modelos incluyen %s."
+
+msgid "Analysis of Effects - %s"
+msgstr "Análisis de los Efectos - %s"
+
+msgid "Analysis of Effects"
+msgstr "Análisis de los Efectos"
+
+msgid "Log(BF<sub>incl</sub>)"
+msgstr "Log(FB<sub>incl</sub>)"
+
+msgid "BF<sub>excl</sub>"
+msgstr "FB<sub>excl</sub>"
+
+msgid "BF<sub>incl</sub>"
+msgstr "FB<sub>incl</sub>"
+
+msgid "Effects"
+msgstr "Efectos"
+
+msgid "P(incl)"
+msgstr "P(incl)"
+
+msgid "P(excl)"
+msgstr "P(excl)"
+
+msgid "P(incl|data)"
+msgstr "P(incl|datos)"
+
+msgid "P(excl|data)"
+msgstr "P(excl|datos)"
+
+msgid ""
+"Compares models that contain the effect to equivalent models stripped of the "
+"effect. Higher-order interactions are excluded. Analysis suggested by "
+"Sebastiaan Math%st."
+msgstr ""
+"Compara modelos que contienen el efecto, con modelos equivalentes sin el "
+"efecto. Se excluyen las interacciones de orden superior. Análisis sugerido "
+"por Sebastiaan Math%st."
+
+msgid ""
+"Some Bayes factors could not be calculated. Inclusion probabilities and "
+"Bayes factors are calculated while excluding these models. The results may "
+"be uninterpretable!"
+msgstr ""
+"No se pudieron calcular algunos factores de Bayes. Las probabilidades de "
+"inclusión y los factores de Bayes se calculan excluyendo estos modelos. ¡Los "
+"resultados pueden no ser interpretables!"
+
+msgid "Model Comparison"
+msgstr "Comparación de Modelos"
+
+msgid "BF<sub>M</sub>"
+msgstr "FB<sub>M</sub>"
+
+msgid "BF<sub>10</sub>"
+msgstr "FB<sub>10</sub>"
+
+msgid "BF<sub>01</sub>"
+msgstr "FB<sub>01</sub>"
+
+msgid "Log(BF<sub>M</sub>)"
+msgstr "Log(FB<sub>M</sub>)"
+
+msgid "Log(BF<sub>10</sub>)"
+msgstr "Log(FB<sub>10</sub>)"
+
+msgid "Models"
+msgstr "Modelos"
+
+msgid "P(M)"
+msgstr "P(M)"
+
+msgid "P(M|data)"
+msgstr "P(M|datos)"
+
+msgid "error %%"
+msgstr "fallo %%"
+
+msgid ""
+"<b><em>Warning.</em></b> Some Bayes factors could not be calculated. Multi "
+"model inference is carried out while excluding these models. The results may "
+"be uninterpretable!"
+msgstr ""
+"<b><em>Advertencia.</em> </b> Algunos factores de Bayes no se pueden "
+"calcular. La inferencia del modelo múltiple se lleva a cabo excluyendo estos "
+"modelos. ¡Los resultados pueden no ser interpretables!"
+
+msgid "Model Averaged Posterior Summary"
+msgstr "Resumen del Modelo Medio Posterior"
+
+msgid "%s%% Credible Interval"
+msgstr "Intervalo con el %s%% de Credibilidad"
+
+msgid "Variable"
+msgstr "Variable"
+
+msgid "Level"
+msgstr "Nivel"
+
+msgid "Mean"
+msgstr "Media"
+
+msgid "SD"
+msgstr "DT"
+
+msgid "Intercept"
+msgstr "Constante"
+
+msgid "Model Averaged R%s"
+msgstr "R%s medio del modelo"
+
+msgid "<b><em>Warning: sampling issues encountered!</em></b>"
+msgstr "<b><em>Advertencia: ¡Se encontraron incidencias de muestreo!</em></b>"
+
+msgid "Affected model"
+msgstr "Modelo afectado"
+
+msgid "%% useful samples"
+msgstr "%% muestras útiles"
+
+msgid "Useful samples"
+msgstr "Muestras útiles"
+
+msgid "Total samples drawn"
+msgstr "Total de muestras extraídas"
+
+msgid ""
+"For some affected models, more than 75%% of the posterior samples failed, or "
+"fewer than 1000 samples remained for subsequent results. All model-averaged "
+"output may be biased and uninterpretable. Check the model specification and "
+"data for any odd patterns."
+msgstr ""
+"Para algunos modelos afectados, más del 75%% de las muestras posteriores "
+"fallaron, o menos de 1000 muestras persisten para los resultados "
+"subsiguientes. Todo el resultado del modelo medio podría estar sesgado y no "
+"ser interpretable. Comprueba si hay algún patrón extraño en la "
+"especificación del modelo o en los datos."
+
+msgid "<b><em>Warning.</em></b>"
+msgstr "<b><em>Advertencia.</em></b>"
+
+msgid "Model Averaged Posterior Distributions"
+msgstr "Distribuciones del Modelo Promedio Posterior"
+
+msgid "Posterior distribution"
+msgstr "Distribución posterior"
+
+msgid ""
+"Could not plot posterior distribution. Check if an error occurred for models "
+"including this parameter."
+msgstr ""
+"No se puede hacer el gráfico de la distribución posterior. Compruebe si se "
+"produjo un fallo en los modelos que incluyen este parámetro."
+
+msgid "Density"
+msgstr "Densidad"
+
+msgid "Model Averaged Q-Q Plot"
+msgstr "Gráfico Q-Q del Modelo Promedio"
+
+msgid "Model Averaged Posterior R%s"
+msgstr "R%s del Modelo Promedio Posterior"
+
+msgid ""
+"The posterior odds have been corrected for multiple testing by fixing to 0.5 "
+"the prior probability that the null hypothesis holds across all comparisons "
+"(Westfall, Johnson, & Utts, 1997). Individual comparisons are based on the "
+"default t-test with a Cauchy (0, r = 1/sqrt(2)) prior. The \"U\" in the "
+"Bayes factor denotes that it is uncorrected."
+msgstr ""
+"Las probabilidades posteriores se han corregido para contrastes múltiples, "
+"fijando en 0.5 la probabilidad previa de que la hipótesis nula se mantenga "
+"en todas las comparaciones (Westfall, Johnson & Utts, 1997). Las "
+"comparaciones individuales se basan en el contraste t predeterminado con uno "
+"previo de Cauchy (0, r = 1/sqrt (2)). La \"U\" en el factor de Bayes denota "
+"que no está corregido."
+
+msgid "Post Hoc Comparisons - %s"
+msgstr "Comparaciones Post-hoc - %s"
+
+msgid "Prior Odds"
+msgstr "Probabilidades Previas"
+
+msgid "Posterior Odds"
+msgstr "Probabilidades Posteriores"
+
+msgid ""
+"The repeated measures cell %s has labels that are not numbers. Set its type "
+"to Scale in the data, so that its values are used."
+msgstr ""
+
+msgid "Descriptives"
+msgstr "Descriptivos"
+
+msgid "Descriptives - %s"
+msgstr "Descriptivos - %s"
+
+msgid "N"
+msgstr "N"
+
+msgid "SE"
+msgstr "ET"
+
+msgid "Coefficient of variation"
+msgstr "Coeficiente de variación"
+
+msgid ""
+"Some combinations of factors are not observed and hence omitted (%1$g out of "
+"%2$g combinations are unobserved)."
+msgstr ""
+"Algunas combinaciones de factores no se observan y, por lo tanto, se omiten "
+"(%1$g de %2$g combinaciones, no se observan)."
+
+msgid "Descriptives plots"
+msgstr "Gráficos descriptivos"
+
+msgid "Descriptives Plot"
+msgstr "Gráfico de Descriptivos"
+
+msgid "Bar plots"
+msgstr "Gráficos de barras"
+
+msgid "Bar Plot"
+msgstr "Gráfico de barras"
+
+msgid "Raincloud plots"
+msgstr "Gráficos de tipo nube con lluvia"
+
+msgid "Dependent"
+msgstr "Dependiente"
+
+msgid "Sampling posteriors"
+msgstr "Muestreo de posteriores"
+
+msgid ""
+"All predictions had zero variance. Check the predictors/DV for anomalies or "
+"increase the number of posterior samples."
+msgstr ""
+"Todas las predicciones tienen varianza nula. Compruebe si los predictores/VD "
+"tienen anomalías, o aumente el número de muestras posteriores."
+
+msgid "Showing the best %1$d out of %2$d models."
+msgstr "Mostrar los %1$d mejores de %2$d modelos."
+
+msgid "The following error occured in BayesFactor::enumerateGeneralModels: %s"
+msgstr ""
+"Se produjo el siguiente fallo en BayesFactor::enumerateGeneralModels: %s"
+
+msgid "Single Model Inference"
+msgstr "Inferencia del Modelo Único"
+
+msgid ""
+"Error in single model inference:\n"
+"%s"
+msgstr ""
+"Fallo en la inferencia del modelo único:\n"
+"%s"
+
+msgid "Single Model Posterior Summary"
+msgstr "Resumen del Modelo Único Posterior"
+
+msgid "Single Model Posterior Distributions"
+msgstr "Distribuciones del Modelo Único Posterior"
+
+msgid "Q-Q Plot"
+msgstr "Gráfico Q-Q"
+
+msgid "Posterior R%s"
+msgstr "R%s posterior"
+
+msgid "Single Model R%s"
+msgstr "R%s del Modelo Único"
+
+msgid "Estimate"
+msgstr "Estimar"
+
+msgid "t"
+msgstr "t"
+
+msgid "Cohen's d"
+msgstr "D de Cohen"
+
+msgid "%s%% CI for Cohen's d"
+msgstr "IC del %s%% para la D de Cohen"
+
+msgid ""
+"Cohen's d is based on contrast weights rescaled so that the absolute weights "
+"sum to 2; it is therefore not affected by the scale of the specified weights."
+msgstr ""
+"La d de Cohen se basa en ponderaciones de los contrastes reescaladas de "
+"forma que la suma de sus valores absolutos es 2; por lo tanto no se ve "
+"afectada por la escala de las ponderaciones especificadas."
+
+msgid "%1$s Contrast Coefficients - %2$s"
+msgstr "%1$s Coeficientes de Contraste - %2$s"
+
+msgid "Post Hoc Comparisons -"
+msgstr "Comparaciones Post-hoc -"
+
+msgid "Bootstrapped Post Hoc Comparisons -"
+msgstr "Comparaciones Post-hoc con Bootstrap -"
+
+msgid "%1$s%% bca%2$s CI"
+msgstr "IC del %1$s%% para bca%2$s"
+
+msgid "bias"
+msgstr "sesgo"
+
+msgid "p<sub>Tukey</sub>"
+msgstr "p<sub>Tukey</sub>"
+
+msgid "p<sub>Scheffe</sub>"
+msgstr "p<sub>Scheffe</sub>"
+
+msgid "p<sub>Sidak</sub>"
+msgstr "p<sub>Sidak</sub>"
+
+msgid "p<sub>BH</sub>"
+msgstr "p<sub>BH</sub>"
+
+msgid "P-value adjusted for comparing a family of %s estimates."
+msgstr "Valor P ajustado para comparar una familia de estimaciones de %s."
+
+msgid ""
+"P-value and confidence intervals adjusted for comparing a family of %1$s "
+"estimates (confidence intervals corrected using the %2$s method)."
+msgstr ""
+"Valor P e intervalos de confianza ajustados para comparar una familia de "
+"estimaciones de %1$s (intervalos de confianza corregidos mediante el método "
+"%2$s)."
+
+msgid ""
+"P-value and confidence intervals adjusted for comparing a family of %1$s "
+"estimates (ci for mean difference corrected using the %2$s method; ci for "
+"effect size corrected using the Bonferroni method)."
+msgstr ""
+"Valor P e Intervalos de Confianza ajustados para comparar una familia de "
+"estimaciones de %1$s ( (IC para la diferencia de medias corregidos usando el "
+"método %2$s; IC para la magnitud del efecto corregidos usando el método de "
+"Bonferroni)."
+
+msgid "The p-value correction is not affected by the bootstrap."
+msgstr "La corrección del valor P no se ve afectada por el bootstrap."
+
+msgid "Marginal Means -"
+msgstr "Medias Marginales -"
+
+msgid "Bootstrapped Marginal Means -"
+msgstr "Medias Marginales con Bootstrap -"
+
+msgid "Marginal Mean"
+msgstr "Media Marginal"
+
+msgid "95%% bca%s CI"
+msgstr "IC del 95%% para bca%s"
+
+msgid ""
+"Marginal Means estimate is based on the median of the bootstrap distribution."
+msgstr ""
+"La estimación de las Medias Marginales se basa en la mediana de la "
+"distribución con Bootstrap."
+
+msgid "95%% CI for Mean Difference"
+msgstr "IC del 95%% para la Diferencia de Medias"
+
+msgid "Bonferroni CI adjustment"
+msgstr "Ajuste del IC de Bonferroni"
+
+msgid "Sidak CI adjustment"
+msgstr "Ajuste del IC de Sidak"
+
+msgid "Type I Sum of Squares"
+msgstr "Suma de Cuadrados Tipo I"
+
+msgid "Type II Sum of Squares"
+msgstr "Suma de Cuadrados Tipo II"
+
+msgid "Type III Sum of Squares"
+msgstr "Suma de Cuadrados Tipo III"
+
+msgid "Order Restricted Hypotheses"
+msgstr "Hipótesis de Restricciones de Orden"
+
+msgid ""
+"Syntax error found in model %1$s.\n"
+"\n"
+"Some restrictions are duplicate!"
+msgstr ""
+"Se encontró un error de sintaxis en el modelo %1$s.\n"
+"\n"
+"¡Algunas restricciones están repetidas!"
+
+msgid ""
+"There are errors in the restriction syntax for %s. The syntax could not be "
+"decoded!"
+msgstr ""
+"Hay errores en la sintaxis de las restricciones para %s. ¡La sintaxis no se "
+"puede descodificar!"
+
+msgid "Bootstrapping unrestricted model"
+msgstr "Bootstrapping en el modelo no restringido"
+
+msgid "Error in %1$s - Could not encode the model syntax! Error message: %2$s"
+msgstr ""
+"Fallo en %1$s - No se puede codificar la sintaxis del modelo! Mensaje de "
+"fallo: %2$s"
+
+msgid "Error in %1$s - Syntax error in the model! Error message: %2$s"
+msgstr "Fallo en %1$s - Error de sintaxis en el modelo! Mensaje de fallo: %2$s"
+
+msgid "Error in %1$s - Could not estimate the model! Error message: %2$s"
+msgstr "Fallo en %1$s - No se puede estimar el modelo! Mensaje de fallo: %2$s"
+
+msgid "Bootstrapping restricted models"
+msgstr "Bootstrapping de los modelos restringidos"
+
+msgid ""
+"Could not fit the unrestricted model. As a result, none of the restricted "
+"models could be estimated. Error message: %s."
+msgstr ""
+"Non se puede ajustar el modelo no restringido. En consecuencia, no se puede "
+"estimar ninguno de los modelos restringidos. Mensaje de fallo: %s."
+
+msgid ""
+"Could not obtain bootstrapping for the unrestricted model. As a result, "
+"bootstrapping for the restricted models could not be performed. Error "
+"message: %s."
+msgstr ""
+"No se puede hacer el bootstrapping en el modelo sin restricciones. En "
+"consecuencia, no se puede realizar el bootstrapping en los modelos "
+"restringidos. Mensaje de fallo: %s."
+
+msgid "Could not fit any of the specified restricted models. Reason(s): %s"
+msgstr ""
+"Non se puede ajustar ninguno de los modelos restringidos especificados. "
+"Causa(s): %s"
+
+msgid "Unconstrained"
+msgstr "No restringido"
+
+msgid "Complement"
+msgstr "Complemento"
+
+msgid "Syntax information"
+msgstr "Información de sintaxis"
+
+msgid "Available coefficients for restriction syntax"
+msgstr "Coeficientes disponibles para la sintaxis de restricciones"
+
+msgid "Could not compute model comparison! Error message: %s"
+msgstr "¡No puede calcularse la comparación de modelos! Mensaje de fallo: %s"
+
+msgid "Model Comparison Table"
+msgstr "Tabla de Comparación de Modelos"
+
+msgid "Model"
+msgstr "Modelo"
+
+msgid "Log-likelihood"
+msgstr "Log-verosimilitud"
+
+msgid "Penalty"
+msgstr "Penalización"
+
+msgid "GORIC"
+msgstr "GORIC"
+
+msgid "Weight"
+msgstr "Ponderación"
+
+msgid "GORICA"
+msgstr "GORICA"
+
+msgid "Weights ratio"
+msgstr "Ratio de ponderaciones"
+
+msgid ""
+"GORIC = Generalized Order-Restricted Information Criterion (Kuiper, "
+"Hoijtink, & Silvapulle, 2011)."
+msgstr ""
+"GORIC = Criterio de Información Generalizado de Orden Restringido (Kuiper, "
+"Hoijtink, & Silvapulle, 2011)."
+
+msgid ""
+"GORICA = Generalized Order-Restricted Information Criterion Approximation."
+msgstr ""
+"GORICA = Aproximación al Criterio de Información Generalizado de Orden "
+"Restrinxido."
+
+msgid ""
+"Weights ratios indicate the relative weight for each model against the "
+"\"%1$s\" model. %2$s"
+msgstr ""
+"Las ratios de ponderación indican la ponderación relativa de cada modelo "
+"frente al modelo \"%1$s\". %2$s"
+
+msgid "Could not compute weights!"
+msgstr "¡No se pueden calcular las ponderaciones!"
+
+msgid "Model '%s' cannot be a reference model as it is empty!"
+msgstr ""
+"¡El modelo '%s' no puede ser un modelo de referencia ya que está vacío!"
+
+msgid "The following models were excluded: %s."
+msgstr "Se han excluido los siguientes modelos: %s."
+
+msgid "Relative %s-Weights"
+msgstr "Ponderaciones-%s Relativas"
+
+msgid ""
+"Only one model in the comparison: Cannot compute relative weights matrix"
+msgstr ""
+"Solo hay un modelo en la comparación: no se puede calcular la matriz de "
+"ponderaciones relativas"
+
+msgid "vs."
+msgstr "vs."
+
+msgid "Coefficients Comparison"
+msgstr "Comparación de Coeficientes"
+
+msgid "Coefficient"
+msgstr "Coeficiente"
+
+msgid "Coefficients differ from unconstrained model."
+msgstr "Los coeficientes difieren del modelo no restringido."
+
+msgid "Model Summary"
+msgstr "Resumen del Modelo"
+
+msgid "Restriction Matrix"
+msgstr "Matriz de Restricciones"
+
+msgid "Left-hand side (lhs)"
+msgstr "Lado izquierdo (lhs)"
+
+msgid "Right-hand side (rhs)"
+msgstr "Lado derecho (rhs)"
+
+msgid "Coefficients"
+msgstr "Coeficientes"
+
+msgid "%s%% CI"
+msgstr "IC del %s%%"
+
+msgid "Estimates based on %s successful bootstrap replicates."
+msgstr "Estimaciones basadas en %s repeticiones con Bootstrap acertadas."
+
+msgid "Could not compute table of coefficients. Error message: %s"
+msgstr "No se puede calcular la tabla de coeficientes. Mensaje de fallo: %s"
+
+msgid "Informative Hypothesis Tests"
+msgstr "Contrastes de Hipótesis Informadas"
+
+msgid "Hypothesis"
+msgstr "Hipótesis"
+
+msgid "Test"
+msgstr "Contraste"
+
+msgid "Test Statistic"
+msgstr "Estadístico de contraste"
+
+msgid "Type %s"
+msgstr "Tipo %s"
+
+msgid "Could not compute the informative hypothesis tests. Error message: %s"
+msgstr ""
+"No se pueden calcular los contrastes de hipótesis informadas. Mensaje de "
+"fallo: %s"
+
+msgid ""
+"H%1$s: All equality restrictions are active (==), H%2$s: At least one "
+"equality restriction is violated."
+msgstr ""
+"H%1$s: Todas las restricciones de igualdad están activas (==), H%2$s: Al "
+"menos, una restricción de igualdad no se cumple."
+
+msgid ""
+"H%1$s: All parameters are restricted to be equal (==), H%2$s: At least one "
+"inequality restriction is strictly true (>)."
+msgstr ""
+"H%1$s: Todos los parámetros están restringidos a ser iguales (==), H%2$s: Al "
+"menos, una restricción de desigualdad es estrictamente cierta (>)."
+
+msgid ""
+"H%1$s: All restrictions are equalities (==), H%2$s: At least one inequality "
+"restriction is strictly true (>)."
+msgstr ""
+"H%1$s: Todas las restricciones son igualdades (==), H%2$s: Al menos, una "
+"restricción de desigualdad es estrictamente cierta (>)."
+
+msgid ""
+"H%1$s: All restrictions hold, H%2$s: At least one restriction is violated."
+msgstr ""
+"%1$s: Todas las restricciones se cumplen, H%2$s: Al menos, una restricción "
+"no se cumple."
+
+msgid ""
+"H%1$s: At least one restriction is false or active (==), H%2$s: All "
+"restrictions are strictly true (>)."
+msgstr ""
+"H%1$s: Al menos, una restricción es falsa o está activa (==), H%2$s: Todas "
+"las restricciones son estrictamente ciertas (>)."
+
+msgid ""
+"No marginal means terms specified. Please, select model terms in the "
+"'Restricted Marginal Means' section."
+msgstr ""
+"No se especificaron los términos de medias marginales. Por favor, selecciona "
+"elementos del modelo en la sección 'Medias Marginales Restringidas'."
+
+msgid "Could not compute the marginal means. Error message: %s"
+msgstr "No se pueden calcular las medias marginales. Mensaje de fallo: %s"
+
+msgid "Results are averaged over the levels of: %s."
+msgstr "Los resultados son promedios calculados sobre los niveles de: %s."
+
+msgid "Covariates (%s) held fixed at their mean values."
+msgstr "Las covariables (%s) se han mantenido fijas en sus valores medios."
+
+msgid "MANOVA"
+msgstr "MANOVA"
+
+msgid ""
+"The design matrix is not invertible. This might be due to collinear "
+"dependent variables."
+msgstr ""
+"La matriz de la propuesta no es invertible. Esto puede deberse a que hay "
+"variables dependientes colineales."
+
+msgid ""
+"Results unavailable due to sample size (must be between 3 and 5000) or "
+"perfect correlations."
+msgstr ""
+"Resultados no disponibles debido al tamaño de la muestra (debe estar entre 3 "
+"y 5000), o a correlaciones perfectas."
+
+msgid "Null model (incl. %s and random slopes)"
+msgid_plural "Null model (incl. %s, and random slopes)"
+msgstr[0] "Modelo nulo (incl. %s y pendientes aleatorias)"
+msgstr[1] "Modelo nulo (incl. %s, y pendientes aleatorias)"
+
+#~ msgid "Factor: <em>%s</em>, contains fewer than two levels."
+#~ msgstr "Factor: <em>%s</em>, contiene menos de dos niveles."
+
+#~ msgid "Factors: <em>%s</em>, contain fewer than two levels."
+#~ msgstr "Factores: <em>%s</em>, contienen menos de dos niveles."
+
+#~ msgid "The repeated measure: <em>%s</em>, contains infinite values."
+#~ msgstr "La medida repetida <em>%s</em> contiene valores infinitos."
+
+#~ msgid "The repeated measures: <em>%s</em>, contain infinite values."
+#~ msgstr "Las medidas repetidas <em>%s</em> contienen valores infinitos."
+
+#~ msgid "The covariate: <em>%s</em>, contains infinite values."
+#~ msgstr "La covariable <em>%s</em> contiene valores infinitos."
+
+#~ msgid "The covariates: <em>%s</em>, contain infinite values."
+#~ msgstr "Las covariables <em>%s</em> contienen valores infinitos."
+
+#~ msgid ""
+#~ "Please choose a name for the RM factors that differs from those for the "
+#~ "between subjects factors."
+#~ msgstr ""
+#~ "Por favor, elija un nombre para los factores MR distinto de los nombres "
+#~ "de los factores entre sujetos."
+
+#~ msgid "Durbin Test"
+#~ msgstr "Contraste de Durbin"
+
+#~ msgid "df num"
+#~ msgstr "gl num"
+
+#~ msgid "df den"
+#~ msgstr "gl denom"
+
+#~ msgid "p<sub>F</sub>"
+#~ msgstr "p<sub>F</sub>"
+
+#~ msgid "length of samples must be equal to length of weights!"
+#~ msgstr ""
+#~ "¡La longitud de las muestras debe ser igual a la longitud de las "
+#~ "ponderaciones!"
+
+#~ msgid ""
+#~ "Mean Difference estimate is based on the median of the bootstrap "
+#~ "distribution."
+#~ msgstr ""
+#~ "La estimación de la Diferencia de Medias se basa en la mediana de la "
+#~ "distribución de bootstrap."
+
+#~ msgid "Not an unreplicated complete block design."
+#~ msgstr "No es un diseño completo de bloques inimitable."
+
+#~ msgid "Rank-Biserial Correlation"
+#~ msgstr "Correlación de Rango Biserial"
+
+#~ msgid "Chi-Squared"
+#~ msgstr "Chi-cuadrado"
+
+#~ msgid "Coefficient of Variation"
+#~ msgstr "Coeficiente de Variación"
+
+#~ msgid "Theoretical Quantiles"
+#~ msgstr "Cuantiles Teóricos"
+
+#~ msgid "Standardized Residuals"
+#~ msgstr "Errores Tipificados"
+
+#~ msgid "P-values are based on one-sided tests."
+#~ msgstr "Los valores P se basan en pruebas unilaterales."
+
+#~ msgid "Unpooled error term only allowed in balanced designs."
+#~ msgstr ""
+#~ "El término de error no combinado solo se permite en diseños equilibrados."
+
+#~ msgid "Computation of Cohen's d based on pooled error."
+#~ msgstr "Cálculo de la D de Cohen basado en el error combinado."
+
+#~ msgid ""
+#~ "Unequal variances only available for main effects of within subjects "
+#~ "factors"
+#~ msgstr ""
+#~ "La desigualdad de las varianzas solo está disponible para los efectos "
+#~ "principales de los factores dentro de los sujetos"
+
+#~ msgid "!all(names(isNuisance) %in% colnames(posterior)) was not true."
+#~ msgstr "!Todo (names(isNuisance) %in% colnames(posterior)) es incorrecto."
+
+#~ msgid "coefOfVariation"
+#~ msgstr "CoefDeVariación"
+
+#~ msgid ""
+#~ "Syntax error found in model %1$s, line: %2$s.\n"
+#~ "\n"
+#~ "Multiple restrictions on one line.\n"
+#~ "\n"
+#~ "Please use one restriction per line!"
+#~ msgstr ""
+#~ "Se encontró un error de sintaxis en el modelo %1$s, línea: %2$s.\n"
+#~ "\n"
+#~ "Múltiples restricciones en una misma línea.\n"
+#~ "\n"
+#~ "¡Por favor, utiliza una restricción por cada línea!"
+
+#~ msgid "Syntax error: %1$s%2$s."
+#~ msgstr "Error de sintaxis: %1$s%2$s."
+
+#~ msgid "LL"
+#~ msgstr "LL"
+
+#~ msgid "Ratio"
+#~ msgstr "Ratio"
+
+#~ msgid "Model Coefficients Table"
+#~ msgstr "Tabla de Coeficientes del Modelo"
+
+#~ msgid "Estimates"
+#~ msgstr "Estimaciones"
+
+#~ msgid "Bootstrapping Restricted Marginal Means: %s"
+#~ msgstr "Medias Marginales Restringidas con Bootstrapping: %s"
+
+#~ msgid "Restriction Summary"
+#~ msgstr "Resumen de Restricciones"
+
+#~ msgid "Reduction Summary"
+#~ msgstr "Resumen de la Reducción"
+
+#~ msgid "Unrestricted R%s"
+#~ msgstr "R%s no restringido"
+
+#~ msgid "Restricted R%s"
+#~ msgstr "R%s restringido"
+
+#~ msgid "Residual df"
+#~ msgstr "GL de los errores"
+
+#~ msgid "Classical Test"
+#~ msgstr "Contraste Clásico"
+
+#~ msgid "Marginal means"
+#~ msgstr "Medias marginales"
+
+#~ msgid ""
+#~ "Some confidence intervals could not be computed. Possibly too few "
+#~ "successful bootstrap replicates."
+#~ msgstr ""
+#~ "No se pueden calcular algunos intervalos de confianza. Posiblemente por "
+#~ "muy pocas repeticiones del bootstrap con éxito."
+
+#~ msgid "Bootstrapped SE and CI based on %i samples."
+#~ msgstr "ET e IC con Bootstrapping basados en %i muestras."
+
+#~ msgid "Marginal Means Plots"
+#~ msgstr "Gráficos de Medias Marginales"
+
+#~ msgid "Between Subjects"
+#~ msgstr "Entre Elementos"
+
+#~ msgid "Within Subjects"
+#~ msgstr "Dentro de los Elementos"
+
+#~ msgid "Cohen's d does not correct for multiple comparisons."
+#~ msgstr "La d de Cohen no corrige las comparaciones múltiples."
+
+#~ msgid "F̅"
+#~ msgstr "F̅"
+
+#~ msgid "dfSphericity"
+#~ msgstr "glEsfericidad"

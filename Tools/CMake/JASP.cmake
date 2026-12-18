@@ -42,6 +42,11 @@ set(JASP_VERSION_TWEAK ${PROJECT_VERSION_TWEAK})
 set(JASP_VERSION ${CMAKE_PROJECT_VERSION})
 set(JASP_SHORT_VERSION ${PROJECT_VERSION_MAJOR}.${PROJECT_VERSION_MINOR})
 
+# Minimum JASP version whose installed modules are compatible with this build.
+# Bump only when a JASP release breaks backwards compatibility with older
+# modules (e.g. R, JAGS, or breaking QML/engine changes).
+set(JASP_MIN_COMPAT_VERSION "1.0.0")
+
 message(STATUS "Version: ${CMAKE_PROJECT_VERSION}")
 
 set(JASP_VERSION_MSIX_PATCH_POSTFIX
@@ -88,14 +93,14 @@ set(MSIX_SIGN_CERT_PASSWORD
 
 
 #power Dev stuff 
-option(LOCAL_MODULES_BUILD "Should local modules be bundled while building?" OFF)
+option(LOCAL_MODULES_BUILD "Should local modules be bundled while building?" ON)
 
 set(LOCAL_MODULES_ROOT
-    ""
+    "${PROJECT_SOURCE_DIR}/module-sources"
     CACHE PATH "Path to your local clones of jasp modules")
 
 set(LOCAL_MODULES_TO_BUILD
-    ""
+    "jaspDescriptives;jaspTTests;jaspAnova;jaspRegression;jaspFrequencies"
     CACHE STRING "Semi-colon (;) separated list of local modules to bundle")
 
 

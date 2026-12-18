@@ -1,0 +1,4905 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Qt-Contexts: true\n"
+"PO-Revision-Date: 2026-11-11 18:36+0000\n"
+"Last-Translator: Fahad Mahfouz Al-Subhi "
+"<fahadalsubhi@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Arabic <https://hosted.weblate.org/projects/jasp/"
+"jaspdescriptives-qml/ar/>\n"
+"Language: ar\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
+"&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+"X-Generator: Weblate 2026.11.2.dev0\n"
+
+msgctxt "Description|"
+msgid "Descriptives"
+msgstr "الإحصاءات الوصفية"
+
+msgctxt "Description|"
+msgid "Explore the data with tables and plots"
+msgstr "استكشاف البيانات بالجداول والرسوم"
+
+msgctxt "Description|"
+msgid "Descriptive Statistics"
+msgstr "الإحصاءات الوصفية"
+
+msgctxt "Description|"
+msgid "Raincloud Plots"
+msgstr "مخططات سحابة المطر"
+
+msgctxt "Description|"
+msgid "Time Series Descriptives"
+msgstr "الإحصاءات الوصفية للسلاسل الزمنية"
+
+msgctxt "Description|"
+msgid "Flexplot"
+msgstr "Flexplot"
+
+msgctxt "Description|"
+msgid "Plot Builder"
+msgstr "منشئ الرسوم"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid ""
+"Time Series Descriptives allows the user to obtain descriptive statistics "
+"and descriptive plots for univariate time-series."
+msgstr ""
+"تتيح الإحصاءات الوصفية للسلاسل الزمنية الحصول على إحصاءات ومخططات وصفية "
+"لسلسلة زمنية أحادية المتغير."
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Variable"
+msgstr "المتغير"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "A variable that is measured repeatedly over time."
+msgstr "متغير يُقاس بصورة متكررة عبر الزمن."
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Time"
+msgstr "الزمن"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Transpose descriptives table"
+msgstr "تبديل صفوف جدول الإحصاءات الوصفية وأعمدته"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Filter by"
+msgstr "التصفية حسب"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Row number"
+msgstr "رقم الصف"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Start"
+msgstr "بدء"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "End"
+msgstr "النهاية"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Time index"
+msgstr "مؤشر الزمن"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Date"
+msgstr "التاريخ"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Plots"
+msgstr "المخططات"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Time series plot"
+msgstr "مخطط السلسلة الزمنية"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Plots the dependent variable (y-axis) over time (x-axis)."
+msgstr "رسم المتغير التابع على المحور y مقابل الزمن على المحور x."
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Points"
+msgstr "نقاط"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Line"
+msgstr "خط"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Both"
+msgstr "كلاهما"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Distribution"
+msgstr "التوزيع"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Density"
+msgstr "الكثافة"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Histogram"
+msgstr "المدرج التكراري"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "None"
+msgstr "بلا"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Lag plot"
+msgstr "مخطط الإبطاء"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid ""
+"Plots the dependent variable (y-axis) against a lagged version of itself (x-"
+"axis). The lag stands for the amount of observations in between the "
+"dependent variable and the lagged version of itself. The regression line is "
+"the autoregression at the specified lag."
+msgstr ""
+"يرسم المتغير التابع (المحور y) مقابل نسخة مبطأة منه (المحور x). يمثل الإبطاء "
+"عدد الفترات التي تفصل المشاهدة عن نسختها المبطأة. يمثل خط الانحدار الانحدار "
+"الذاتي عند الإبطاء المحدد."
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Lag"
+msgstr "الإبطاء"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Add regression line"
+msgstr "إضافة خط انحدار"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Smooth"
+msgstr "تنعيم"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Linear"
+msgstr "خطي"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Confidence interval"
+msgstr "فترة الثقة"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Autocorrelation function"
+msgstr "دالة الارتباط الذاتي"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Maximum lag"
+msgstr "أقصى إبطاء"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Zero lag"
+msgstr "إبطاء صفري"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid ""
+"Plots the autocorrelation for a specified number of lags. The confidence "
+"interval may be given assuming either a white noise process, or assuming for "
+"a lag q a moving average process of order q - 1."
+msgstr ""
+"رسم الارتباط الذاتي لعدد إبطاءات محدد. يمكن عرض فترة الثقة بافتراض ضوضاء "
+"بيضاء، أو افتراض عملية متوسط متحرك من الرتبة q - 1 عند الإبطاء q."
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Based on white noise"
+msgstr "استنادًا إلى الضوضاء البيضاء"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Based on moving average"
+msgstr "استنادًا إلى المتوسط المتحرك"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Partial autocorrelation function"
+msgstr "دالة الارتباط الذاتي الجزئي"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Plots the partial autocorrelation for a specified number of lags."
+msgstr "رسم الارتباط الذاتي الجزئي لعدد محدد من الإبطاءات."
+
+msgctxt "FlexplotForm|"
+msgid ""
+"Flexplot allows the user to create graphical displays of data, using "
+"barcharts and histograms for univariate data, and various different types of "
+"scatterplots for bivariate and multivariate data."
+msgstr ""
+"يتيح Flexplot إنشاء عروض بيانية للبيانات: أعمدة ومدرجات تكرارية للبيانات "
+"أحادية المتغير، وأنواع مختلفة من مخططات الانتشار للبيانات الثنائية والمتعددة "
+"المتغيرات."
+
+msgctxt "FlexplotForm|"
+msgid "References"
+msgstr "المراجع"
+
+msgctxt "FlexplotForm|"
+msgid "Example"
+msgstr "مثال"
+
+#, qt-format
+msgctxt "FlexplotForm|"
+msgid "For more details about flexplot in JASP, watch this %1videa%2"
+msgstr "لمزيد من التفاصيل عن flexplot في JASP، شاهد هذا %1الفيديو%2"
+
+msgctxt "FlexplotForm|"
+msgid "Input"
+msgstr "الإدخال"
+
+msgctxt "FlexplotForm|"
+msgid "Dependent Variable"
+msgstr "المتغير التابع"
+
+msgctxt "FlexplotForm|"
+msgid ""
+"The variable of interest. This is also called the outcome variable. If only "
+"an outcome variable is specified, Flexplot will produce a histogram for "
+"numeric data and a barchart for categorical data. If independent variable(s) "
+"and/or panelled variable(s) are specified, this variable will be displayed "
+"on the Y axis."
+msgstr ""
+"المتغير محل الاهتمام، ويُسمى أيضًا متغير النتيجة. إذا حُدد وحده، ينشئ Flexplot "
+"مدرجًا تكراريًا للبيانات العددية ومخطط أعمدة للبيانات الفئوية. وعند تحديد "
+"متغيرات مستقلة و/أو متغيرات لوحات، يُعرض هذا المتغير على المحور Y."
+
+msgctxt "FlexplotForm|"
+msgid "Independent Variable(s)"
+msgstr "المتغيرات المستقلة"
+
+msgctxt "FlexplotForm|"
+msgid ""
+"The variable(s) for which we wish to visually assess relationships with the "
+"DV. The first variable chosen shows up on the X axis, either as a "
+"scatterplot (for numeric predictors) or as a beeswarm plot (for categorical "
+"variables). The second variable chosen will show up as different colors/"
+"lines/symbols. If the second varaible chosen is numeric, it will be binned "
+"first."
+msgstr ""
+"المتغيرات التي نريد فحص علاقاتها بالمتغير التابع بيانيًا. يظهر المتغير الأول "
+"على المحور X، كمخطط تشتت للمتنبئات العددية أو مخطط سرب نحل للمتغيرات "
+"الفئوية. يظهر الثاني بألوان/خطوط/رموز مختلفة، ويُجمَّع أولًا ضمن فئات إذا كان "
+"عدديًا."
+
+msgctxt "FlexplotForm|"
+msgid "Paneled Variable(s)"
+msgstr "متغيرات تقسيم اللوحات"
+
+msgctxt "FlexplotForm|"
+msgid ""
+"Variables specified in these boxes will be binned (if numeric) then "
+"displayed as different subplots. The first variable specified as a panelled "
+"variable will form the column plots, while the second will form the row "
+"plots."
+msgstr ""
+"تُجمَّع المتغيرات المحددة في هذه المربعات ضمن فئات إن كانت عددية، ثم تُعرض في "
+"رسوم فرعية مختلفة. يحدد متغير اللوحات الأول أعمدة الرسوم، ويحدد الثاني "
+"صفوفها."
+
+msgctxt "FlexplotForm|"
+msgid "Options"
+msgstr "الخيارات"
+
+msgctxt "FlexplotForm|"
+msgid "Point controls"
+msgstr "عناصر التحكم في النقاط"
+
+msgctxt "FlexplotForm|"
+msgid "Point transparency"
+msgstr "شفافية النقاط"
+
+msgctxt "FlexplotForm|"
+msgid "The degree of transparency of the dots in the graphics"
+msgstr "درجة شفافية النقاط في الرسوم البيانية"
+
+msgctxt "FlexplotForm|"
+msgid "Jitter in X"
+msgstr "الإزاحة العشوائية على X"
+
+msgctxt "FlexplotForm|"
+msgid ""
+"The maximal amount of \"jittering\" used on the X axis to remove overlap "
+"between datapoints. The maximal amount of jittering is proportional to the "
+"density of the data. In other words, the maximum jittering will occur at the "
+"mode of the dataset, and little to no jittering will occur in locations "
+"where there is no overlap."
+msgstr ""
+"أقصى إزاحة عشوائية على المحور X لإزالة تراكب نقاط البيانات. يتناسب مقدارها "
+"مع كثافة البيانات؛ فتبلغ أقصاها عند منوال البيانات، وتقل أو تنعدم حيث لا "
+"يوجد تراكب."
+
+msgctxt "FlexplotForm|"
+msgid "Jitter in Y"
+msgstr "الإزاحة العشوائية على Y"
+
+msgctxt "FlexplotForm|"
+msgid ""
+"The maximal amount of \"jittering\" used on the Y axis to remove overlap "
+"between datapoints. The maximal amount of jittering is proportional to the "
+"density of the data. In other words, the maximum jittering will occur at the "
+"mode of the dataset, and little to no jittering will occur in locations "
+"where there is no overlap."
+msgstr ""
+"أقصى إزاحة عشوائية على المحور Y لإزالة تراكب نقاط البيانات. يتناسب مقدارها "
+"مع كثافة البيانات؛ فتبلغ أقصاها عند منوال البيانات، وتقل أو تنعدم حيث لا "
+"يوجد تراكب."
+
+msgctxt "FlexplotForm|"
+msgid "Visual Statistics"
+msgstr "الإحصاء المرئي"
+
+msgctxt "FlexplotForm|"
+msgid "Plot confidence bands"
+msgstr "رسم أحزمة الثقة"
+
+msgctxt "FlexplotForm|"
+msgid "Should 95% confidence intervals be displayed?"
+msgstr "هل تُعرض فترات الثقة 95%؟"
+
+msgctxt "FlexplotForm|"
+msgid "Loess"
+msgstr "تنعيم LOESS"
+
+msgctxt "FlexplotForm|"
+msgid "A non-parametric loess line"
+msgstr "خط تنعيم loess لامعلمي"
+
+msgctxt "FlexplotForm|"
+msgid "Regression"
+msgstr "الانحدار"
+
+msgctxt "FlexplotForm|"
+msgid "A straight (regression) line"
+msgstr "خط مستقيم (خط انحدار)"
+
+msgctxt "FlexplotForm|"
+msgid "Quadratic"
+msgstr "تربيعي"
+
+msgctxt "FlexplotForm|"
+msgid ""
+"A line that includes both a linear effect and a quadratic (squared) term"
+msgstr "خط يضم أثرًا خطيًا وحدًا تربيعيًا"
+
+msgctxt "FlexplotForm|"
+msgid "Cubic"
+msgstr "تكعيبي"
+
+msgctxt "FlexplotForm|"
+msgid "A line that includes a linear, squared, and cubed term"
+msgstr "خط يضم حدًا خطيًا وحدًا تربيعيًا وحدًا تكعيبيًا"
+
+msgctxt "FlexplotForm|"
+msgid "None"
+msgstr "بلا"
+
+msgctxt "FlexplotForm|"
+msgid "No line"
+msgstr "دون خط"
+
+msgctxt "FlexplotForm|"
+msgid "Fitted line (scatterplots)"
+msgstr "الخط المقدّر (مخططات التشتت)"
+
+msgctxt "FlexplotForm|"
+msgid ""
+"The type of fitted line displayed when the x axis is a numeric variable. "
+"These can be one of the following:"
+msgstr ""
+"نوع الخط الملائم المعروض عندما يكون المحور x متغيرًا عدديًا. يمكن أن يكون أحد "
+"الخيارات التالية:"
+
+msgctxt "FlexplotForm|"
+msgid "Quartiles"
+msgstr "الربيعات"
+
+msgctxt "FlexplotForm|"
+msgid ""
+"Horizontal lines are displayed at the 25/75th percentiles, with a dot for "
+"the median"
+msgstr "تُعرض خطوط أفقية عند المئينين 25 و75، مع نقطة تمثل الوسيط"
+
+msgctxt "FlexplotForm|"
+msgid "95% confidende intervals"
+msgstr "فترات الثقة 95%"
+
+msgctxt "FlexplotForm|"
+msgid ""
+"Horizontal lines are displayed marking 95% confidence intervals for the mean"
+msgstr "تُعرض خطوط أفقية تحدد فترات الثقة بنسبة 95% للمتوسط"
+
+msgctxt "FlexplotForm|"
+msgid "Standard deviations"
+msgstr "الانحرافات المعيارية"
+
+msgctxt "FlexplotForm|"
+msgid ""
+"Horizontal lines are displayed at +1/-1 standard deviations from the mean, "
+"with a dot for the mean"
+msgstr ""
+"تُعرض خطوط أفقية عند +1/-1 انحراف معياري من المتوسط، مع نقطة تمثل المتوسط"
+
+msgctxt "FlexplotForm|"
+msgid "Intervals (categorical predictors)"
+msgstr "الفترات (متنبئات فئوية)"
+
+msgctxt "FlexplotForm|"
+msgid "Other Plot Controls"
+msgstr "عناصر تحكم أخرى للرسم"
+
+msgctxt "FlexplotForm|"
+msgid "GGplot theme"
+msgstr "سمة GGplot"
+
+msgctxt "FlexplotForm|"
+msgid ""
+"the type of GGplot theme to use when displaying the data. Can be one of the "
+"following:"
+msgstr ""
+"نوع سمة GGplot المستخدمة لعرض البيانات. يمكن أن تكون أحد الخيارات التالية:"
+
+msgctxt "FlexplotForm|"
+msgid "JASP"
+msgstr "JASP"
+
+msgctxt "FlexplotForm|"
+msgid "Black and white"
+msgstr "أسود وأبيض"
+
+msgctxt "FlexplotForm|"
+msgid "Minimal"
+msgstr "بسيط"
+
+msgctxt "FlexplotForm|"
+msgid "Classic"
+msgstr "تقليدي"
+
+msgctxt "FlexplotForm|"
+msgid "Dark"
+msgstr "داكن"
+
+msgctxt "FlexplotForm|"
+msgid "Color Palette"
+msgstr "لوحة الألوان"
+
+msgctxt "FlexplotForm|"
+msgid "GGplot Default"
+msgstr "الإعداد الافتراضي لـGGplot"
+
+msgctxt "FlexplotForm|"
+msgid "Nature"
+msgstr "Nature"
+
+msgctxt "FlexplotForm|"
+msgid "AAAS"
+msgstr "AAAS"
+
+msgctxt "FlexplotForm|"
+msgid "Lancet"
+msgstr "Lancet"
+
+msgctxt "FlexplotForm|"
+msgid "JCO"
+msgstr "JCO"
+
+msgctxt "FlexplotForm|"
+msgid "Tron"
+msgstr "Tron"
+
+msgctxt "FlexplotForm|"
+msgid "Convert to grayscale"
+msgstr "التحويل إلى تدرجات الرمادي"
+
+msgctxt "FlexplotForm|"
+msgid "Ghost lines"
+msgstr "خطوط شبحية"
+
+msgctxt "FlexplotForm|"
+msgid ""
+"Ghost lines are a visual aid that can be used when doing panelled plots. "
+"Ghost lines simply repeat the fitted line from one panel across the other "
+"panels to make it easier to make comparisons across panels."
+msgstr ""
+"الخطوط الشبحية وسيلة مساعدة للمخططات متعددة اللوحات. تكرر الخط الملائم من "
+"لوحة في بقية اللوحات لتسهيل المقارنة بينها."
+
+msgctxt "FlexplotForm|"
+msgid "Plot Labels"
+msgstr "تسميات المخطط"
+
+msgctxt "FlexplotForm|"
+msgid "X Axis Label"
+msgstr "تسمية المحور X"
+
+msgctxt "FlexplotForm|"
+msgid "Y Axis Label"
+msgstr "تسمية المحور Y"
+
+msgctxt "FlexplotForm|"
+msgid "Legend Label"
+msgstr "تسمية مفتاح الرسم"
+
+msgctxt "FlexplotForm|"
+msgid "Column Panel Label"
+msgstr "تسمية لوحة الأعمدة"
+
+msgctxt "FlexplotForm|"
+msgid "Row Panel Label"
+msgstr "تسمية لوحة الصفوف"
+
+msgctxt "Descriptives|"
+msgid ""
+"Descriptives allows the user to obtain basic descriptive statistics, "
+"histograms and density plots, correlation plots, boxplots, and frequency "
+"tables."
+msgstr ""
+"تتيح الإحصاءات الوصفية الحصول على إحصاءات وصفية أساسية ومدرجات تكرارية "
+"ومخططات كثافة وارتباط وصندوق وجداول تكرارية."
+
+msgctxt "Descriptives|"
+msgid "References"
+msgstr "المراجع"
+
+msgctxt "Descriptives|"
+msgid "R Packages"
+msgstr "حزم R"
+
+msgctxt "Descriptives|"
+msgid "Input"
+msgstr "الإدخال"
+
+msgctxt "Descriptives|"
+msgid "Variables"
+msgstr "المتغيرات"
+
+msgctxt "Descriptives|"
+msgid "All variables of interest."
+msgstr "جميع المتغيرات ذات الأهمية."
+
+msgctxt "Descriptives|"
+msgid "Split"
+msgstr "تقسيم"
+
+msgctxt "Descriptives|"
+msgid "Can be split by a categorical variable such as experimental condition."
+msgstr "يمكن تقسيمها حسب متغير فئوي، مثل الشرط التجريبي."
+
+msgctxt "Descriptives|"
+msgid "Transpose descriptives table"
+msgstr "تبديل صفوف جدول الإحصاءات الوصفية وأعمدته"
+
+msgctxt "Descriptives|"
+msgid "Tranposes the main table"
+msgstr "يبدّل صفوف الجدول الرئيسي وأعمدته"
+
+msgctxt "Descriptives|"
+msgid "Statistics"
+msgstr "الإحصاءات"
+
+msgctxt "Descriptives|"
+msgid "Sample size"
+msgstr "حجم العينة"
+
+msgctxt "Descriptives|"
+msgid "Valid"
+msgstr "صالح"
+
+msgctxt "Descriptives|"
+msgid "Number of valid observations"
+msgstr "عدد المشاهدات الصحيحة"
+
+msgctxt "Descriptives|"
+msgid "Missing"
+msgstr "مفقود"
+
+msgctxt "Descriptives|"
+msgid "Number of missing observations"
+msgstr "عدد المشاهدات المفقودة"
+
+msgctxt "Descriptives|"
+msgid "Quantiles"
+msgstr "القيم الكمية (Quantiles)"
+
+msgctxt "Descriptives|"
+msgid "Percentile Values"
+msgstr "قيم المئينات"
+
+msgctxt "Descriptives|"
+msgid "Type"
+msgstr "النوع"
+
+msgctxt "Descriptives|"
+msgid ""
+"Method used to compute quantiles (see Hyndman & Fan, 1996; Langford, 2006, "
+"for more information). The selection carries over to the inter-quartile "
+"range (IQR) and box-plot calculations.  For ordinal variables, only types 1 "
+"and 3 are supported; other types fall back to type 3.\n"
+msgstr ""
+"طريقة حساب القيم الكمية (انظر Hyndman & Fan, 1996; Langford, 2006). يسري "
+"الاختيار على حساب المدى الربيعي (IQR) ومخططات الصندوق. للمتغيرات الرتبية، "
+"يُدعم النوعان 1 و3 فقط؛ وتتحول الأنواع الأخرى إلى النوع 3.\n"
+
+msgctxt "Descriptives|"
+msgid "1"
+msgstr "1"
+
+msgctxt "Descriptives|"
+msgid "2 (SAS)"
+msgstr "2 (SAS)"
+
+msgctxt "Descriptives|"
+msgid "3"
+msgstr "3"
+
+msgctxt "Descriptives|"
+msgid "4"
+msgstr "4"
+
+msgctxt "Descriptives|"
+msgid "5"
+msgstr "5"
+
+msgctxt "Descriptives|"
+msgid "6 (Minitab, SPSS)"
+msgstr "6 (Minitab، SPSS)"
+
+msgctxt "Descriptives|"
+msgid "7 (R)"
+msgstr "7 (R)"
+
+msgctxt "Descriptives|"
+msgid "8"
+msgstr "8"
+
+msgctxt "Descriptives|"
+msgid "9"
+msgstr "9"
+
+msgctxt "Descriptives|"
+msgid "Quartiles"
+msgstr "الربيعات"
+
+msgctxt "Descriptives|"
+msgid "Displays the 25th, 50th, and 75th percentiles of the data points."
+msgstr "يعرض المئينات 25 و50 و75 لنقاط البيانات."
+
+msgctxt "Descriptives|"
+msgid "Cut points for: "
+msgstr "نقاط الفصل لـ: "
+
+msgctxt "Descriptives|"
+msgid "Cut points for x equal groups"
+msgstr "نقاط فصل لتكوين x من المجموعات المتساوية"
+
+msgctxt "Descriptives|"
+msgid ""
+"Displays the cut points that divide the data into x equal groups; default is "
+"4 equal groups."
+msgstr ""
+"عرض نقاط القطع التي تقسم البيانات إلى x من المجموعات المتساوية؛ القيمة "
+"الافتراضية 4 مجموعات متساوية."
+
+msgctxt "Descriptives|"
+msgid " equal groups"
+msgstr " مجموعات متساوية"
+
+msgctxt "Descriptives|"
+msgid "Percentiles:"
+msgstr "المئينات:"
+
+msgctxt "Descriptives|"
+msgid ""
+"Displays the xth percentile; percentile values must be separated by a blank."
+msgstr "عرض المئين x؛ يجب فصل قيم المئينات بمسافة."
+
+msgctxt "Descriptives|"
+msgid "Central tendency"
+msgstr "النزعة المركزية"
+
+msgctxt "Descriptives|"
+msgid "Central Tendency (only for continuous variables)"
+msgstr "النزعة المركزية (للمتغيرات المستمرة فقط)"
+
+msgctxt "Descriptives|"
+msgid "Mode"
+msgstr "المنوال"
+
+msgctxt "Descriptives|"
+msgid ""
+"Mode of the data points; if more than one mode exists, only the first is "
+"reported. For nominal and ordinal data, the mode is the most frequent "
+"observed value. For continuous data, the mode is the value with highest "
+"density estimate (see 'Distribution Plots' -> 'Display density'). If a "
+"footnote about multimodality for continuous variables is reported, we "
+"recommend visualizing the data to check for multimodality."
+msgstr ""
+"منوال نقاط البيانات؛ إذا تعددت المنوالات، يُعرض الأول فقط. للبيانات الاسمية "
+"والرتبية، هو أكثر القيم المشاهَدة تكرارًا. وللمستمرة، هو القيمة ذات أعلى تقدير "
+"للكثافة (انظر «رسوم التوزيع» -> «عرض الكثافة»). إذا ظهرت حاشية بتعدد "
+"المنوالات للمتغيرات المستمرة، نوصي بعرض البيانات بيانيًا للتحقق."
+
+msgctxt "Descriptives|"
+msgid "Median"
+msgstr "الوسيط"
+
+msgctxt "Descriptives|"
+msgid "Median of the data points."
+msgstr "وسيط نقاط البيانات."
+
+msgctxt "Descriptives|"
+msgid "Mean (arithmetic)"
+msgstr "المتوسط الحسابي"
+
+msgctxt "Descriptives|"
+msgid ""
+"Arithmetic mean of the data points; otherwise also colloquially called 'the "
+"mean' or 'the average'. Calculated as the sum of all data points divided by "
+"the number of data points."
+msgstr ""
+"المتوسط الحسابي لنقاط البيانات، ويُشار إليه أيضًا بالمتوسط أو المعدل. يُحسب "
+"بقسمة مجموع نقاط البيانات على عددها."
+
+msgctxt "Descriptives|"
+msgid "Mean (geometric)"
+msgstr "المتوسط الهندسي"
+
+msgctxt "Descriptives|"
+msgid ""
+"Geometric mean of the data points; defined only for strictly positive "
+"variables. Calculated as the product of all data points, raised to the power "
+"of 1 divided by the number of points (the n-th root of the product)."
+msgstr ""
+"المتوسط الهندسي لنقاط البيانات؛ يُعرَّف للقيم الموجبة تمامًا فقط. يُحسب بحاصل "
+"ضربها جميعًا مرفوعًا للأس 1 مقسومًا على عدد النقاط (الجذر من الرتبة n للحاصل)."
+
+msgctxt "Descriptives|"
+msgid "Mean (harmonic)"
+msgstr "المتوسط التوافقي"
+
+msgctxt "Descriptives|"
+msgid ""
+"Harmonic mean of the data points; defined only for strictly positive "
+"variables. Calculated as the number of data points divided by the sum of the "
+"reciprocals of the data points."
+msgstr ""
+"المتوسط التوافقي لنقاط البيانات؛ يُعرَّف للقيم الموجبة تمامًا فقط. يُحسب بقسمة "
+"عدد النقاط على مجموع مقلوباتها."
+
+msgctxt "Descriptives|"
+msgid "Distribution"
+msgstr "التوزيع"
+
+msgctxt "Descriptives|"
+msgid "Skewness"
+msgstr "الالتواء"
+
+msgctxt "Descriptives|"
+msgid "Skewness of the distribution of the data points."
+msgstr "التواء توزيع نقاط البيانات."
+
+msgctxt "Descriptives|"
+msgid "Kurtosis"
+msgstr "التفرطح"
+
+msgctxt "Descriptives|"
+msgid "Kurtosis of the distribution of the data points."
+msgstr "تفرطح توزيع نقاط البيانات."
+
+msgctxt "Descriptives|"
+msgid "Shapiro-Wilk test"
+msgstr "اختبار شابيرو–ويلك"
+
+msgctxt "Descriptives|"
+msgid "Sum"
+msgstr "المجموع"
+
+msgctxt "Descriptives|"
+msgid "Sum of the data points."
+msgstr "مجموع نقاط البيانات."
+
+msgctxt "Descriptives|"
+msgid "Dispersion"
+msgstr "التشتت"
+
+msgctxt "Descriptives|"
+msgid "Dispersion (only for continuous variables)"
+msgstr "التشتت (فقط للمتغيرات المستمرة)"
+
+msgctxt "Descriptives|"
+msgid "Std. deviation"
+msgstr "الانحراف المعياري"
+
+msgctxt "Descriptives|"
+msgid "Standard deviation of the data points."
+msgstr "الانحراف المعياري لنقاط البيانات."
+
+msgctxt "Descriptives|"
+msgid "Coefficient of variation"
+msgstr "معامل الاختلاف"
+
+msgctxt "Descriptives|"
+msgid ""
+"The Coefficient of variation gives us the relative dispersion of the data, "
+"in contrast to the standard deviation, which gives the absolute dispersion. "
+"For this purpose, the standard deviation is divided by the mean value, so "
+"that the unit is truncated away."
+msgstr ""
+"يوضح معامل الاختلاف التشتت النسبي للبيانات، بينما يوضح الانحراف المعياري "
+"التشتت المطلق. يُحسب بقسمة الانحراف المعياري على المتوسط، فتُلغى وحدة القياس."
+
+msgctxt "Descriptives|"
+msgid "MAD"
+msgstr "الانحراف المطلق الوسيط (MAD)"
+
+msgctxt "Descriptives|"
+msgid "Median absolute deviation of the data points."
+msgstr "وسيط الانحرافات المطلقة لنقاط البيانات."
+
+msgctxt "Descriptives|"
+msgid "MAD robust"
+msgstr "مقياس MAD الحصين"
+
+msgctxt "Descriptives|"
+msgid ""
+"Median absolute deviation of the data points, adjusted by a factor for "
+"asymptotically normal consistency."
+msgstr ""
+"وسيط الانحرافات المطلقة لنقاط البيانات، معدَّلًا بثابت لتحقيق الاتساق التقاربي "
+"عند التوزيع الطبيعي."
+
+msgctxt "Descriptives|"
+msgid "IQR"
+msgstr "IQR"
+
+msgctxt "Descriptives|"
+msgid ""
+"Interquartile range of the data points; 75th percentile - 25th percentile."
+msgstr "المدى الربيعي لنقاط البيانات؛ المئين 75 ناقص المئين 25."
+
+msgctxt "Descriptives|"
+msgid "Variance"
+msgstr "التباين"
+
+msgctxt "Descriptives|"
+msgid "Variance of the data points."
+msgstr "تباين نقاط البيانات."
+
+msgctxt "Descriptives|"
+msgid "Range"
+msgstr "المدى"
+
+msgctxt "Descriptives|"
+msgid "Range of the data points; maximum - minimum."
+msgstr "مدى نقاط البيانات؛ أكبر قيمة ناقص أصغر قيمة."
+
+msgctxt "Descriptives|"
+msgid "Minimum"
+msgstr "القيمة الصغرى"
+
+msgctxt "Descriptives|"
+msgid "Minimum value of the data points."
+msgstr "القيمة الدنيا لنقاط البيانات."
+
+msgctxt "Descriptives|"
+msgid "Maximum"
+msgstr "القيمة العظمى"
+
+msgctxt "Descriptives|"
+msgid "Maximum value of the data points."
+msgstr "القيمة القصوى لنقاط البيانات."
+
+msgctxt "Descriptives|"
+msgid "Inference"
+msgstr "الاستدلال"
+
+msgctxt "Descriptives|"
+msgid "S.E. mean"
+msgstr "الخطأ المعياري للمتوسط"
+
+msgctxt "Descriptives|"
+msgid "Standard error of the arithmetic mean."
+msgstr "الخطأ المعياري للمتوسط الحسابي."
+
+msgctxt "Descriptives|"
+msgid "Confidence interval for the arithmetic mean"
+msgstr "فترة الثقة للمتوسط الحسابي"
+
+msgctxt "Descriptives|"
+msgid "Width"
+msgstr "العرض"
+
+msgctxt "Descriptives|"
+msgid "width of the confidence interval."
+msgstr "عرض فترة الثقة."
+
+msgctxt "Descriptives|"
+msgid "Method"
+msgstr "الطريقة"
+
+#, qt-format
+msgctxt "Descriptives|"
+msgid ""
+"How should the confidence interval be computed? By default, we use a `T "
+"model`, which yields results identical to a one-sample t-test. Alternative "
+"options are a normal model (%1), or `Bootstrap`."
+msgstr ""
+"كيف تُحسب فترة الثقة؟ نستخدم افتراضيًا `نموذج T`، الذي يعطي نتائج مطابقة "
+"لاختبار t لعينة واحدة. البدائل نموذج طبيعي (%1) أو `البوتستراب`."
+
+msgctxt "Descriptives|"
+msgid "T model"
+msgstr "نموذج T"
+
+msgctxt "Descriptives|"
+msgid "Normal model"
+msgstr "نموذج طبيعي"
+
+msgctxt "Descriptives|"
+msgid "Bootstrap"
+msgstr "التمهيد الإحصائي"
+
+msgctxt "Descriptives|"
+msgid "Confidence interval for std. deviation"
+msgstr "فترة الثقة للانحراف المعياري"
+
+msgctxt "Descriptives|"
+msgid ""
+"a confidence interval for the standard deviation based on bootstrap samples."
+msgstr "فترة ثقة للانحراف المعياري تستند إلى عينات بوتستراب."
+
+msgctxt "Descriptives|"
+msgid ""
+"How should the confidence interval be computed? By default, we use an "
+"analytical approach (chi-square). The alternative option is `Bootstrap`"
+msgstr ""
+"كيف تُحسب فترة الثقة؟ نستخدم افتراضيًا نهجًا تحليليًا (كاي تربيع). والخيار "
+"البديل `البوتستراب`"
+
+msgctxt "Descriptives|"
+msgid "Analytical (chi-square)"
+msgstr "حساب تحليلي (كاي تربيع)"
+
+msgctxt "Descriptives|"
+msgid "Confidence interval for variance"
+msgstr "فترة الثقة للتباين"
+
+msgctxt "Descriptives|"
+msgid "a confidence interval for the variance based on bootstrap samples."
+msgstr "فترة ثقة للتباين تستند إلى عينات بوتستراب."
+
+msgctxt "Descriptives|"
+msgid ""
+"How should the confidence interval be computed? By default, we use a "
+"analytical approach (chi-square). The alternative option is `Bootstrap`"
+msgstr ""
+"كيف تُحسب فترة الثقة؟ نستخدم افتراضيًا نهجًا تحليليًا (كاي تربيع). والخيار "
+"البديل `البوتستراب`"
+
+msgctxt "Descriptives|"
+msgid "Bootstrap confidence interval options"
+msgstr "خيارات فترات الثقة بالبوتستراب"
+
+msgctxt "Descriptives|"
+msgid "Bootstrap samples"
+msgstr "عينات التمهيد الإحصائي"
+
+msgctxt "Descriptives|"
+msgid "the number of bootstrap samples to be used."
+msgstr "عدد عينات بوتستراب المراد استخدامها."
+
+msgctxt "Descriptives|"
+msgid "Association matrix"
+msgstr "مصفوفة الاقتران"
+
+msgctxt "Descriptives|"
+msgid "Covariance"
+msgstr "التغاير"
+
+msgctxt "Descriptives|"
+msgid "Covariance value."
+msgstr "قيمة التغاير."
+
+msgctxt "Descriptives|"
+msgid "Correlation"
+msgstr "الارتباط"
+
+msgctxt "Descriptives|"
+msgid "Pearson's correlation coefficient."
+msgstr "معامل ارتباط بيرسون."
+
+msgctxt "Descriptives|"
+msgid "Use"
+msgstr "استخدام"
+
+msgctxt "Descriptives|"
+msgid "How to deal with missing values?"
+msgstr "كيف تتعامل مع القيم المفقودة؟"
+
+msgctxt "Descriptives|"
+msgid "Everything"
+msgstr "كل شيء"
+
+msgctxt "Descriptives|"
+msgid "use all observations, resulting in NA when there are missing values."
+msgstr "استخدم جميع المشاهدات، مما يؤدي إلى NA عندما تكون هناك قيم مفقودة."
+
+msgctxt "Descriptives|"
+msgid "Complete observations"
+msgstr "مشاهدات كاملة"
+
+msgctxt "Descriptives|"
+msgid ""
+"missing values are handled by casewise deletion (i.e., only use rows of the "
+"data set that are complete)."
+msgstr ""
+"يتم التعامل مع القيم المفقودة عن طريق الحذف حسب الحالة (أي، فقط استخدام صفوف "
+"مجموعة البيانات التي تكون كاملة)."
+
+msgctxt "Descriptives|"
+msgid "Pairwise compelete observations"
+msgstr "المشاهدات المكتملة زوجيًا"
+
+msgctxt "Descriptives|"
+msgid ""
+"use all complete pairs of observations on those variables. This can result "
+"in covariance or correlation matrices which are not positive semi-definite."
+msgstr ""
+"استخدام جميع أزواج المشاهدات المكتملة لهذه المتغيرات. قد ينتج عن ذلك مصفوفات "
+"تباين وتغاير أو ارتباط ليست موجبة شبه التعيين."
+
+msgctxt "Descriptives|"
+msgid "Values are group midpoints"
+msgstr "القيم هي نقاط منتصف المجموعات"
+
+msgctxt "Descriptives|"
+msgid "Basic Plots"
+msgstr "المخططات الأساسية"
+
+msgctxt "Descriptives|"
+msgid "Distribution plots"
+msgstr "مخططات التوزيع"
+
+msgctxt "Descriptives|"
+msgid ""
+"For continuous variables, displays a histogram and the fit of a "
+"nonparametric density estimator. For nominal and ordinal variables, displays "
+"a frequency distribution."
+msgstr ""
+"للمتغيرات المستمرة، عرض مدرج تكراري وملاءمة مقدِّر كثافة لامعلمي. وللمتغيرات "
+"الاسمية والرتبية، عرض توزيع تكراري."
+
+msgctxt "Descriptives|"
+msgid "Correlation plots"
+msgstr "مخططات الارتباط"
+
+msgctxt "Descriptives|"
+msgid ""
+"Displays a matrix of plots between continuous variables, with scatterplots "
+"between the variables in the off-diagonal entries, and histograms and "
+"density plots in the diagonal entries. The line represents the fit of a 1st, "
+"2nd, 3rd, or 4th order polynomial (the selection is based on the Bayesian "
+"information criterion; Schwarz, 1978)."
+msgstr ""
+"يعرض مصفوفة رسوم بين المتغيرات المستمرة، بمخططات تشتت في الخلايا خارج القطر "
+"ومدرجات تكرارية ورسوم كثافة على القطر. يمثل الخط ملاءمة كثيرة حدود من الدرجة "
+"1 أو 2 أو 3 أو 4 (يستند الاختيار إلى معيار المعلومات البايزي؛ Schwarz, 1978)."
+
+msgctxt "Descriptives|"
+msgid "Display density"
+msgstr "عرض منحنى كثافة"
+
+msgctxt "Descriptives|"
+msgid "Display rug marks"
+msgstr "عرض علامات البيانات الهامشية"
+
+msgctxt "Descriptives|"
+msgid "Bin width type"
+msgstr "نوع عرض الفئة"
+
+msgctxt "Descriptives|"
+msgid "Sturges"
+msgstr "ستورجس"
+
+msgctxt "Descriptives|"
+msgid "Scott"
+msgstr "سكوت"
+
+msgctxt "Descriptives|"
+msgid "Doane"
+msgstr "دوان (Doane)"
+
+msgctxt "Descriptives|"
+msgid "Freedman-Diaconis"
+msgstr "فريدمان–دياكونيس"
+
+msgctxt "Descriptives|"
+msgid "Manual"
+msgstr "يدوي"
+
+msgctxt "Descriptives|"
+msgid "Number of bins"
+msgstr "عدد الفئات"
+
+msgctxt "Descriptives|"
+msgid "Interval plots"
+msgstr "مخططات الفترات"
+
+msgctxt "Descriptives|"
+msgid ""
+"Displays the arithmetic mean and 95%% confidence interval for the arithmetic "
+"mean."
+msgstr "عرض المتوسط الحسابي وفترة الثقة 95%% للمتوسط الحسابي."
+
+msgctxt "Descriptives|"
+msgid "Pie charts"
+msgstr "رسوم القطاعات الدائرية"
+
+msgctxt "Descriptives|"
+msgid ""
+"Displays the distribution of a variable in a pie chart where each unique "
+"color an part of the pie corresponds to a unique observed value. Pie charts "
+"are not shown for scale variables."
+msgstr ""
+"عرض توزيع المتغير في مخطط دائري، يقابل كل لون وقطاع متميز فيه قيمة مشاهدة "
+"متميزة. لا تُعرض المخططات الدائرية للمتغيرات الكمية."
+
+msgctxt "Descriptives|"
+msgid "Dot plots"
+msgstr "المخططات النقطية"
+
+msgctxt "Descriptives|"
+msgid ""
+"Displays a dot plot, where the width of a dot corresponds to the bin width "
+"and the height of the stacked dots represents the number of observation in "
+"each bin."
+msgstr ""
+"عرض مخطط نقاط، يمثل عرض النقطة فيه عرض الفئة، ويمثل ارتفاع النقاط المتراكمة "
+"عدد المشاهدات في كل فئة."
+
+msgctxt "Descriptives|"
+msgid "Q-Q plots"
+msgstr "مخططات Q–Q"
+
+msgctxt "Descriptives|"
+msgid "Confidence interval"
+msgstr "فترة الثقة"
+
+msgctxt "Descriptives|"
+msgid "Categorical Plots"
+msgstr "مخططات المتغيرات الفئوية"
+
+msgctxt "Descriptives|"
+msgid "Pareto plots"
+msgstr "مخططات باريتو"
+
+msgctxt "Descriptives|"
+msgid ""
+"Displays the counts of each factor/level within the variable in a descending "
+"order. The y-axis represents the frequency (counts as grey bars) of each "
+"factor/level, the x-axis represents the factors/levels of the variable in an "
+"ordered sequence."
+msgstr ""
+"عرض تكرارات كل عامل/مستوى في المتغير بترتيب تنازلي. يمثل المحور y التكرار "
+"(أعمدة رمادية) لكل عامل/مستوى، ويمثل المحور x عوامل/مستويات المتغير مرتبةً."
+
+msgctxt "Descriptives|"
+msgid ""
+"By default, a cumulative line is drawn indicating the proportional "
+"contribution of each factor. A second vertical axis to the right side of the "
+"graph scales with this cumulative line and represents percentages to enable "
+"the description of the cumulative line."
+msgstr ""
+"يُرسم افتراضيًا خط تراكمي يوضح المساهمة النسبية لكل عامل. يتدرج محور رأسي ثانٍ "
+"على يمين الرسم وفق هذا الخط، ويعرض نسبًا مئوية لتسهيل تفسيره."
+
+msgctxt "Descriptives|"
+msgid ""
+"If \"Pareto rule\" is enabled, the two new lines enable a more precise "
+"assessment of factor/level contribution to the overall contribution (in "
+"percent) by using different input numbers."
+msgstr ""
+"عند تفعيل «قاعدة باريتو»، يتيح الخطان الجديدان تقييمًا أدق لمساهمة كل عامل/"
+"مستوى في المجموع (بالنسبة المئوية)، باستخدام قيم إدخال مختلفة."
+
+msgctxt "Descriptives|"
+msgid "Pareto rule"
+msgstr "قاعدة باريتو"
+
+msgctxt "Descriptives|"
+msgid "Shift accumulation line"
+msgstr "إزاحة خط التراكم"
+
+msgctxt "Descriptives|"
+msgid ""
+"Shifts the cumulative line so that it starts at the top-right corner of the "
+"first bar instead of in the middle. This corresponds to the traditional "
+"Pareto chart layout."
+msgstr ""
+"يزيح الخط التراكمي ليبدأ من الزاوية العلوية اليمنى للعمود الأول بدلًا من "
+"منتصفه. يوافق ذلك التنسيق التقليدي لمخطط باريتو."
+
+msgctxt "Descriptives|"
+msgid "Tilt x-axis labels"
+msgstr "إمالة تسميات المحور x"
+
+msgctxt "Descriptives|"
+msgid ""
+"Tilts the x-axis labels by 45 degrees to improve readability when there are "
+"many long levels."
+msgstr ""
+"إمالة تسميات المحور x بمقدار 45 درجة لتحسين القراءة عند كثرة المستويات ذات "
+"الأسماء الطويلة."
+
+msgctxt "Descriptives|"
+msgid "Add count variable"
+msgstr "إضافة متغير للتعداد"
+
+msgctxt "Descriptives|"
+msgid ""
+"Allows you to specify an additional variable that contains the counts for "
+"each category instead of letting the analysis compute frequencies "
+"automatically. This is useful when the data are already aggregated (e.g., "
+"each row represents a category with an associated frequency). If left empty, "
+"counts are calculated directly from the selected variable."
+msgstr ""
+"يتيح تحديد متغير إضافي يحتوي على تكرار كل فئة بدلًا من حساب التكرارات تلقائيًا "
+"في التحليل. يفيد ذلك عندما تكون البيانات مجمَّعة مسبقًا (كأن يمثل كل صف فئةً "
+"وتكرارها). إذا تُرك فارغًا، تُحسب التكرارات مباشرةً من المتغير المحدد."
+
+msgctxt "Descriptives|"
+msgid "Likert plots"
+msgstr "رسوم ليكرت"
+
+msgctxt "Descriptives|"
+msgid ""
+"Displays a horizontally stacked bar chart showing the contribution of levels "
+"within a variable in percent. Order of levels depends on defined order in "
+"the JASP data table. A legend below the graph provides an overview of levels "
+"and their respective colors in the graph."
+msgstr ""
+"يعرض مخطط أعمدة أفقيًا مكدسًا يوضح المساهمة النسبية المئوية لمستويات المتغير. "
+"يتبع ترتيب المستويات ترتيبها المحدد في جدول بيانات JASP. ويوضح مفتاح أسفل "
+"الرسم المستويات وألوانها المقابلة."
+
+msgctxt "Descriptives|"
+msgid ""
+"The y-axis represents the variables used, the x-axis represents the "
+"percentages. Percentage contribution of all lower-order (below the middle "
+"level) and higher-order (above the middle level) levels are displayed on "
+"their respective side of the graph."
+msgstr ""
+"يمثل المحور y المتغيرات المستخدمة، ويمثل المحور x النسب المئوية. تُعرض "
+"المساهمة النسبية المئوية لجميع المستويات الأدنى (دون المستوى الأوسط) والأعلى "
+"(فوق المستوى الأوسط) على جانبي الرسم الموافقين لها."
+
+msgctxt "Descriptives|"
+msgid ""
+"The graph displays percentages on the x-axis as positive in both directions. "
+"Reason for the chosen display (in two directions) is the graphs usefulness "
+"in survey research where levels often follow a Likert based order (e.g., "
+"high - low, likely - unlikely, agreement - disagreement). Therefore, the "
+"graph contains a split between levels at their median."
+msgstr ""
+"يعرض الرسم النسب المئوية على المحور x موجبةً في الاتجاهين. يفيد هذا العرض "
+"ثنائي الاتجاه في بحوث المسوح، حيث تتبع المستويات غالبًا ترتيب ليكرت (مثل "
+"مرتفع–منخفض، مرجح–غير مرجح، موافقة–عدم موافقة). لذلك يقسم الرسم المستويات "
+"عند وسيطها."
+
+msgctxt "Descriptives|"
+msgid ""
+"The number of variable levels determines the number of layers displayed. "
+"Layers represent the percentage distribution of the levels of the variable "
+"under investigation."
+msgstr ""
+"يحدد عدد مستويات المتغير عدد الطبقات المعروضة. تمثل الطبقات التوزيع النسبي "
+"المئوي لمستويات المتغير قيد الدراسة."
+
+msgctxt "Descriptives|"
+msgid ""
+"If the variables contain an uneven amount of levels, the middle level is "
+"displayed as a grey block in the middle of the stacked bar with its "
+"percentage contribution on top."
+msgstr ""
+"إذا كان عدد مستويات المتغيرات فرديًا، يُعرض المستوى الأوسط ككتلة رمادية وسط "
+"العمود المتراكم، وتظهر مساهمته المئوية أعلاه."
+
+msgctxt "Descriptives|"
+msgid "Assume all variables share the same levels"
+msgstr "افتراض اشتراك جميع المتغيرات في المستويات نفسها"
+
+msgctxt "Descriptives|"
+msgid "Adjustable font size for vertical axis"
+msgstr "حجم خط قابل للضبط للمحور الرأسي"
+
+msgctxt "Descriptives|"
+msgid "Normal"
+msgstr "طبيعي"
+
+msgctxt "Descriptives|"
+msgid "Small"
+msgstr "صغير"
+
+msgctxt "Descriptives|"
+msgid "Medium"
+msgstr "متوسط"
+
+msgctxt "Descriptives|"
+msgid "Large"
+msgstr "كبير"
+
+msgctxt "Descriptives|"
+msgid "Customizable Plots"
+msgstr "رسوم قابلة للتخصيص"
+
+msgctxt "Descriptives|"
+msgid "Boxplots"
+msgstr "مخططات الصندوق"
+
+msgctxt "Descriptives|"
+msgid ""
+"For continuous variables, displays a boxplot. Optionally, the outliers are "
+"labelled. Outliers are based on the interquartile range (IQR), i.e., [25th "
+"percentile] - 1.5 × IQR and [75th percentile] + 1.5 × IQR. Can also display "
+"in color, and has selectable boxplot, violin, and jitter elements for "
+"displaying the distribution of the data. This can be split by a categorical "
+"variable such as experimental condition."
+msgstr ""
+"يعرض مخطط صندوق للمتغيرات المستمرة، مع تسمية القيم المتطرفة اختياريًا. تُحدد "
+"القيم المتطرفة بالمدى الربيعي (IQR)، أي دون [المئين 25] - 1.5 × IQR أو فوق "
+"[المئين 75] + 1.5 × IQR. يتيح العرض بالألوان واختيار عناصر الصندوق والكمان "
+"والإزاحة العشوائية لعرض توزيع البيانات. يمكن تقسيمه حسب متغير فئوي، مثل "
+"الشرط التجريبي."
+
+msgctxt "Descriptives|"
+msgid "Boxplot element"
+msgstr "عنصر مخطط الصندوق"
+
+msgctxt "Descriptives|"
+msgid "Violin element"
+msgstr "عنصر رسم الكمان"
+
+msgctxt "Descriptives|"
+msgid "Jitter element"
+msgstr "عنصر الإزاحة العشوائية"
+
+msgctxt "Descriptives|"
+msgid "Use color palette"
+msgstr "استخدام لوحة الألوان"
+
+msgctxt "Descriptives|"
+msgid "Label outliers"
+msgstr "تسمية القيم المتطرفة"
+
+msgctxt "Descriptives|"
+msgid "Scatter plots"
+msgstr "مخططات التشتت"
+
+msgctxt "Descriptives|"
+msgid "Graph above scatter plot"
+msgstr "رسم أعلى مخطط التشتت"
+
+msgctxt "Descriptives|"
+msgid "Density"
+msgstr "الكثافة"
+
+msgctxt "Descriptives|"
+msgid "Histogram"
+msgstr "المدرج التكراري"
+
+msgctxt "Descriptives|"
+msgid "None"
+msgstr "بلا"
+
+msgctxt "Descriptives|"
+msgid "Graph right of scatter plot"
+msgstr "رسم يمين مخطط التشتت"
+
+msgctxt "Descriptives|"
+msgid "Add regression line"
+msgstr "إضافة خط انحدار"
+
+msgctxt "Descriptives|"
+msgid "Linear"
+msgstr "خطي"
+
+msgctxt "Descriptives|"
+msgid "Smooth"
+msgstr "تنعيم"
+
+msgctxt "Descriptives|"
+msgid "Show confidence interval"
+msgstr "إظهار فترة الثقة"
+
+msgctxt "Descriptives|"
+msgid "Show legend"
+msgstr "إظهار مفتاح الرسم"
+
+msgctxt "Descriptives|"
+msgid "Frequency plots"
+msgstr "مخططات التكرار"
+
+msgctxt "Descriptives|"
+msgid ""
+"visualizes data distributions, adapting to the type of variable selected. "
+"For scale variables, it generates histograms or density plots to show "
+"continuous data distributions. For categorical variables, it creates bar "
+"plots displaying counts or proportions of each category."
+msgstr ""
+"يعرض توزيعات البيانات وفق نوع المتغير المحدد. ينشئ مدرجات تكرارية أو رسوم "
+"كثافة للمتغيرات الكمية لعرض توزيعات البيانات المستمرة؛ وينشئ مخططات أعمدة "
+"للمتغيرات الفئوية لعرض تكرار كل فئة أو نسبتها."
+
+msgctxt "Descriptives|"
+msgid "Separate frequencies:"
+msgstr "التكرارات المنفصلة:"
+
+msgctxt "Descriptives|"
+msgid "Type for scale variables:"
+msgstr "النوع للمتغيرات الكمية:"
+
+msgctxt "Descriptives|"
+msgid "Whether to display a density plot or histogram."
+msgstr "تحديد ما إذا كان سيُعرض مخطط كثافة أو مدرج تكراري."
+
+msgctxt "Descriptives|"
+msgid "How to combine separate frequencies"
+msgstr "كيفية دمج التكرارات المنفصلة"
+
+msgctxt "Descriptives|"
+msgid "Options for separate bins of the histogram"
+msgstr "خيارات الفئات المنفصلة للمدرج التكراري"
+
+msgctxt "Descriptives|"
+msgid "Stack"
+msgstr "تكديس"
+
+msgctxt "Descriptives|"
+msgid ""
+"Stack: Bars are stacked vertically, combining counts across categories "
+"within each bin."
+msgstr "تكديس: تُكدَّس الأعمدة رأسيًا مع جمع التكرارات عبر الفئات داخل كل فاصل."
+
+msgctxt "Descriptives|"
+msgid "Identity"
+msgstr "تراكب"
+
+msgctxt "Descriptives|"
+msgid ""
+"Identity: Bars are layered on top of each other, with transparency often "
+"used to distinguish overlapping data."
+msgstr ""
+"تراكب: توضع الأعمدة فوق بعضها، وتُستخدم الشفافية غالبًا لتمييز البيانات "
+"المتداخلة."
+
+msgctxt "Descriptives|"
+msgid "Dodge"
+msgstr "تجاور"
+
+msgctxt "Descriptives|"
+msgid ""
+"Dodge: Bars are placed side-by-side, allowing for easy comparison of "
+"different categories within each bin."
+msgstr ""
+"تجاور: توضع الأعمدة جنبًا إلى جنب، مما يسهّل مقارنة الفئات المختلفة داخل كل "
+"فاصل."
+
+msgctxt "Descriptives|"
+msgid "Type for categorical variables:"
+msgstr "النوع للمتغيرات الفئوية:"
+
+msgctxt "Descriptives|"
+msgid "Counts"
+msgstr "الأعداد"
+
+msgctxt "Descriptives|"
+msgid "Proportions"
+msgstr "النسب"
+
+msgctxt "Descriptives|"
+msgid "Conditional proportions"
+msgstr "النسب المشروطة"
+
+msgctxt "Descriptives|"
+msgid ""
+"Display counts, proportions, or conditional proportions (conditional for "
+"each category on the x-axis)."
+msgstr ""
+"عرض التكرارات أو النسب أو النسب المشروطة (المشروطة بكل فئة على المحور x)."
+
+msgctxt "Descriptives|"
+msgid "Transparency"
+msgstr "الشفافية"
+
+msgctxt "Descriptives|"
+msgid "Tile heatmaps for selected variables"
+msgstr "خرائط حرارية متجاورة للمتغيرات المحددة"
+
+msgctxt "Descriptives|"
+msgid "Horizontal axis:"
+msgstr "المحور الأفقي:"
+
+msgctxt "Descriptives|"
+msgid "Vertical axis:"
+msgstr "المحور الرأسي:"
+
+msgctxt "Descriptives|"
+msgid "Width to height ratio of tiles"
+msgstr "نسبة عرض البلاطات إلى ارتفاعها"
+
+msgctxt "Descriptives|"
+msgid "Display value"
+msgstr "عرض القيمة"
+
+msgctxt "Descriptives|"
+msgid "For scale variables"
+msgstr "للمتغيرات الكمية"
+
+msgctxt "Descriptives|"
+msgid "Mean"
+msgstr "المتوسط"
+
+msgctxt "Descriptives|"
+msgid "Value itself"
+msgstr "القيمة نفسها"
+
+msgctxt "Descriptives|"
+msgid "Number of observations"
+msgstr "عدد المشاهدات"
+
+msgctxt "Descriptives|"
+msgid "For nominal and ordinal variables"
+msgstr "للمتغيرات الاسمية والرتبية"
+
+msgctxt "Descriptives|"
+msgid "Relative text size"
+msgstr "الحجم النسبي للنص"
+
+msgctxt "Descriptives|"
+msgid "Display legend"
+msgstr "عرض مفتاح الرسم"
+
+msgctxt "Descriptives|"
+msgid "Tables"
+msgstr "الجداول"
+
+msgctxt "Descriptives|"
+msgid "Frequency tables"
+msgstr "جداول التكرارات"
+
+msgctxt "Descriptives|"
+msgid "Frequency Tables (nominal and ordinal variables)"
+msgstr "جداول التكرارات (المتغيرات الاسمية والرتبية)"
+
+msgctxt "Descriptives|"
+msgid "Displays a frequency table for each variable."
+msgstr "عرض جدول تكراري لكل متغير."
+
+msgctxt "Descriptives|"
+msgid "Maximum distinct values"
+msgstr "الحد الأقصى للقيم المتميزة"
+
+msgctxt "Descriptives|"
+msgid "Stem and leaf tables"
+msgstr "جداول الساق والأوراق"
+
+msgctxt "Descriptives|"
+msgid "Displays the spread of a variable."
+msgstr "عرض تشتت المتغير."
+
+msgctxt "Descriptives|"
+msgid "Stem: the first digit(s)."
+msgstr "الساق: الرقم الأول أو الأرقام الأولى."
+
+msgctxt "Descriptives|"
+msgid "Leaf: the first digit after the stem."
+msgstr "الورقة: أول رقم بعد الساق."
+
+msgctxt "Descriptives|"
+msgid "scale"
+msgstr "المقياس"
+
+msgctxt "Descriptives|"
+msgid ""
+"The scale parameter controls how much the table is expanded. For example, "
+"scale = 2 will cause the table to be roughly twice as long as the default "
+"(scale = 1)."
+msgstr ""
+"تتحكم معلمة المقياس في مقدار توسيع الجدول. مثلًا، تجعل القيمة scale = 2 "
+"الجدول بطول يساوي تقريبًا ضعفي طوله الافتراضي (scale = 1)."
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"The <b>Plot Builder (beta)</b> lets you assemble a complete figure in just a "
+"few clicks.<br/><br/><ol><li><b>Decide on design:</b> At the very top choose "
+"<i>Repeated measurements → Yes</i> if the same subjects are measured more "
+"than once (e.g., across time-points or conditions); otherwise leave <i>No</"
+"i> selected. </li><li><b>Map your variables:</b> Drag variables from the "
+"list on the left into the fields on the right (X-Axis, Y-Axis, etc). </"
+"li><li><b>Choose what to display:</b> Expand the <i>Data and geometries</i> "
+"accordion to add layers such as raw points, histograms/box-/violin plots, "
+"counts, proportions, Mean or Median summaries, etc.</li><li><b>Polish the "
+"figure:</b> Use the remaining accordions to fine-tune axes, titles, "
+"annotations, themes, colors, sizing, and legend placement.</li>"
+msgstr ""
+"يتيح <b>منشئ الرسوم (تجريبي)</b> تكوين شكل كامل بنقرات قليلة.<br/><br/"
+"><ol><li><b>حدّد التصميم:</b> اختر أعلى الواجهة <i>قياسات متكررة → نعم</i> "
+"إذا قيس الأفراد أنفسهم أكثر من مرة (عبر أزمنة أو شروط مثلًا)؛ وإلا أبقِ <i>لا</"
+"i> محددًا. </li><li><b>اربط المتغيرات:</b> اسحب المتغيرات من القائمة اليسرى "
+"إلى الحقول اليمنى (المحور X، والمحور Y، وغيرها). </li><li><b>اختر المحتوى:</"
+"b> وسّع قسم <i>البيانات والأشكال الهندسية</i> لإضافة طبقات كالنقاط الخام "
+"والمدرجات التكرارية والصناديق والكمان والتكرارات والنسب وملخصات المتوسط أو "
+"الوسيط. </li><li><b>اضبط الشكل:</b> استخدم الأقسام الأخرى لتخصيص المحاور "
+"والعناوين والتعليقات والسمات والألوان والأحجام وموضع المفتاح.</li>"
+
+msgctxt "jaspPlotBuilder|"
+msgid "References"
+msgstr "المراجع"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"The basic setup: decide on the design (repeated-measures or non-repeated-"
+"measures) and select the variables"
+msgstr ""
+"الإعداد الأساسي: تحديد التصميم (قياسات متكررة أو غير متكررة) واختيار "
+"المتغيرات"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Plot 1"
+msgstr "الرسم 1"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Repeated measurements"
+msgstr "القياسات المتكررة"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Select whether you want to create a repeated-measures plot or a non-repeated-"
+"measures plot"
+msgstr "تحديد ما إذا كنت تريد إنشاء مخطط لقياسات متكررة أو لقياسات غير متكررة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "No"
+msgstr "لا"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Select this to create a non-repeated-measures plot"
+msgstr "حدد هذا الخيار لإنشاء مخطط لقياسات غير متكررة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Yes"
+msgstr "نعم"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Select this to create a repeated-measures plot"
+msgstr "حدد هذا الخيار لإنشاء مخطط لقياسات متكررة"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"ON (listwise deletion): if a case is missing even one of the selected "
+"variables, the whole case is excluded.OFF: keep every case and ignore only "
+"the specific values that are missing"
+msgstr ""
+"مفعّل (الحذف القائمي): تُستبعد الحالة كاملةً إن افتقدت أي متغير محدد. معطّل: "
+"تُحفظ كل حالة، وتُتجاهل فقط القيم المحددة المفقودة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Delete missing values listwise"
+msgstr "حذف الحالات ذات القيم المفقودة بالكامل"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Input for non-repeated measures plot"
+msgstr "مدخلات رسم القياسات غير المتكررة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "X-Axis Variable"
+msgstr "متغير المحور X"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Select the variable for the X-Axis"
+msgstr "اختر متغير المحور X"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Y-Axis Variable"
+msgstr "متغير المحور Y"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Select the variable for the Y-Axis"
+msgstr "اختر متغير المحور Y"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Group Variable"
+msgstr "متغير المجموعة"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Select the variable for data grouping, which will also determine the "
+"coloring."
+msgstr "تحديد متغير تجميع البيانات، وهو الذي سيحدد التلوين أيضًا."
+
+msgctxt "jaspPlotBuilder|"
+msgid "Split (Columns)"
+msgstr "تقسيم (أعمدة)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "You can choose a variable to split the plots into columns"
+msgstr "يمكنك اختيار متغير لتوزيع المخططات على أعمدة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Split (Rows)"
+msgstr "تقسيم (صفوف)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "You can choose a variable to split the plots into rows"
+msgstr "يمكنك اختيار متغير لتوزيع المخططات على صفوف"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Grid"
+msgstr "شبكة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "You can choose a variable to make a grid"
+msgstr "يمكنك اختيار متغير لإنشاء شبكة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Input for repeated measures plot"
+msgstr "مدخلات رسم القياسات المتكررة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Repeated Measures Factors"
+msgstr "عوامل القياسات المتكررة"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Here you can specify the factor for the repeated measures. For example, it "
+"could be time (e.g., 24 h, 48 h, 72 h) or conditions like before and after"
+msgstr ""
+"يمكنك هنا تحديد عامل القياسات المتكررة، مثل الزمن (24 ساعة أو 48 ساعة أو 72 "
+"ساعة) أو حالات مثل قبل وبعد"
+
+msgctxt "jaspPlotBuilder|"
+msgid "RM Factor"
+msgstr "عامل القياسات المتكررة"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Assign the variables that correspond to each level of the repeated measures "
+"factor. For example, if the factor is time, assign variables like '24h', "
+"'48h', and '72h'"
+msgstr ""
+"إسناد المتغيرات المقابلة لكل مستوى من عامل القياسات المتكررة. مثلًا، إذا كان "
+"العامل الزمن، فأسند متغيرات مثل '24h' و'48h' و'72h'"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Repeated Measures Cells"
+msgstr "خلايا القياسات المتكررة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Between Subject Factors"
+msgstr "العوامل بين الأفراد"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Select the between-subject factors that distinguish different groups of "
+"subjects, such as treatment group, gender, or genotype. These variables must "
+"be categorical (nominal) with at least two levels"
+msgstr ""
+"حدّد العوامل بين الأفراد التي تميّز مجموعات الأفراد المختلفة، مثل مجموعة "
+"المعالجة أو الجنس أو النمط الجيني. يجب أن تكون هذه المتغيرات فئوية (اسمية) "
+"ولها مستويان على الأقل."
+
+msgctxt "jaspPlotBuilder|"
+msgid "Covariates"
+msgstr "المتغيرات المصاحبة"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Select continuous variables that may influence the outcome and should be "
+"included as covariates in the analysis"
+msgstr ""
+"انتق متغيرات مستمرة يمكن أن تؤثر على النتيجة وينبغي إدراجها كمتغيرات مصاحبة "
+"في التحليل"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Assign repeated measures components"
+msgstr "تعيين مكونات القياسات المتكررة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Repeated Measures Components"
+msgstr "مكونات القياسات المتكررة"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Select the variable for data grouping, which will also determine the coloring"
+msgstr "تحديد متغير تجميع البيانات، وهو الذي سيحدد التلوين أيضًا"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Data and geometries"
+msgstr "البيانات والأشكال الهندسية"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Individual data points"
+msgstr "نقاط بيانات فردية"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Required: X AND Y-Axis Variables"
+msgstr "مطلوب: متغيرا المحورين X وY معًا"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Check this option to show individual data points on the plot"
+msgstr "حدد هذا الخيار لعرض نقاط البيانات الفردية على الرسم"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Set the point size"
+msgstr "ضبط حجم النقطة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Point size"
+msgstr "حجم النقطة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Size by variable"
+msgstr "الحجم حسب المتغير"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Choose this if you want the point size to be determined by a variable rather "
+"than a fixed constant"
+msgstr ""
+"اختر هذا الخيار إذا أردت تحديد حجم النقطة بحسب متغير بدلًا من قيمة ثابتة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Shape by variable"
+msgstr "الشكل حسب المتغير"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Choose this if you want the point shape to be determined by a variable"
+msgstr "اختر هذا الخيار لتحديد شكل النقاط حسب متغير"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Jitter height"
+msgstr "ارتفاع الإزاحة العشوائية"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Jitter width"
+msgstr "عرض الإزاحة العشوائية"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Transparency"
+msgstr "الشفافية"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Set the transparency"
+msgstr "ضبط الشفافية"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Dodge"
+msgstr "تجاور"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Adjusts the horizontal “dodge” spacing between subgroup geometric elements. "
+"Only takes effect when a grouping variable is mapped (e.g., male vs. female "
+"within each species). A value of 0 overlays the elements; higher values push "
+"the subgroups farther apart"
+msgstr ""
+"يضبط التباعد الأفقي «المتجاور» بين العناصر الهندسية للمجموعات الفرعية. لا "
+"يؤثر إلا عند ربط متغير للتجميع (مثل الذكور والإناث داخل كل نوع). تؤدي القيمة "
+"0 إلى تراكب العناصر، وتباعد القيم الأعلى بين المجموعات الفرعية."
+
+msgctxt "jaspPlotBuilder|"
+msgid "Black outline"
+msgstr "حد خارجي أسود"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add a black outline/border to the elements"
+msgstr "إضافة إطار/حدّ أسود للعناصر"
+
+msgctxt "jaspPlotBuilder|"
+msgid "White outline"
+msgstr "حد خارجي أبيض"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add a white outline/border to the elements"
+msgstr "إضافة إطار/حدّ أبيض للعناصر"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Empty circles"
+msgstr "دوائر فارغة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Remove the fill"
+msgstr "إزالة التعبئة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Point Size Variable"
+msgstr "متغير حجم النقطة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Min point size"
+msgstr "أدنى حجم للنقطة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Max point size"
+msgstr "أقصى حجم للنقطة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Point Shape Variable"
+msgstr "متغير شكل النقطة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add ellipse"
+msgstr "إضافة شكل بيضوي"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Add a statistical ellipse around the points.'Ellipse type' controls the "
+"method:\"t\" assumes a multivariate t-distribution,\"Normal\" assumes a "
+"multivariate normal distribution,and \"Euclidean\" draws a circle whose "
+"radius equals the value of 'Level'"
+msgstr ""
+"إضافة قطع ناقص إحصائي حول النقاط. يحدد 'نوع القطع الناقص' الطريقة: يفترض "
+"\"t\" توزيع t متعدد المتغيرات، و\"طبيعي\" توزيعًا طبيعيًا متعدد المتغيرات، "
+"ويرسم \"إقليدي\" دائرة نصف قطرها قيمة 'المستوى'"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Ellipse type"
+msgstr "نوع القطع الناقص"
+
+msgctxt "jaspPlotBuilder|"
+msgid "t"
+msgstr "t"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Normal"
+msgstr "طبيعي"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Euclidean"
+msgstr "إقليدية"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Level"
+msgstr "المستوى"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Confidence level (for t and normal ellipse type) or radius (euclidean "
+"ellipse type)"
+msgstr "مستوى الثقة لنوعي القطع الناقص t والطبيعي، أو نصف القطر للنوع الإقليدي"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Connect data points (requires repeated measures)"
+msgstr "وصل نقاط البيانات (يتطلب قياسات متكررة)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Line width"
+msgstr "عرض الخط"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Distributions (histogram, boxplot, violin)"
+msgstr "التوزيعات (مدرج تكراري، صندوق، كمان)"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Required: X OR Y-Axis Variable (histogram); X AND Y-Axis Variables (boxplot, "
+"violin)"
+msgstr ""
+"مطلوب: متغير المحور X أو Y (للمدرج التكراري)؛ ومتغيرا المحورين X وY (لمخططي "
+"الصندوق والكمان)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Histogram"
+msgstr "المدرج التكراري"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Check this option to create histogram for x or y variables. Histogram "
+"requires either X-Axis or X-Axis variable, but not both."
+msgstr ""
+"حدد هذا الخيار لإنشاء مدرج تكراري لمتغير x أو y. يتطلب المدرج التكراري متغير "
+"المحور X أو Y، وليس كليهما."
+
+msgctxt "jaspPlotBuilder|"
+msgid "Number of bins"
+msgstr "عدد الفئات"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Sets the number of bins used to divide the data range in histograms.More "
+"bins give finer detail, fewer bins give a more general overview"
+msgstr ""
+"تعيين عدد الفئات لتقسيم نطاق البيانات في المدرجات التكرارية. تعطي الفئات "
+"الأكثر تفاصيل أدق، والأقل نظرةً أعمّ"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Density"
+msgstr "الكثافة"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Check this option to overlay a density estimate on the histogram. Density "
+"can be shown as scaled (0–1) or on the histogram count scale."
+msgstr ""
+"حدد هذا الخيار لإظهار تقدير كثافة فوق المدرج التكراري. يمكن عرض الكثافة بعد "
+"تحجيمها (0–1) أو على مقياس تكرارات المدرج."
+
+msgctxt "jaspPlotBuilder|"
+msgid "Density overlay mode"
+msgstr "وضع تراكب الكثافات"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Choose whether the density curve is scaled to the histogram count ('Count'), "
+"or normalized to a maximum of 1 ('Scaled')"
+msgstr ""
+"اختيار تحجيم منحنى الكثافة بحسب تكرارات المدرج ('التكرار')، أو تطبيعه لتصبح "
+"قيمته القصوى 1 ('مُحجَّم')"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Count"
+msgstr "العدد"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Show density on the histogram count scale (area under the curve equals total "
+"count)"
+msgstr ""
+"عرض الكثافة على مقياس تكرارات المدرج التكراري (المساحة تحت المنحنى تساوي "
+"إجمالي التكرارات)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Scaled (0–1)"
+msgstr "موحّد المقياس (0–1)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Show density scaled so that the maximum of the curve is 1"
+msgstr "تحجيم الكثافة بحيث تصبح القيمة القصوى للمنحنى 1"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Set the transparency for the density overlay"
+msgstr "ضبط شفافية الكثافة المتراكبة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Set the line width for the density overlay"
+msgstr "ضبط عرض خط الكثافة المتراكبة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Boxplot"
+msgstr "مخطط الصندوق"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Check this option to create boxplot. Boxplot and violin plot require both X-"
+"Axis and Y-Axis variables."
+msgstr ""
+"حدد هذا الخيار لإنشاء مخطط صندوق. يتطلب مخططا الصندوق والكمان متغيري "
+"المحورين X وY معًا."
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Sets the line width of the geometric element (e.g., boxplot, violin, error "
+"bar). Increase for thicker outlines, decrease for thinner ones"
+msgstr ""
+"تعيين عرض خط العنصر الهندسي (مثل الصندوق أو الكمان أو شريط الخطأ). زِده لحدود "
+"أسمك، وخفّضه لحدود أرفع"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Boxplot width"
+msgstr "عرض مخطط الصندوق"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Set the width of the boxplots"
+msgstr "ضبط عرض الرسوم الصندوقية"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Whiskers width"
+msgstr "عرض الشعيرات"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Sets the horizontal width of the whiskers in a boxplot"
+msgstr "تعيين العرض الأفقي للشعيرات في مخطط الصندوق"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Show outliers"
+msgstr "إظهار القيم المتطرفة"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Displays individual outlier points beyond the whiskers in a boxplot. "
+"Outliers are defined as values that fall outside the range of Q1 − coef × "
+"IQR and Q3 + coef × IQR"
+msgstr ""
+"عرض القيم المتطرفة الفردية خارج شعيرات الصندوق. وتُعرَّف بأنها القيم الواقعة "
+"خارج النطاق بين Q1 − coef × IQR وQ3 + coef × IQR"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Outlier coef"
+msgstr "معامل القيم المتطرفة"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Sets the multiplier (coef) used to define outliers in a boxplot. Outliers "
+"are values beyond Q1 − coef × IQR or Q3 + coef × IQR"
+msgstr ""
+"تعيين المضاعِف (coef) المستخدم لتعريف القيم المتطرفة في مخطط الصندوق. القيم "
+"المتطرفة تقع دون Q1 − coef × IQR أو فوق Q3 + coef × IQR."
+
+msgctxt "jaspPlotBuilder|"
+msgid "Outlier size"
+msgstr "حجم علامة القيم المتطرفة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Set the size of the outliers"
+msgstr "ضبط حجم علامات القيم المتطرفة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Violin plot"
+msgstr "مخطط الكمان"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Check this option to add a violin plot to your visualization. Boxplot and "
+"violin plot require both x-axis and y-axis variables."
+msgstr ""
+"حدد هذا الخيار لإضافة مخطط كمان إلى العرض البياني. يتطلب مخططا الصندوق "
+"والكمان متغيري المحورين x وy معًا."
+
+msgctxt "jaspPlotBuilder|"
+msgid "Scale method"
+msgstr "طريقة ضبط المقياس"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Controls how the width of each violin is scaled:<b>Area</b>: all violins "
+"have the same area (default in ggplot2).<b>Count</b>: violins are scaled by "
+"the number of observations in each group.<b>Width</b>: all violins have the "
+"same maximum width, regardless of group size."
+msgstr ""
+"يضبط تحجيم عرض كل شكل كمان:<b>المساحة</b>: تتساوى مساحات جميع أشكال الكمان "
+"(الافتراضي في ggplot2).<b>التكرار</b>: يُضبط الحجم حسب عدد المشاهدات في كل "
+"مجموعة.<b>العرض</b>: يتساوى أقصى عرض لجميع أشكال الكمان بصرف النظر عن حجم "
+"المجموعة."
+
+msgctxt "jaspPlotBuilder|"
+msgid "Area"
+msgstr "المساحة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Width"
+msgstr "العرض"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Draw quantiles"
+msgstr "رسم القيم الكمية"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Draws horizontal lines at the specified quantiles inside each violin. Use "
+"comma-separated values between 0 and 1 (e.g., 0.25, 0.5, 0.75) to show "
+"quartiles or other custom quantiles."
+msgstr ""
+"رسم خطوط أفقية عند القيم الكمية المحددة داخل كل رسم كمان. استخدم قيمًا مفصولة "
+"بفواصل بين 0 و1 (مثل 0.25, 0.5, 0.75) لعرض الربيعات أو قيم كمية مخصصة أخرى."
+
+msgctxt "jaspPlotBuilder|"
+msgid "Trim violins"
+msgstr "اقتطاع رسوم الكمان"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"If checked, the violins are trimmed to the range of the data. If unchecked, "
+"the density tails may extend beyond the observed values."
+msgstr ""
+"عند تحديده، تُقص مخططات الكمان إلى نطاق البيانات. وإلا فقد تمتد ذيول الكثافة "
+"خارج القيم المشاهدة."
+
+msgctxt "jaspPlotBuilder|"
+msgid "Amounts (count and sum)"
+msgstr "المقادير (العدد والمجموع)"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"This section adds layers that visualise amounts. <b>Dodge</b> shifts "
+"subgroup geoms sideways so they don’t overlap. <b>Size / Width</b> sets the "
+"thickness of bars and lines or the radius of dots. <b>Transparency (alpha)</"
+"b> controls opacity: 0 = invisible, 1 = solid. <b>Outline (black / white)</"
+"b> toggles a border around the shape. "
+msgstr ""
+"يضيف هذا القسم طبقات لعرض المقادير. يزيح <b>التجاور</b> أشكال المجموعات "
+"الفرعية أفقيًا لمنع التراكب. يحدد <b>الحجم / العرض</b> سمك الأعمدة والخطوط أو "
+"نصف قطر النقاط. تضبط <b>الشفافية (ألفا)</b> العتامة: 0 = مخفي، 1 = مصمت. "
+"يفعّل <b>المحيط (أسود / أبيض)</b> حدًا حول الشكل. "
+
+msgctxt "jaspPlotBuilder|"
+msgid "Required: X OR Y-Axis Variable"
+msgstr "مطلوب: متغير المحور X أو Y"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Count bar"
+msgstr "أعمدة التكرارات"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Enable to add a count bar to the plot."
+msgstr "تفعيل إضافة أعمدة التكرارات إلى الرسم."
+
+msgctxt "jaspPlotBuilder|"
+msgid "Bar width"
+msgstr "عرض العمود"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Count dash"
+msgstr "شرطات التكرارات"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Enable to add dashed lines to the plot"
+msgstr "تفعيل إضافة خطوط متقطعة إلى الرسم"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Dash width"
+msgstr "عرض الشرطة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Black dash"
+msgstr "خط أسود متقطع"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Count dot"
+msgstr "نقاط التكرارات"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Enable to add count dots to the plot"
+msgstr "تفعيل إضافة نقاط التكرارات إلى الرسم"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Dot size"
+msgstr "حجم النقطة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Count line"
+msgstr "خط التكرارات"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Enable to add count lines to the plot"
+msgstr "تفعيل إضافة خطوط التكرارات إلى الرسم"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Black line"
+msgstr "خط أسود"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Count area"
+msgstr "مساحة التكرارات"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Enable to add a count area to the plot"
+msgstr "تفعيل إضافة مساحة التكرارات إلى الرسم"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Count value"
+msgstr "قيمة التكرار"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Enable to add count values to the plot"
+msgstr "تفعيل إضافة قيم التكرارات إلى الرسم"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Font size"
+msgstr "حجم الخط"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Accuracy"
+msgstr "الدقة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Horizontal justification"
+msgstr "المحاذاة الأفقية"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Vertical justification"
+msgstr "المحاذاة العمودية"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Black text"
+msgstr "نص أسود"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Sum bar"
+msgstr "أعمدة المجموع"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Enable to add a sum bar to the plot."
+msgstr "تفعيل إضافة أعمدة المجموع إلى الرسم."
+
+msgctxt "jaspPlotBuilder|"
+msgid "Sum dash"
+msgstr "شرطات المجموع"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Enable to add dashed lines to the plot."
+msgstr "تفعيل إضافة خطوط متقطعة إلى الرسم."
+
+msgctxt "jaspPlotBuilder|"
+msgid "Sum dot"
+msgstr "نقاط المجموع"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Enable to add sum dots to the plot."
+msgstr "تفعيل إضافة نقاط المجموع إلى الرسم."
+
+msgctxt "jaspPlotBuilder|"
+msgid "Sum line"
+msgstr "خط المجموع"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Enable to add a sum line to the plot."
+msgstr "تفعيل إضافة خط المجموع إلى الرسم."
+
+msgctxt "jaspPlotBuilder|"
+msgid "Sum area"
+msgstr "مساحة المجموع"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Enable to add a sum area to the plot."
+msgstr "تفعيل إضافة مساحة المجموع إلى الرسم."
+
+msgctxt "jaspPlotBuilder|"
+msgid "Sum value"
+msgstr "قيمة المجموع"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Enable to add sum values to the plot."
+msgstr "تفعيل إضافة قيم المجموع إلى الرسم."
+
+msgctxt "jaspPlotBuilder|"
+msgid "Proportions"
+msgstr "النسب"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Visualise how each subgroup contributes to the whole Requires one Group "
+"variable plus either an X- or Y-axis variable Absolute mode stacks raw "
+"counts; Relative mode rescales each stack to 0-1 or 0-100 % Common controls: "
+"Transparency sets opacity, Reverse order flips the stack sequence, Line "
+"width outlines area stacks, Replace N/A turns missing groups into a separate "
+"slice"
+msgstr ""
+"يعرض مساهمة كل مجموعة فرعية في المجموع. يتطلب متغير تجميع ومتغيرًا للمحور X "
+"أو Y. يكدس الوضع المطلق التكرارات الخام؛ ويعيد الوضع النسبي تحجيم كل رصة إلى "
+"0-1 أو 0-100 %. الضوابط المشتركة: الشفافية للعتامة، وعكس الترتيب لقلب ترتيب "
+"الرص، وعرض الخط لمحيط المساحات المكدَّسة، واستبدال N/A لجعل المجموعات المفقودة "
+"شريحةً مستقلة."
+
+msgctxt "jaspPlotBuilder|"
+msgid "Required: Group Variable AND X- or Y-Axis Variable"
+msgstr "مطلوب: متغير المجموعة، مع متغير المحور X أو Y"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Proportion mode"
+msgstr "وضع النسب"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Absolute"
+msgstr "مطلق"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Stack heights show raw counts"
+msgstr "تمثل ارتفاعات الأجزاء المكدّسة التكرارات الخام"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Relative"
+msgstr "نسبي"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Each stack is rescaled so its total height equals 100 %"
+msgstr "يُعاد تحجيم كل مجموعة من الأجزاء المكدسة ليبلغ إجمالي ارتفاعها 100 %."
+
+msgctxt "jaspPlotBuilder|"
+msgid "Bar stack"
+msgstr "أعمدة مكدسة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add stacked bars for each category using the selected proportion mode"
+msgstr "أضف أعمدة مكدسة لكل فئة باستخدام نمط النسب المحدد"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Reverse order"
+msgstr "عكس الترتيب"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Area stack"
+msgstr "مساحات مكدسة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add stacked areas connected across categories"
+msgstr "إضافة مساحات مكدسة متصلة عبر الفئات"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Replace N/A"
+msgstr "استبدال N/A"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Treat missing groups as a separate slice"
+msgstr "التعامل مع المجموعات المفقودة كشريحة منفصلة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Show as percentages"
+msgstr "عرض كنسب مئوية"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Format the relative scale from 0 % to 100 % instead of 0 to 1"
+msgstr "نسّق المقياس النسبي من 0 % إلى 100 % بدلًا من 0 إلى 1"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Mean"
+msgstr "المتوسط"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Summary layers that display the arithmetic mean of the Y variable for every "
+"X (or vice versa). Requires both X and Y axes mapped. Mean can be rendered "
+"as bar, line, dot, dash, area, or value. Common controls: <b>Dodge</b> "
+"separates sub-groups, <b>Transparency</b> sets opacity, <b>Size/width</b> "
+"changes thickness, <b>Outline</b> toggles borders"
+msgstr ""
+"طبقات ملخصة تعرض المتوسط الحسابي للمتغير Y عند كل X (أو العكس). تتطلب ربط "
+"المحورين X وY. يمكن عرض المتوسط كعمود أو خط أو نقطة أو شرطة أو مساحة أو "
+"قيمة. الضوابط المشتركة: <b>التجاور</b> لفصل المجموعات الفرعية، و<b>الشفافية</"
+"b> للعتامة، و<b>الحجم/العرض</b> للسمك، و<b>المحيط</b> للحدود."
+
+msgctxt "jaspPlotBuilder|"
+msgid "Mean bar"
+msgstr "أعمدة المتوسط"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add mean bars"
+msgstr "إضافة أشرطة المتوسطات"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Mean dash"
+msgstr "شرطات المتوسط"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add dashed mean lines"
+msgstr "إضافة خطوط متقطعة للمتوسطات"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Mean dot"
+msgstr "نقطة المتوسط"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add mean dots"
+msgstr "إضافة نقاط المتوسطات"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Mean line"
+msgstr "خط المتوسط"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add mean profile lines"
+msgstr "إضافة خطوط تربط المتوسطات"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Mean area"
+msgstr "مساحة المتوسط"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add filled mean areas"
+msgstr "إضافة مساحات معبأة تمثل المتوسطات"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Mean value"
+msgstr "قيمة المتوسط"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add numeric mean labels"
+msgstr "إضافة تسميات عددية للمتوسطات"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Sets the rounding increment for the mean value; 0.1 gives one decimal, 0.01 "
+"gives two"
+msgstr "تعيين خطوة تقريب المتوسط؛ تعطي 0.1 منزلة عشرية واحدة، و0.01 منزلتين"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Median"
+msgstr "الوسيط"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Summary layers that display the median of the Y variable for every X (or "
+"vice versa). Requires both X and Y axes mapped. Median can be rendered as "
+"bar, line, dot, dash, area, or value. Common controls: <b>Dodge</b> "
+"separates sub-groups, <b>Transparency</b> sets opacity, <b>Size/width</b> "
+"changes thickness, <b>Outline</b> toggles borders"
+msgstr ""
+"طبقات ملخصة تعرض وسيط المتغير Y عند كل X (أو العكس). تتطلب ربط المحورين X "
+"وY. يمكن عرض الوسيط كعمود أو خط أو نقطة أو شرطة أو مساحة أو قيمة. الضوابط "
+"المشتركة: <b>التجاور</b> لفصل المجموعات الفرعية، و<b>الشفافية</b> للعتامة، "
+"و<b>الحجم/العرض</b> للسمك، و<b>المحيط</b> للحدود."
+
+msgctxt "jaspPlotBuilder|"
+msgid "Median bar"
+msgstr "أعمدة الوسيط"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add median bars"
+msgstr "إضافة أشرطة الوسيطات"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Median dash"
+msgstr "شرطات الوسيط"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add dashed median lines"
+msgstr "إضافة خطوط متقطعة للوسيطات"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Median dot"
+msgstr "نقطة الوسيط"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add median dots"
+msgstr "إضافة نقاط الوسيطات"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Median line"
+msgstr "خط الوسيط"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add median profile lines"
+msgstr "إضافة خطوط تربط الوسيطات"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Median area"
+msgstr "مساحة الوسيط"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add filled median areas"
+msgstr "إضافة مساحات معبأة تمثل الوسيطات"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Median value"
+msgstr "قيمة الوسيط"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add numeric median labels"
+msgstr "إضافة تسميات عددية للوسيطات"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Sets the rounding increment for the median value; 0.1 gives one decimal, "
+"0.01 gives two"
+msgstr "تعيين خطوة تقريب الوسيط؛ تعطي 0.1 منزلة عشرية واحدة، و0.01 منزلتين"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Error bars and ribbons (range, SD, SEM, 95% CI)"
+msgstr "أشرطة وأحزمة الخطأ (المدى، SD، SEM، فترة ثقة 95%)"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Shows variability with vertical bars or shaded ribbons. Choose <b>Range</b> "
+"(min–max), <b>SD</b>, <b>SEM</b>, or <b>95 % CI</b>. Common controls: "
+"<b>Dodge</b> offsets overlapping groups, <b>Width/Line width</b> adjusts "
+"thickness, <b>Transparency</b> sets opacity, <b>Black lines</b> toggles "
+"outlines"
+msgstr ""
+"يعرض التشتت بأشرطة رأسية أو نطاقات مظللة. اختر <b>المدى</b> (الأدنى–الأقصى)، "
+"أو <b>SD</b>، أو <b>SEM</b>، أو <b>فترة ثقة 95 %</b>. الضوابط المشتركة: "
+"<b>التجاور</b> لإزاحة المجموعات المتراكبة، و<b>العرض/عرض الخط</b> للسمك، "
+"و<b>الشفافية</b> للعتامة، و<b>الخطوط السوداء</b> لإظهار المحيط."
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"The optimal dodge value is 0 if both X and Y-Axis Variables are continuous"
+msgstr "قيمة الإزاحة المثلى 0 إذا كان متغيرا المحورين X وY مستمرين"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Range error bar"
+msgstr "شريط خطأ المدى"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add range error bars"
+msgstr "إضافة أشرطة خطأ تمثل المدى"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Black lines"
+msgstr "خطوط سوداء"
+
+msgctxt "jaspPlotBuilder|"
+msgid "SD error bar"
+msgstr "شريط خطأ الانحراف المعياري"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add SD error bars"
+msgstr "إضافة أشرطة خطأ تمثل الانحراف المعياري"
+
+msgctxt "jaspPlotBuilder|"
+msgid "SEM error bar"
+msgstr "شريط الخطأ المعياري للمتوسط"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add SEM error bars"
+msgstr "إضافة أشرطة خطأ تمثل الخطأ المعياري للمتوسط"
+
+msgctxt "jaspPlotBuilder|"
+msgid "95% CI error bar"
+msgstr "شريط خطأ لفترة الثقة 95%"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add 95 % CI error bars"
+msgstr "إضافة أشرطة خطأ لفترة الثقة 95 %"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Range ribbon"
+msgstr "شريط المدى"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add range ribbons"
+msgstr "إضافة أشرطة ظل تمثل المدى"
+
+msgctxt "jaspPlotBuilder|"
+msgid "SD ribbon"
+msgstr "شريط الانحراف المعياري"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add SD ribbons"
+msgstr "إضافة أشرطة ظل تمثل الانحراف المعياري"
+
+msgctxt "jaspPlotBuilder|"
+msgid "SEM ribbon"
+msgstr "شريط الخطأ المعياري للمتوسط"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add SEM ribbons"
+msgstr "إضافة أشرطة ظل تمثل الخطأ المعياري للمتوسط"
+
+msgctxt "jaspPlotBuilder|"
+msgid "95% CI ribbon"
+msgstr "شريط فترة الثقة 95%"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add 95 % CI ribbons"
+msgstr "إضافة أشرطة ظل لفترة الثقة 95 %"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Curve fit and reference lines"
+msgstr "مطابقة المنحنى والخطوط المرجعية"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Fit trend lines or statistical models and add reference or identity lines "
+"for comparison. Curve fitting requires individual data points. Common "
+"controls: <b>Method</b> chooses the model, <b>Line width</b> adjusts "
+"thickness, <b>Dodge</b> separates groups, <b>Transparency</b> sets opacity, "
+"and <b>Color</b> selects the line colour"
+msgstr ""
+"لائم خطوط اتجاه أو نماذج إحصائية، وأضف خطوطًا مرجعية أو خطوط تطابق للمقارنة. "
+"تتطلب ملاءمة المنحنيات نقاط بيانات فردية. الضوابط المشتركة: <b>الطريقة</b> "
+"لاختيار النموذج، و<b>عرض الخط</b> لسمكه، و<b>التجاور</b> لفصل المجموعات، "
+"و<b>الشفافية</b> للعتامة، و<b>اللون</b> لاختيار لون الخط."
+
+msgctxt "jaspPlotBuilder|"
+msgid "Required: individual data points (Curve fit)"
+msgstr "مطلوب: نقاط البيانات الفردية (ملاءمة المنحنى)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add curve fit"
+msgstr "إضافة منحنى ملائم"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Fit a model to the data points"
+msgstr "مواءمة نموذج لنقاط البيانات"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Method"
+msgstr "الطريقة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Linear"
+msgstr "خطي"
+
+msgctxt "jaspPlotBuilder|"
+msgid "LOESS"
+msgstr "LOESS"
+
+msgctxt "jaspPlotBuilder|"
+msgid "SE"
+msgstr "الخطأ المعياري (SE)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add reference line"
+msgstr "إضافة خط مرجعي"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add reference lines"
+msgstr "إضافة خطوط مرجعية"
+
+msgctxt "jaspPlotBuilder|"
+msgid "X-axis intercept"
+msgstr "نقطة تقاطع المحور X"
+
+msgctxt "jaspPlotBuilder|"
+msgid "e.g. 0.5, or c(1,2)"
+msgstr "مثل: 0.5، أو c(1,2)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Y-axis intercept"
+msgstr "نقطة تقاطع المحور Y"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Line color"
+msgstr "لون الخط"
+
+msgctxt "jaspPlotBuilder|"
+msgid "e.g. black, #ff5733"
+msgstr "مثل: black, #ff5733"
+
+#, qt-format
+msgctxt "jaspPlotBuilder|"
+msgid "Note: For available colors, see %1this page%2"
+msgstr "ملاحظة: للاطلاع على الألوان المتاحة، انظر %1هذه الصفحة%2"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add identity line"
+msgstr "إضافة خط الهوية"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add identity line (y = x)"
+msgstr "إضافة خط الهوية (y = x)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Reverse direction"
+msgstr "عكس الاتجاه"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Axis settings and annotations"
+msgstr "إعدادات المحور وتعليقاته التوضيحية"
+
+msgctxt "jaspPlotBuilder|"
+msgid "X-Axis"
+msgstr "المحور السيني"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Fine-tune the x-axis"
+msgstr "ضبط المحور x بدقة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Title"
+msgstr "العنوان"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Adds a heading"
+msgstr "إضافة عنوان"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Enter x-axis title"
+msgstr "أدخل عنوان المحور x"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Limits"
+msgstr "الحدود"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Sets the range"
+msgstr "تحديد النطاق"
+
+msgctxt "jaspPlotBuilder|"
+msgid "From"
+msgstr "من"
+
+msgctxt "jaspPlotBuilder|"
+msgid "To"
+msgstr "إلى"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Breaks"
+msgstr "الفواصل"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Positions tick marks"
+msgstr "تحديد مواضع علامات التدريج"
+
+msgctxt "jaspPlotBuilder|"
+msgid "By"
+msgstr "حسب"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Labels"
+msgstr "التسميات"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Handle rotation, shortening and sorting"
+msgstr "التحكم في التدوير والاختصار والفرز"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Rotate"
+msgstr "تدوير"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Shorten"
+msgstr "اختصار"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Shorten axis labels using K for thousand, M for million, and so on"
+msgstr "اختصار تسميات المحاور باستخدام K للألف وM للمليون، وهكذا"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Sort"
+msgstr "فرز"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Order"
+msgstr "الترتيب"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Rename labels"
+msgstr "إعادة تسمية التسميات"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Lets you edit them manually"
+msgstr "يتيح تحريرها يدويًا"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Original label"
+msgstr "التسمية الأصلية"
+
+msgctxt "jaspPlotBuilder|"
+msgid "New label"
+msgstr "تسمية جديدة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Y-Axis"
+msgstr "المحور الصادي"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Fine-tune the y-axis: <b>Title</b> adds a heading, <b>Limits</b> sets the "
+"range, <b>Breaks</b> positions tick marks, <b>Labels</b> handle rotation, "
+"shortening and sorting, and <b>Rename labels</b> lets you edit them manually"
+msgstr ""
+"ضبط المحور y: يضيف <b>العنوان</b> عنوانًا، وتحدد <b>الحدود</b> النطاق، "
+"و<b>فواصل التدريج</b> مواضع العلامات، وتضبط <b>التسميات</b> الدوران "
+"والاختصار والفرز، ويتيح <b>تغيير التسميات</b> تحريرها يدويًا"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Enter y-axis title"
+msgstr "أدخل عنوان المحور y"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Title, caption"
+msgstr "العنوان والتسمية التوضيحية"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Use these fields to add text to your figure. <b>Title</b> appears above the "
+"plot, while <b>Caption</b> appears below"
+msgstr ""
+"استخدم هذه الحقول لإضافة نص إلى الشكل. يظهر <b>العنوان</b> فوق المخطط، ويظهر "
+"<b>التعليق</b> أسفله"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Enter the plot title here"
+msgstr "أدخل عنوان الرسم هنا"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Caption"
+msgstr "التسمية التوضيحية"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Annotation and data label"
+msgstr "التعليق التوضيحي وتسميات البيانات"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Label points automatically or place custom annotations anywhere. <b>Label "
+"variable</b> shows each point’s value; <b>Custom annotations</b> add free-"
+"form text with position controls. Common controls: <b>Size</b> adjusts text "
+"height, <b>White background</b> improves legibility, colour fields accept "
+"named or hex colours"
+msgstr ""
+"سمِّ النقاط تلقائيًا أو ضع تعليقات مخصصة في أي موضع. يعرض <b>متغير التسميات</b> "
+"قيمة كل نقطة؛ وتضيف <b>التعليقات المخصصة</b> نصوصًا حرة مع ضوابط للمواضع. "
+"الضوابط المشتركة: <b>الحجم</b> لارتفاع النص، و<b>الخلفية البيضاء</b> لتحسين "
+"القراءة، وتقبل حقول الألوان أسماء الألوان أو قيمها الست عشرية."
+
+msgctxt "jaspPlotBuilder|"
+msgid "Label data by variable"
+msgstr "تسمية البيانات حسب المتغير"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Label variable"
+msgstr "متغير التسمية"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Variable whose values will be shown next to each point"
+msgstr "المتغير الذي ستظهر قيمه بجوار كل نقطة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Size"
+msgstr "الحجم"
+
+msgctxt "jaspPlotBuilder|"
+msgid "White background"
+msgstr "خلفية بيضاء"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Custom annotations"
+msgstr "تعليقات توضيحية مخصصة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Annotation "
+msgstr "تعليق توضيحي "
+
+msgctxt "jaspPlotBuilder|"
+msgid "Label"
+msgstr "التسمية"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Text"
+msgstr "نص"
+
+msgctxt "jaspPlotBuilder|"
+msgid "e.g. p = 0.1, $italic(p)==0.1$"
+msgstr "مثل: p = 0.1, $italic(p)==0.1$"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Position"
+msgstr "الموضع"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Column"
+msgstr "العمود"
+
+msgctxt "jaspPlotBuilder|"
+msgid "<No Value>"
+msgstr "<لا توجد قيمة>"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Row"
+msgstr "الصف"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Appearance"
+msgstr "المظهر"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Color"
+msgstr "اللون"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Theme, colors, size, and legend"
+msgstr "السمة والألوان والحجم ومفتاح الرسم"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Theme and color"
+msgstr "السمة واللون"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Choose an overall visual style and how colours are assigned. <b>Theme</b> "
+"applies a preset look, while <b>Font base size</b> scales all text. <b>Color "
+"settings</b> lets you map colour to a variable, pick a palette, or enter "
+"custom colours"
+msgstr ""
+"اختيار الأسلوب البصري وطريقة توزيع الألوان. تطبّق <b>السمة</b> مظهرًا مسبقًا، "
+"ويضبط <b>حجم الخط الأساسي</b> جميع النصوص. تتيح <b>إعدادات الألوان</b> ربط "
+"اللون بمتغير أو اختيار لوحة أو إدخال ألوان مخصصة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Theme"
+msgstr "السمة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Font base size"
+msgstr "الحجم الأساسي للخط"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Color settings"
+msgstr "إعدادات اللون"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Decide which variable drives colours and select a palette or provide custom "
+"hex/named colours"
+msgstr ""
+"تحديد المتغير الذي يحدد الألوان، واختيار لوحة أو تقديم ألوان مخصصة بأكواد "
+"hex أو بأسمائها"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Color by"
+msgstr "التلوين حسب"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Choose what determines element colours"
+msgstr "اختر ما يحدد ألوان العناصر"
+
+msgctxt "jaspPlotBuilder|"
+msgid "None"
+msgstr "بلا"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Uniform colors"
+msgstr "ألوان موحّدة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Group variable"
+msgstr "متغير المجموعة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Coloring by Group variable"
+msgstr "التلوين حسب متغير المجموعة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "X variable"
+msgstr "المتغير X"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Coloring by X variable"
+msgstr "التلوين حسب المتغير X"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Y variable"
+msgstr "المتغير Y"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Coloring by Y variable"
+msgstr "التلوين حسب المتغير Y"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Apply separate colours in different splits"
+msgstr "استخدام ألوان منفصلة في التقسيمات المختلفة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Split (column)"
+msgstr "تقسيم (عمود)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Split (rows)"
+msgstr "تقسيم (صفوف)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Color schemes"
+msgstr "أنظمة الألوان"
+
+msgctxt "jaspPlotBuilder|"
+msgid "JASP colors: jaspPalette"
+msgstr "ألوان JASP: jaspPalette"
+
+msgctxt "jaspPlotBuilder|"
+msgid "JASP colors: colorblind"
+msgstr "ألوان JASP: ملائمة لعمى الألوان"
+
+msgctxt "jaspPlotBuilder|"
+msgid "JASP colors: colorblind2"
+msgstr "ألوان JASP: ملائمة لعمى الألوان 2"
+
+msgctxt "jaspPlotBuilder|"
+msgid "JASP colors: colorblind3"
+msgstr "ألوان JASP: ملائمة لعمى الألوان 3"
+
+msgctxt "jaspPlotBuilder|"
+msgid "JASP colors: sportsTeamsNBA"
+msgstr "ألوان JASP: sportsTeamsNBA"
+
+msgctxt "jaspPlotBuilder|"
+msgid "JASP colors: ggplot2"
+msgstr "ألوان JASP: ggplot2"
+
+msgctxt "jaspPlotBuilder|"
+msgid "JASP colors: grandBudapest"
+msgstr "ألوان JASP: grandBudapest"
+
+msgctxt "jaspPlotBuilder|"
+msgid "JASP colors: gray"
+msgstr "ألوان JASP: رمادي"
+
+msgctxt "jaspPlotBuilder|"
+msgid "JASP colors: blue"
+msgstr "ألوان JASP: أزرق"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Discrete: Friendly"
+msgstr "ألوان منفصلة: Friendly"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Discrete: Seaside"
+msgstr "ألوان منفصلة: Seaside"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Discrete: Apple"
+msgstr "ألوان منفصلة: Apple"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Discrete: Friendly Long"
+msgstr "ألوان منفصلة: Friendly Long"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Discrete: Okabe Ito"
+msgstr "ألوان منفصلة: Okabe Ito"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Discrete: IBM"
+msgstr "ألوان منفصلة: IBM"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Discrete: Metro"
+msgstr "ألوان منفصلة: Metro"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Discrete: Candy"
+msgstr "ألوان منفصلة: Candy"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Discrete: Alger"
+msgstr "ألوان منفصلة: Alger"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Discrete: Rainbow"
+msgstr "ألوان منفصلة: Rainbow"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Continuous: Viridis"
+msgstr "تدرّج مستمر: Viridis"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Continuous: Magma"
+msgstr "تدرّج مستمر: Magma"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Continuous: Inferno"
+msgstr "تدرّج مستمر: Inferno"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Continuous: Plasma"
+msgstr "تدرّج مستمر: Plasma"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Continuous: Cividis"
+msgstr "تدرّج مستمر: Cividis"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Continuous: Rocket"
+msgstr "تدرّج مستمر: Rocket"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Continuous: Mako"
+msgstr "تدرّج مستمر: Mako"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Continuous: Turbo"
+msgstr "تدرّج مستمر: Turbo"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Continuous: Blue Pink Yellow"
+msgstr "تدرّج مستمر: أزرق، وردي، أصفر"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Diverging: Blue to Red"
+msgstr "ألوان متباعدة: أزرق إلى أحمر"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Diverging: Blue to Brown"
+msgstr "ألوان متباعدة: أزرق إلى بني"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Diverging: BuRd"
+msgstr "ألوان متباعدة: BuRd"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Diverging: BuYlRd"
+msgstr "ألوان متباعدة: BuYlRd"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Diverging: Spectral"
+msgstr "ألوان متباعدة: Spectral"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Diverging: Icefire"
+msgstr "ألوان متباعدة: Icefire"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Custom colors"
+msgstr "الألوان المخصصة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Here you can specify custom colors separated by commas"
+msgstr "يمكنك هنا تحديد ألوان مخصصة مفصولة بفواصل"
+
+msgctxt "jaspPlotBuilder|"
+msgid "e.g. red, blue, #ff5733"
+msgstr "مثل: red, blue, #ff5733"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Size, margins and plot orientation"
+msgstr "الحجم والهوامش واتجاه الرسم"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Control the canvas dimensions and whitespace. <b>Plot size</b> sets the "
+"pixel width × height, <b>Axis padding</b> adds proportional space inside the "
+"axes, <b>Margins</b> add outer whitespace, and <b>Plot orientation</b> can "
+"flip X and Y"
+msgstr ""
+"ضبط أبعاد مساحة الرسم والفراغات. يحدد <b>حجم المخطط</b> العرض × الارتفاع "
+"بالبكسل، وتضيف <b>حشوة المحاور</b> مساحة نسبية داخلها، و<b>الهوامش</b> فراغًا "
+"خارجيًا، ويمكن لـ <b>اتجاه المخطط</b> مبادلة X وY"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Plot size"
+msgstr "حجم الرسم"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Width and height of the exported figure in pixels"
+msgstr "عرض الشكل المصدَّر وارتفاعه بالبكسل"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Width (px)"
+msgstr "العرض (px)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Height (px)"
+msgstr "الارتفاع (px)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Axis padding"
+msgstr "هامش المحور"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Fraction of the data range to leave empty inside each axis (0 – 1)"
+msgstr "الكسر من نطاق البيانات الذي يُترك فارغًا داخل كل محور (0 – 1)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Top"
+msgstr "أعلى"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Bottom"
+msgstr "أسفل"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Left"
+msgstr "اليسار"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Right"
+msgstr "اليمين"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Margins"
+msgstr "الهوامش"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Outer whitespace around the plot (pts)"
+msgstr "المساحة البيضاء الخارجية حول الرسم (بالنقاط)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Plot orientation"
+msgstr "اتجاه الرسم"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Flip swaps the X and Y axes"
+msgstr "يبدّل هذا الخيار بين المحورين X وY"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Flip plot"
+msgstr "تبديل محوري الرسم"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Legend"
+msgstr "مفتاح الرسم"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Control where the legend appears and what it shows. Use <b>Position</b> to "
+"dock the legend or hide it. <b>Remove title</b> hides the legend heading"
+msgstr ""
+"تحديد موضع مفتاح الرسم ومحتواه. استخدم <b>الموضع</b> لتثبيت المفتاح أو "
+"إخفائه. يخفي <b>إزالة العنوان</b> عنوان المفتاح"
+
+msgctxt "jaspPlotBuilder|"
+msgid "No legend"
+msgstr "دون مفتاح رسم"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Remove title"
+msgstr "إزالة العنوان"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Edit the text of individual legend entries"
+msgstr "تحرير نص كل بند في مفتاح الرسم"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Order of geometries"
+msgstr "ترتيب الأشكال الهندسية"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"point: Point<br>histogram: Histogram<br>boxplot: Boxplot<br>violin: Violin "
+"plot<br>count_bar: Count bar<br>count_dash: Count dash<br>count_line: Count "
+"line<br>count_area: Count area<br>count_dot: Count dot<br>count_value: Count "
+"value<br>sum_bar: Sum bar<br>sum_dash: Sum dash<br>sum_line: Sum "
+"line<br>sum_area: Sum area<br>sum_dot: Sum dot<br>sum_value: Sum "
+"value<br>barstack: Bar stack<br>areastack: Area stack<br>mean_bar: Mean "
+"bar<br>mean_dash: Mean dash<br>mean_line: Mean line<br>mean_area: Mean "
+"area<br>mean_dot: Mean dot<br>mean_value: Mean value<br>median_bar: Median "
+"bar<br>median_dash: Median dash<br>median_line: Median line<br>median_area: "
+"Median area<br>median_dot: Median dot<br>median_value: Median "
+"value<br>range_errorbar: Range error bar<br>sd_errorbar: SD error "
+"bar<br>sem_errorbar: SEM error bar<br>ci95_errorbar: 95% CI error "
+"bar<br>range_ribbon: Range ribbon<br>sd_ribbon: SD ribbon<br>sem_ribbon: SEM "
+"ribbon<br>ci95_ribbon: 95% CI ribbon<br>curve_fit: Curve "
+"fit<br>stat_ellipse: Stat ellipse<br>rm_lines: RM lines<br>reference_lines: "
+"Reference lines<br>identity_line: Identity line<br>point_labels: Point labels"
+msgstr ""
+"point: نقطة<br>histogram: مدرج تكراري<br>boxplot: مخطط صندوق<br>violin: مخطط "
+"كمان<br>count_bar: عمود تكرار<br>count_dash: شرطة تكرار<br>count_line: خط "
+"تكرار<br>count_area: مساحة تكرار<br>count_dot: نقطة تكرار<br>count_value: "
+"قيمة تكرار<br>sum_bar: عمود مجموع<br>sum_dash: شرطة مجموع<br>sum_line: خط "
+"مجموع<br>sum_area: مساحة مجموع<br>sum_dot: نقطة مجموع<br>sum_value: قيمة "
+"مجموع<br>barstack: أعمدة مكدَّسة<br>areastack: مساحات مكدَّسة<br>mean_bar: عمود "
+"متوسط<br>mean_dash: شرطة متوسط<br>mean_line: خط متوسط<br>mean_area: مساحة "
+"متوسط<br>mean_dot: نقطة متوسط<br>mean_value: قيمة متوسط<br>median_bar: عمود "
+"وسيط<br>median_dash: شرطة وسيط<br>median_line: خط وسيط<br>median_area: مساحة "
+"وسيط<br>median_dot: نقطة وسيط<br>median_value: قيمة وسيط<br>range_errorbar: "
+"شريط خطأ للمدى<br>sd_errorbar: شريط خطأ للانحراف المعياري<br>sem_errorbar: "
+"شريط خطأ للخطأ المعياري للمتوسط<br>ci95_errorbar: شريط خطأ لفترة ثقة "
+"95%<br>range_ribbon: نطاق للمدى<br>sd_ribbon: نطاق للانحراف "
+"المعياري<br>sem_ribbon: نطاق للخطأ المعياري للمتوسط<br>ci95_ribbon: نطاق "
+"لفترة ثقة 95%<br>curve_fit: ملاءمة منحنى<br>stat_ellipse: قطع ناقص "
+"إحصائي<br>rm_lines: خطوط القياسات المتكررة<br>reference_lines: خطوط "
+"مرجعية<br>identity_line: خط التطابق<br>point_labels: تسميات النقاط"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"You can set the order of the added geometric/data layers here, similar to "
+"the example shown in the text field.\n"
+"The order of the layers is defined from left to right—meaning the rightmost "
+"layer will be drawn on top."
+msgstr ""
+"يمكنك هنا تحديد ترتيب طبقات الأشكال الهندسية/البيانات المضافة، على غرار "
+"المثال في حقل النص.\n"
+"يُحدد ترتيب الطبقات من اليسار إلى اليمين؛ أي إن الطبقة في أقصى اليمين تُرسم "
+"فوق غيرها."
+
+msgctxt "jaspPlotBuilder|"
+msgid "Layer order"
+msgstr "ترتيب الطبقات"
+
+msgctxt "jaspPlotBuilder|"
+msgid "point, boxplot"
+msgstr "point, boxplot"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Split and grid control"
+msgstr "التحكم في التقسيم والشبكة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Split control"
+msgstr "التحكم في التقسيم"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Adjust how faceted panels share scales, axes and space. <b>Scale and axis "
+"settings</b> decide whether panels use the same range, which axis lines are "
+"drawn and where labels appear. <b>Layout settings</b> control panel sizes, "
+"the position of the highest-value table, optional marginal plots and custom "
+"axis titles"
+msgstr ""
+"اضبط اشتراك لوحات التقسيم في المقاييس والمحاور والمساحة. تحدد <b>إعدادات "
+"المقياس والمحور</b> ما إذا كانت اللوحات تستخدم النطاق نفسه، وخطوط المحاور "
+"المرسومة، ومواضع التسميات. تضبط <b>إعدادات التخطيط</b> أحجام اللوحات، وموضع "
+"اللوحات ذات مستويات التقسيم الأعلى، والرسوم الهامشية الاختيارية وعناوين "
+"المحاور المخصصة."
+
+msgctxt "jaspPlotBuilder|"
+msgid "Scale and axis settings"
+msgstr "إعدادات المقياس والمحاور"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Scale range"
+msgstr "نطاق المقياس"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Choose whether facet panels share a common scale (<i>fixed</i>) or get "
+"individual ranges"
+msgstr ""
+"اختر ما إذا كانت لوحات التقسيم تشترك في مقياس <i>ثابت</i> أو تُعطى نطاقات "
+"منفصلة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "shared across all facets"
+msgstr "مشترك بين جميع التقسيمات"
+
+msgctxt "jaspPlotBuilder|"
+msgid "vary across X"
+msgstr "يتغير عبر X"
+
+msgctxt "jaspPlotBuilder|"
+msgid "vary across Y"
+msgstr "يتغير عبر Y"
+
+msgctxt "jaspPlotBuilder|"
+msgid "vary across both axes"
+msgstr "يتغير عبر كلا المحورين"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Show axis lines"
+msgstr "عرض خطوط المحاور"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Decide which facet panels display axis lines"
+msgstr "تحديد لوحات التقسيم التي تعرض خطوط المحاور"
+
+msgctxt "jaspPlotBuilder|"
+msgid "only on outer panels"
+msgstr "على اللوحات الخارجية فقط"
+
+msgctxt "jaspPlotBuilder|"
+msgid "on all X axes"
+msgstr "على جميع محاور X"
+
+msgctxt "jaspPlotBuilder|"
+msgid "on all Y axes"
+msgstr "على جميع محاور Y"
+
+msgctxt "jaspPlotBuilder|"
+msgid "on all axes"
+msgstr "على جميع المحاور"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Axis label visibility"
+msgstr "إظهار تسميات المحاور"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Control which tick-label texts are shown"
+msgstr "تحديد نصوص تسميات تدريجات المحاور المعروضة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "show on all axes"
+msgstr "عرض على جميع المحاور"
+
+msgctxt "jaspPlotBuilder|"
+msgid "only on outer axes"
+msgstr "فقط على المحاور الخارجية"
+
+msgctxt "jaspPlotBuilder|"
+msgid "only on interior X axes"
+msgstr "على محاور X الداخلية فقط"
+
+msgctxt "jaspPlotBuilder|"
+msgid "only on interior Y axes"
+msgstr "على محاور Y الداخلية فقط"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Layout settings"
+msgstr "إعدادات التخطيط"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Highest value at"
+msgstr "القيمة العليا في"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Controls where the summary table of highest values is placed inside each "
+"facet"
+msgstr "يحدد موضع اللوحات ذات مستويات التقسيم الأعلى ضمن ترتيب اللوحات."
+
+msgctxt "jaspPlotBuilder|"
+msgid "bottom right"
+msgstr "أسفل اليمين"
+
+msgctxt "jaspPlotBuilder|"
+msgid "top right"
+msgstr "أعلى اليمين"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Panel size adjustment"
+msgstr "تعديل حجم اللوحة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Allow facet panels to stretch freely along X, Y or both axes"
+msgstr "السماح للوحات التقسيم بالتمدد بحرية عبر X أو Y أو كلا المحورين"
+
+msgctxt "jaspPlotBuilder|"
+msgid "same size"
+msgstr "الحجم نفسه"
+
+msgctxt "jaspPlotBuilder|"
+msgid "free width (X)"
+msgstr "عرض حر (X)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "free height (Y)"
+msgstr "ارتفاع حر (Y)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "free width and height"
+msgstr "عرض وارتفاع حران"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Include marginal plots"
+msgstr "إدراج الرسوم الهامشية"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Adds aggregated rows/columns at the edges of the facet grid"
+msgstr "إضافة صفوف/أعمدة مجمّعة عند حواف شبكة التقسيم"
+
+msgctxt "jaspPlotBuilder|"
+msgid "X axis title"
+msgstr "عنوان المحور X"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Enter a label for the X axis"
+msgstr "أدخل تسمية للمحور X"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Y axis title"
+msgstr "عنوان المحور Y"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Enter a label for the Y axis"
+msgstr "أدخل تسمية للمحور Y"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Grid control"
+msgstr "التحكم في الشبكة"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Arrange panels when a grid variable is mapped. <b>Layout settings</b> set "
+"the facet grid’s rows, columns and where the highest-values table appears, "
+"<b>Scales and strip settings</b> decide whether panels share axes and where "
+"the facet label strip is placed"
+msgstr ""
+"رتب اللوحات عند ربط متغير للشبكة. تحدد <b>إعدادات التخطيط</b> صفوف شبكة "
+"اللوحات وأعمدتها وموضع اللوحات ذات مستويات التقسيم الأعلى، وتحدد <b>إعدادات "
+"المقاييس وشرائط التسميات</b> اشتراك اللوحات في المحاور وموضع شريط تسمية كل "
+"لوحة."
+
+msgctxt "jaspPlotBuilder|"
+msgid "Number of columns"
+msgstr "عدد الأعمدة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Fixed number of facet columns; 0 lets the layout pick automatically"
+msgstr "عدد ثابت لأعمدة التقسيم؛ يسمح 0 للتخطيط باختياره تلقائيًا"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Number of rows"
+msgstr "عدد الصفوف"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Fixed number of facet rows; 0 lets the layout pick automatically"
+msgstr "عدد ثابت لصفوف التقسيم؛ يسمح 0 للتخطيط باختياره تلقائيًا"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Choose the corner where the summary table of highest values is drawn"
+msgstr "اختر الزاوية التي ستقع فيها اللوحات ذات مستويات التقسيم الأعلى."
+
+msgctxt "jaspPlotBuilder|"
+msgid "Scales and strip settings"
+msgstr "إعدادات المقاييس وأشرطة التسميات"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Fixed panels share axes; free panels get independent X and/or Y scales"
+msgstr "اللوحات الثابتة تشترك في المحاور؛ للّوحات الحرة مقاييس X و/أو Y مستقلة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Strip position"
+msgstr "موضع شريط التسمية"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Location of the facet label strip"
+msgstr "موضع شريط تسمية التقسيم"
+
+msgctxt "jaspPlotBuilder|"
+msgid "top"
+msgstr "أعلى"
+
+msgctxt "jaspPlotBuilder|"
+msgid "bottom"
+msgstr "أسفل"
+
+msgctxt "jaspPlotBuilder|"
+msgid "left"
+msgstr "اليسار"
+
+msgctxt "jaspPlotBuilder|"
+msgid "right"
+msgstr "اليمين"
+
+msgctxt "jaspPlotBuilder|"
+msgid "P value and comparison lines"
+msgstr "قيمة P وخطوط المقارنات"
+
+msgctxt "jaspPlotBuilder|"
+msgid "P value brackets"
+msgstr "أقواس قيمة P"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Add brackets with P values to show pairwise significance.\n"
+"Set colour, text size and vertical spacing, then list each comparison in the "
+"table below"
+msgstr ""
+"إضافة أقواس بقيم p لإظهار الدلالة بين الأزواج.\n"
+"اضبط اللون وحجم النص والتباعد الرأسي، ثم أدرج كل مقارنة في الجدول أدناه"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Colour and font size of the P-value text"
+msgstr "لون نص قيمة p وحجم خطه"
+
+msgctxt "jaspPlotBuilder|"
+msgid "P value color"
+msgstr "لون قيمة P"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Named or hex colour for the P value text"
+msgstr "اسم اللون أو رمزه الست عشري لنص قيمة P"
+
+msgctxt "jaspPlotBuilder|"
+msgid "P value size"
+msgstr "حجم نص قيمة P"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Font size of the P value text"
+msgstr "حجم خط نص قيمة P"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Starting height and step between stacked brackets (data units)"
+msgstr "ارتفاع البداية والمسافة بين الأقواس المتراكبة (بوحدات البيانات)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Y-Axis position of the first P value"
+msgstr "موضع أول قيمة P على المحور Y"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Initial vertical position for the first bracket"
+msgstr "الموضع الرأسي الأولي للقوس الأول"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Step distance"
+msgstr "مسافة الخطوة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Vertical gap between successive brackets"
+msgstr "الفاصل العمودي بين أقواس المقارنات المتتالية"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Note: If custom Y-Axis limits are set, the starting\n"
+"position for the P value must fall within the defined interval"
+msgstr ""
+"ملاحظة: عند تعيين حدود مخصصة للمحور Y، يجب أن يقع موضع\n"
+"البداية لقيمة p ضمن الفترة المحددة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Pairwise comparisons table"
+msgstr "جدول المقارنات الزوجية"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Bracket "
+msgstr "قوس "
+
+msgctxt "jaspPlotBuilder|"
+msgid "Compared groups"
+msgstr "المجموعات المقارنة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Labels of the two groups being compared"
+msgstr "تسميتا المجموعتين محل المقارنة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Group 1"
+msgstr "المجموعة 1"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Group 2"
+msgstr "المجموعة 2"
+
+msgctxt "jaspPlotBuilder|"
+msgid "P value and brackets"
+msgstr "قيمة P وأقواس المقارنات"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Enter the P value (e.g. 0.03) or a significance symbol (*, **, ***). <b>Tip "
+"length</b> is the size of the bracket tips; <b>Bracket size</b> is the "
+"horizontal width"
+msgstr ""
+"أدخل قيمة p (مثل 0.03) أو رمز دلالة (*, **, ***). <b>طول الأطراف</b> يحدد "
+"حجم طرفي القوس؛ و<b>حجم القوس</b> يحدد عرضه الأفقي"
+
+msgctxt "jaspPlotBuilder|"
+msgid "P value"
+msgstr "قيمة P"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Tip length"
+msgstr "طول طرف القوس"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Bracket size"
+msgstr "حجم القوس"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Select the facet (group/column/row/grid) where the bracket should appear"
+msgstr "تحديد اللوحة (مجموعة/عمود/صف/شبكة) التي ينبغي أن يظهر فيها القوس"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Group"
+msgstr "المجموعة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Custom comparison lines"
+msgstr "خطوط مقارنة مخصصة"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Draw manual comparison lines (e.g., <b>min–max bars</b> or custom contrasts) "
+"with optional text labels"
+msgstr ""
+"رسم خطوط مقارنة يدويًا (مثل <b>أشرطة الحدين الأدنى والأقصى</b> أو مقارنات "
+"خطية مخصصة)، مع تسميات نصية اختيارية"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Note: If custom Y-Axis limits are set, the starting\n"
+"position for the Y-Axis start and end values must fall within the defined "
+"interval"
+msgstr ""
+"ملاحظة: عند تعيين حدود مخصصة للمحور Y، يجب أن يقع موضع\n"
+"البداية لقيمتي بداية المحور Y ونهايته ضمن الفترة المحددة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Add annotation lines"
+msgstr "إضافة خطوط التعليقات التوضيحية"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Line "
+msgstr "خط "
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Define one comparison line with optional label, coordinates and appearance"
+msgstr "تحديد خط مقارنة واحد مع تسمية وإحداثيات ومظهر اختياري"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Text shown near the line (leave empty for no label)"
+msgstr "النص المعروض قرب الخط (اتركه فارغًا لعدم عرض تسمية)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Start/end coordinates and facet location"
+msgstr "إحداثيات البداية والنهاية وموضع التقسيم"
+
+msgctxt "jaspPlotBuilder|"
+msgid "X-Axis start"
+msgstr "إحداثي X للبداية"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Line start on X axis"
+msgstr "بداية الخط على المحور X"
+
+msgctxt "jaspPlotBuilder|"
+msgid "X-Axis end"
+msgstr "إحداثي X للنهاية"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Line end on X axis"
+msgstr "نهاية الخط على المحور X"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Y-Axis start"
+msgstr "إحداثي Y للبداية"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Line start on Y axis"
+msgstr "بداية الخط على المحور Y"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Y-Axis end"
+msgstr "إحداثي Y للنهاية"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Line end on Y axis"
+msgstr "نهاية الخط على المحور Y"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Facet column (for split layouts)"
+msgstr "عمود التقسيم (للتخطيطات المقسّمة)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Facet row (for split layouts)"
+msgstr "صف التقسيم (للتخطيطات المقسّمة)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Facet grid cell"
+msgstr "خلية شبكة التقسيم"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Facet column (RM)"
+msgstr "عمود التقسيم (RM)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Facet row (RM)"
+msgstr "صف التقسيم (RM)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Facet grid cell (RM)"
+msgstr "خلية شبكة التقسيم (RM)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Line colour and label styling"
+msgstr "لون الخط وتنسيق التسمية"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Named or hex colour for the line"
+msgstr "اسم اللون أو رمزه الست عشري للخط"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Label size"
+msgstr "حجم التسمية"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Font size of the label text"
+msgstr "حجم خط نص التسمية"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Label distance"
+msgstr "مسافة التسمية"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Vertical offset between the line and its label (data units)"
+msgstr "الإزاحة الرأسية بين الخط وتسميته (بوحدات البيانات)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Plot layout"
+msgstr "تخطيط الرسم"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Combine multiple plots in custom grids. <b>Arrange plots by column</b> "
+"builds the top part of the layout, <b>Arrange plots by row</b> builds the "
+"bottom. Specify plot IDs, relative sizes and optional common legends"
+msgstr ""
+"دمج مخططات متعددة في شبكات مخصصة. يبني <b>الترتيب بحسب الأعمدة</b> الجزء "
+"العلوي، و<b>الترتيب بحسب الصفوف</b> الجزء السفلي. حدد معرّفات المخططات "
+"وأحجامها النسبية والمفاتيح المشتركة اختياريًا"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Arrange plots by column"
+msgstr "ترتيب المخططات حسب العمود"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Relative column widths"
+msgstr "العروض النسبية للأعمدة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Comma-separated numbers that set the width of each column"
+msgstr "أعداد مفصولة بفواصل تحدد عرض كل عمود"
+
+msgctxt "jaspPlotBuilder|"
+msgid "1,1"
+msgstr "1,1"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Specify layout"
+msgstr "تحديد التخطيط"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Column "
+msgstr "العمود "
+
+msgctxt "jaspPlotBuilder|"
+msgid "Plot IDs"
+msgstr "معرّفات الرسوم"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Comma-separated IDs referencing earlier plots"
+msgstr "معرّفات مفصولة بفواصل تشير إلى رسوم سابقة"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Plot 1, Plot 2, ..."
+msgstr "الرسم 1، الرسم 2، ..."
+
+msgctxt "jaspPlotBuilder|"
+msgid "Plot heights"
+msgstr "ارتفاعات الرسوم"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Relative heights of plots within this column"
+msgstr "الارتفاعات النسبية للرسوم داخل هذا العمود"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Optional plot labels (A, B, …)"
+msgstr "تسميات الرسوم الاختيارية (A، B، …)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "A, B, C, ..."
+msgstr "A, B, C, ..."
+
+msgctxt "jaspPlotBuilder|"
+msgid "Collect legend"
+msgstr "تجميع مفاتيح الرسوم"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Merge legends of all plots in this column"
+msgstr "دمج مفاتيح جميع الرسوم في هذا العمود"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Arrange plots by row"
+msgstr "ترتيب المخططات حسب الصف"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Relative row heights"
+msgstr "الارتفاعات النسبية للصفوف"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Comma-separated numbers that set the height of each row"
+msgstr "أعداد مفصولة بفواصل تحدد ارتفاع كل صف"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Row "
+msgstr "الصف "
+
+msgctxt "jaspPlotBuilder|"
+msgid "Plot widths"
+msgstr "عروض الرسوم"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Relative widths of plots within this row"
+msgstr "العروض النسبية للرسوم داخل هذا الصف"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Merge legends of all plots in this row"
+msgstr "دمج مفاتيح جميع الرسوم في هذا الصف"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Note: If you have column and row arrangement,\n"
+"the column will be the top part of the layout\n"
+"and the row will be the bottom part of the layout."
+msgstr ""
+"ملاحظة: عند استخدام ترتيب أعمدة وصفوف،\n"
+"يكون العمود في الجزء العلوي من التخطيط،\n"
+"والصف في جزئه السفلي."
+
+msgctxt "jaspPlotBuilder|"
+msgid "Label settings"
+msgstr "إعدادات التسمية"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Font size of subplot labels"
+msgstr "حجم خط تسميات الرسوم الفرعية"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Horizontal position"
+msgstr "الموضع الأفقي"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Horizontal offset of labels (0–1, relative to plot width)"
+msgstr "الإزاحة الأفقية للتسميات (0–1، نسبةً إلى عرض المخطط)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Vertical position"
+msgstr "الموضع العمودي"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Vertical offset of labels (0–1, relative to plot height)"
+msgstr "الإزاحة الرأسية للتسميات (0–1، نسبةً إلى ارتفاع المخطط)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Additional settings"
+msgstr "إعدادات إضافية"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Column heights/row widths"
+msgstr "ارتفاعات الأعمدة/عروض الصفوف"
+
+msgctxt "jaspPlotBuilder|"
+msgid ""
+"Relative heights of columns or widths of rows when combining column and row "
+"layouts"
+msgstr ""
+"الارتفاعات النسبية للأعمدة أو عروض الصفوف عند الجمع بين تخطيطي الأعمدة "
+"والصفوف"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Overall width of the assembled layout (pixels)"
+msgstr "العرض العام للتصميم المجمع (بكسلات)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Height"
+msgstr "الارتفاع"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Overall height of the assembled layout (pixels)"
+msgstr "الارتفاع العام للتصميم المجمع (بكسلات)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Spacing"
+msgstr "التباعد"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Gap between plots inside the layout (pixels)"
+msgstr "المسافة بين الرسوم داخل التخطيط (بالبكسل)"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Collect legend across layout"
+msgstr "تجميع مفتاح الرسم عبر التخطيط"
+
+msgctxt "jaspPlotBuilder|"
+msgid "Place a single shared legend for all plots in the layout"
+msgstr "إضافة مفتاح مشترك واحد لجميع المخططات في التخطيط"
+
+#, qt-format
+msgctxt "raincloudPlots|"
+msgid "This module has a %1 YouTube tutorial"
+msgstr "لهذه الوحدة %1 شرح تعليمي على YouTube"
+
+msgctxt "raincloudPlots|"
+msgid "If you use this module, please cite it as:"
+msgstr "إذا كنت تستخدم هذه الوحدة، فيرجى ذكرها على النحو التالي:"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"The output is a raincloud plot for each dependent variable. Optionally, "
+"there is a table with statistics for each plot."
+msgstr ""
+"الناتج مخطط سحابة مطر لكل متغير تابع. ويمكن اختياريًا عرض جدول بإحصاءات كل "
+"مخطط."
+
+msgctxt "raincloudPlots|"
+msgid ""
+"How can I re-use my elaborate, customized plot settings for a different "
+"dataset?"
+msgstr "كيف أعيد استخدام إعدادات مخططي المفصلة والمخصصة مع مجموعة بيانات أخرى؟"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"Suppose that you have two datasets A and B (in separate JASP files) for "
+"which you want to create the same raincloud plot.<br>Further, suppose that "
+"you already have a raincloud plot for dataset A and now you want the same "
+"one for dataset B.<br>There are two ways in which you can achieve this "
+"without having to specify the custom plot settings all over again."
+msgstr ""
+"افترض أن لديك مجموعتي بيانات A وB (في ملفي JASP منفصلين)، وتريد إنشاء مخطط "
+"سحابة المطر نفسه لهما.<br>وافترض أن لديك بالفعل مخططًا للمجموعة A، وتريد الآن "
+"مثله للمجموعة B.<br>توجد طريقتان لتحقيق ذلك دون إعادة تحديد إعدادات الرسم "
+"المخصصة كلها."
+
+msgctxt "raincloudPlots|"
+msgid ""
+"1) If dataset B only has a different dependent variable but is otherwise "
+"identical,<br>then you can copy and paste this variable from the JASP file "
+"for dataset B into the JASP file for dataset A (see Edit Data header menu in "
+"JASP).<br>Next, select the newly created dependent variable in dataset A as "
+"an additional dependent variable for the raincloud plot."
+msgstr ""
+"1) إذا كانت مجموعة البيانات B تختلف فقط في المتغير التابع وتطابق المجموعة "
+"الأخرى فيما عدا ذلك،<br>يمكنك نسخ هذا المتغير من ملف JASP للمجموعة B ولصقه "
+"في ملف JASP للمجموعة A (انظر قائمة «تحرير البيانات» في JASP).<br>ثم حدّد "
+"المتغير التابع المنشأ حديثًا في المجموعة A كمتغير تابع إضافي لمخطط سحابة "
+"المطر."
+
+msgctxt "raincloudPlots|"
+msgid ""
+"2) If dataset B is rather different from dataset A<br>(e.g. primary factor "
+"has different name and additional levels or there are fewer observations "
+"with different IDs),<br>then you have to take a different approach."
+"<br>First, make a copy of the JASP file for dataset A (called target file in "
+"the following).<br>Second, open this target file. It should show the "
+"raincloud plot as specified for dataset A.<br>Third, go to the Edit Data "
+"header menu and _delete the entire dataset A_.<br>Fourth, go to the JASP "
+"file for dataset B and copy-paste its data to the target file.<br>Fifth, "
+"choose the dependent variables, primary and secondary factor, covariate, and "
+"ID for the raincloud plot.<br>Importantly, though, all the other "
+"specifications like point spread or custom interval limits should still be "
+"present from the raincloud plot for dataset A."
+msgstr ""
+"2) إذا اختلفت مجموعة البيانات B كثيرًا عن A<br>(مثل اختلاف اسم العامل الأساسي "
+"وإضافة مستويات، أو قلة المشاهدات واختلاف معرّفاتها)،<br>فاستخدم نهجًا آخر."
+"<br>أولًا، انسخ ملف JASP للمجموعة A (نسميه فيما يأتي الملف الهدف).<br>ثانيًا، "
+"افتح الملف الهدف؛ ينبغي أن يعرض مخطط سحابة المطر المحدد للمجموعة A."
+"<br>ثالثًا، افتح قائمة «تحرير البيانات» و_احذف مجموعة البيانات A بالكامل_."
+"<br>رابعًا، افتح ملف JASP للمجموعة B وانسخ بياناته والصقها في الملف الهدف."
+"<br>خامسًا، اختر المتغيرات التابعة والعاملين الأساسي والثانوي والمتغير "
+"المصاحب والمعرّف للمخطط.<br>ينبغي أن تبقى الإعدادات الأخرى، كانتشار النقاط "
+"وحدود الفترات المخصصة، محفوظةً من مخطط المجموعة A."
+
+msgctxt "raincloudPlots|"
+msgid "References"
+msgstr "المراجع"
+
+msgctxt "raincloudPlots|"
+msgid "Input"
+msgstr "الإدخال"
+
+msgctxt "raincloudPlots|"
+msgid "Dependent Variables"
+msgstr "المتغيرات التابعة"
+
+msgctxt "raincloudPlots|"
+msgid "Select all the variables that you want to plot."
+msgstr "تحديد جميع المتغيرات المراد رسمها."
+
+msgctxt "raincloudPlots|"
+msgid "Primary Factor"
+msgstr "العامل الرئيسي"
+
+msgctxt "raincloudPlots|"
+msgid "Its levels are shown on the x-axis (y-axis for horizontal plot)."
+msgstr "تظهر مستوياته على المحور x (أو المحور y في المخطط الأفقي)."
+
+msgctxt "raincloudPlots|"
+msgid "Secondary Factor"
+msgstr "العامل الثانوي"
+
+msgctxt "raincloudPlots|"
+msgid "Its levels are color coded."
+msgstr "مستوياته مرمّزة بالألوان."
+
+msgctxt "raincloudPlots|"
+msgid "Covariate"
+msgstr "المتغير المصاحب"
+
+msgctxt "raincloudPlots|"
+msgid "Points are color coded according to this."
+msgstr "تُرمَّز النقاط بالألوان وفق قيم هذا المتغير."
+
+msgctxt "raincloudPlots|"
+msgid "ID"
+msgstr "ID"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"Select a participant/observation ID in your dataset, to connect individual "
+"observations (points) accross the levels of the primary factor. Otherwise, "
+"you do not need this."
+msgstr ""
+"حدّد متغير معرّف المشارك/المشاهدة في مجموعة البيانات لربط المشاهدات الفردية "
+"(النقاط) عبر مستويات العامل الأساسي. لا تحتاج إلى ذلك إذا لم ترد ربطها."
+
+#, qt-format
+msgctxt "raincloudPlots|"
+msgid ""
+"Note: This module has a %1 YouTube tutorial %2 & requires data in long "
+"format."
+msgstr ""
+"ملاحظة: يتوفر لهذه الوحدة %1 شرح على YouTube %2، وتتطلب بيانات بالصيغة "
+"الطويلة."
+
+msgctxt "raincloudPlots|"
+msgid "General"
+msgstr "عام"
+
+msgctxt "raincloudPlots|"
+msgid "Color palette"
+msgstr "لوحة الألوان"
+
+msgctxt "raincloudPlots|"
+msgid "How to color code the levels of the secondary factor."
+msgstr "كيفية تلوين مستويات العامل الثانوي."
+
+msgctxt "raincloudPlots|"
+msgid "Covariate palette"
+msgstr "لوحة ألوان المتغير المصاحب"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"How to color code the covariate. 'Viridis' works good for both discrete and "
+"continuous covariates."
+msgstr ""
+"كيفية ترميز المتغير المصاحب بالألوان. تلائم 'Viridis' المتغيرات المصاحبة "
+"المتقطعة والمستمرة معًا."
+
+msgctxt "raincloudPlots|"
+msgid "Apply color palette to primary factor"
+msgstr "تطبيق لوحة الألوان على العامل الرئيسي"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"Applies the color palette to the levels of the primary factor. Otherwise, "
+"the plot stays black and white.<br>This option is superseeded by a secondary "
+"factor; then color coding is according to that."
+msgstr ""
+"تطبيق لوحة الألوان على مستويات العامل الأساسي. وإلا يبقى المخطط بالأبيض "
+"والأسود.<br>عند وجود عامل ثانوي، يتجاوز هذا الخيار ويُحدَّد الترميز اللوني وفقه."
+
+msgctxt "raincloudPlots|"
+msgid "Show legend"
+msgstr "إظهار مفتاح الرسم"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"Shows the legend for the color-coding of the primary factor.<br>This option "
+"is superseeded by a secondary factor; then the legend is always added."
+msgstr ""
+"عرض مفتاح الترميز اللوني للعامل الأساسي.<br>يتجاوز العامل الثانوي هذا "
+"الخيار؛ فعند وجوده يُضاف المفتاح دائمًا."
+
+msgctxt "raincloudPlots|"
+msgid "Horizontal plot"
+msgstr "مخطط أفقي"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"Plots the dependent variable axis horizontally, at the bottom of the plot."
+"<br>This is where the raincloud plot gets its name from: It will look like "
+"the points are raining from the violin and box (cloud)."
+msgstr ""
+"رسم محور المتغير التابع أفقيًا أسفل المخطط.<br>من هنا جاء اسم مخطط سحابة "
+"المطر: تبدو النقاط كأنها تمطر من الكمان والصندوق (السحابة)."
+
+msgctxt "raincloudPlots|"
+msgid "Table with statistics"
+msgstr "جدول الإحصاءات"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"Shows a table under the plot with statistics per cloud, like number of "
+"observations or median.<br>If you select 'Mean' or 'Interval around mean' "
+"(see Advanced Section), they will also be shown here."
+msgstr ""
+"يعرض جدولًا تحت الرسم بإحصاءات كل سحابة، مثل عدد المشاهدات أو الوسيط.<br>إذا "
+"حددت «المتوسط» أو «الفترة حول المتوسط» (انظر القسم المتقدم)، فسيظهران هنا "
+"أيضًا."
+
+msgctxt "raincloudPlots|"
+msgid "Box statistics"
+msgstr "إحصاءات الصندوق"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"Shows the box statistics in the table: lower whisker, 25th percentile, "
+"median, 75th percentile, upper whisker.<br>It can be helpful to un-check "
+"this if you are also working with 'Interval around mean' (see Advanced "
+"Section)."
+msgstr ""
+"يعرض إحصاءات الرسم الصندوقي في الجدول: الشعيرة السفلى، والمئين 25، والوسيط، "
+"والمئين 75، والشعيرة العليا.<br>قد يكون إلغاء تحديد هذا الخيار مفيدًا عند "
+"استخدام «فترة حول المتوسط» أيضًا (انظر القسم المتقدم)."
+
+msgctxt "raincloudPlots|"
+msgid "Cloud Elements"
+msgstr "عناصر السحابة"
+
+msgctxt "raincloudPlots|"
+msgid "Show violin"
+msgstr "عرض رسم الكمان"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"Whether or not the violin should be shown. If un-checked, opacity is set to "
+"0 and outline to 'none'."
+msgstr ""
+"تحديد ما إذا كان مخطط الكمان سيظهر. عند إلغاء تحديده، تُضبط العتامة على 0 "
+"والحدود على 'بلا'."
+
+msgctxt "raincloudPlots|"
+msgid "Show box"
+msgstr "عرض الصندوق"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"Whether or not the box should be shown. If un-checked, opacity is set to 0 "
+"and outline to 'none'.<br>An interval around the mean disables the box "
+"altogether."
+msgstr ""
+"يحدد إظهار الصندوق أو إخفاءه. عند إلغاء التحديد، تُعيَّن العتامة إلى 0 والمحيط "
+"إلى «بلا».<br>يؤدي اختيار فترة حول المتوسط إلى تعطيل الصندوق كليًا."
+
+msgctxt "raincloudPlots|"
+msgid "Show points"
+msgstr "عرض النقاط"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"Whether or not the points of a cloud should be shown. If un-checked, opacity "
+"is set to 0.<br>If you have many, many points, it can be helpful to hide "
+"them."
+msgstr ""
+"يحدد إظهار نقاط السحابة أو إخفاءها. عند إلغاء التحديد، تُعيَّن العتامة إلى 0."
+"<br>قد يفيد إخفاؤها عند وجود عدد كبير جدًا من النقاط."
+
+msgctxt "raincloudPlots|"
+msgid "Element Settings"
+msgstr "إعدادات العنصر"
+
+msgctxt "raincloudPlots|"
+msgid "Nudge"
+msgstr "إزاحة"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"The nudge for violin, box, and point determines how far the elements are "
+"nudged from the center (axis tick).<br>By default, the box is in the center "
+"(nudge = 0) and the violin is nudged to the right. The points are nudged to "
+"the left of the box.<br>With a custom orientation (see Advanced section), "
+"the points get centered (nudge fixed to 0). Violin and box are nudged "
+"depending on orientation: left or right."
+msgstr ""
+"تحدد إزاحة الكمان والصندوق والنقاط بعدها عن المركز (تدريجة المحور)."
+"<br>افتراضيًا، يقع الصندوق في المركز (الإزاحة = 0)، ويُزاح الكمان يمينًا "
+"والنقاط يسار الصندوق.<br>مع اتجاه مخصص (انظر «متقدم»)، تتمركز النقاط بإزاحة "
+"ثابتة 0، ويُزاح الكمان والصندوق حسب الاتجاه: يسارًا أو يمينًا."
+
+msgctxt "raincloudPlots|"
+msgid "Height, Width, and Spread"
+msgstr "الارتفاع والعرض والتشتت"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"These settings determine the respective properties of the elements:"
+"<br><br>How high should the violin peak? (Does not change the proportions of "
+"the probability density.)<br>With a custom orientation to the left (see "
+"Advanced Section), it can be helpful to decrease the height if the violin "
+"overlaps with axis ticks.<br><br>How wide should the box be?<br><br>How wide "
+"should the points spread? I.e., how jittered should they be along the x-axis "
+"(y-axis if horizontal plot?.<br>Note, that this still correctly shows the "
+"values of the points on the dependent variable axis.<br>(If you would also "
+"like y-jitter see the 'Jitter' option for points.)"
+msgstr ""
+"تحدد هذه الإعدادات خصائص العناصر:<br><br>ما ارتفاع قمة الكمان؟ (لا يغيّر نسب "
+"الكثافة الاحتمالية.)<br>مع اتجاه مخصص لليسار (انظر «متقدم»)، قد يفيد خفض "
+"الارتفاع إذا تداخل الكمان مع تدريجات المحور.<br><br>ما عرض الصندوق؟"
+"<br><br>ما مدى انتشار النقاط، أي إزاحتها العشوائية على المحور x (أو y للرسم "
+"الأفقي)؟<br>تبقى قيم النقاط على محور المتغير التابع معروضة بصورة صحيحة."
+"<br>(للإزاحة العشوائية على y أيضًا، انظر خيار «الإزاحة العشوائية» للنقاط.)"
+
+msgctxt "raincloudPlots|"
+msgid "Box Padding"
+msgstr "الهامش الداخلي للصندوق"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"With a secondary factor, there will be a box for each factor level. With the "
+"padding, you can change the spacing between theses boxes.<br>Increasing the "
+"padding will - visually - decrease the box width. If you want to keep box "
+"width constant, also increase the box width."
+msgstr ""
+"مع عامل ثانوي، يظهر صندوق لكل مستوى من مستوياته. يتيح الحشو تغيير التباعد "
+"بين الصناديق.<br>تقلل زيادة الحشو عرض الصندوق بصريًا. ولإبقاء عرضه ثابتًا، زد "
+"عرض الصندوق أيضًا."
+
+msgctxt "raincloudPlots|"
+msgid "Point Size"
+msgstr "حجم النقطة"
+
+msgctxt "raincloudPlots|"
+msgid "We recommend a greater size, the fewer points you have."
+msgstr "نوصي بزيادة الحجم كلما قل عدد النقاط لديك."
+
+msgctxt "raincloudPlots|"
+msgid "Opacity"
+msgstr "العتامة"
+
+msgctxt "raincloudPlots|"
+msgid "Increase this to _decrease_ the transparency of the respective element."
+msgstr "زِد هذه القيمة _لتقليل_ شفافية العنصر المعني."
+
+msgctxt "raincloudPlots|"
+msgid "Outline and Outline Width"
+msgstr "الحد الخارجي وعرضه"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"Would you like the outline to match the 'Color palette', be 'black', or have "
+"'none' at all?<br>The width determines how thick the outline is."
+msgstr ""
+"هل تريد أن تطابق الحدود 'لوحة الألوان'، أو تكون 'سوداء'، أو تكون 'بلا' حدود؟"
+"<br>يحدد العرض سماكة الحدود."
+
+msgctxt "raincloudPlots|"
+msgid "Violin Smoothing"
+msgstr "تنعيم رسم الكمان"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"This percentage determines the smoothness of the probability density.<br>The "
+"lower, the stronger it is influenced by the presence/absence of individual "
+"points."
+msgstr ""
+"تحدد هذه النسبة المئوية نعومة الكثافة الاحتمالية.<br>كلما انخفضت، ازداد تأثر "
+"الكثافة بوجود النقاط الفردية أو غيابها."
+
+msgctxt "raincloudPlots|"
+msgid "Point Jitter"
+msgstr "إزاحة النقاط عشوائيًا"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"Use this with care!<br>It slightly jitters the points along the dependent "
+"variable axis. This means that the position of the points no longer matches "
+"the values of the observations.<br>If you want to have less overlap between "
+"the points while keeping an accurate visualization, increases the point "
+"spread.<br>Using point jitter can be useful in some cases. For example, if "
+"you are working with likert data."
+msgstr ""
+"استخدم هذا بحذر!<br>يزيح النقاط عشوائيًا قليلًا على محور المتغير التابع؛ فلا "
+"تعود مواضعها مطابقة لقيم المشاهدات.<br>لتقليل التراكب مع الحفاظ على دقة "
+"العرض، زد انتشار النقاط.<br>قد تفيد الإزاحة العشوائية في بعض الحالات، مثل "
+"بيانات ليكرت."
+
+msgctxt "raincloudPlots|"
+msgid "ID Lines Width"
+msgstr "عرض خطوط المعرّفات"
+
+msgctxt "raincloudPlots|"
+msgid "Determines how thick the lines are."
+msgstr "يحدد مدى سماكة الخطوط."
+
+msgctxt "raincloudPlots|"
+msgid "Violin"
+msgstr "رسم الكمان"
+
+msgctxt "raincloudPlots|"
+msgid "Height"
+msgstr "الارتفاع"
+
+msgctxt "raincloudPlots|"
+msgid "Outline"
+msgstr "الحد الخارجي"
+
+msgctxt "raincloudPlots|"
+msgid "black"
+msgstr "أسود"
+
+msgctxt "raincloudPlots|"
+msgid "none"
+msgstr "بلا"
+
+msgctxt "raincloudPlots|"
+msgid "Outline width"
+msgstr "عرض الحد الخارجي"
+
+msgctxt "raincloudPlots|"
+msgid "Smoothing"
+msgstr "التنعيم"
+
+msgctxt "raincloudPlots|"
+msgid "Box"
+msgstr "صندوق"
+
+msgctxt "raincloudPlots|"
+msgid "Width"
+msgstr "العرض"
+
+msgctxt "raincloudPlots|"
+msgid "Padding"
+msgstr "الهامش الداخلي"
+
+msgctxt "raincloudPlots|"
+msgid "Point"
+msgstr "نقطة"
+
+msgctxt "raincloudPlots|"
+msgid "Spread"
+msgstr "التشتت"
+
+msgctxt "raincloudPlots|"
+msgid "Size"
+msgstr "الحجم"
+
+msgctxt "raincloudPlots|"
+msgid "Jitter"
+msgstr "إزاحة عشوائية طفيفة"
+
+msgctxt "raincloudPlots|"
+msgid "ID lines"
+msgstr "خطوط المعرّفات"
+
+msgctxt "raincloudPlots|"
+msgid "Axes, Caption, and Plot Size"
+msgstr "المحاور والتسمية التوضيحية وحجم المخطط"
+
+msgctxt "raincloudPlots|"
+msgid "Custom limits for dependent variable axis:"
+msgstr "حدود مخصصة لمحور المتغير التابع:"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"Use this with care!<br>If your dataset has observations that lie outside of "
+"the specified, the plot will be truncated and it will not show these "
+"observations.<br>The limits you specify may only be applied approximately. "
+"For further fine-tuning of the axis, click the title of the plot where it "
+"says the name of dependent variable.<br>Then select 'Edit Image' in the drop "
+"down menu and then go to the headers 'x-axis' or 'y-axis'."
+msgstr ""
+"استخدم هذا بحذر!<br>إذا تضمنت البيانات مشاهدات خارج الحدود المحددة، يُقتطع "
+"الرسم ولا يعرضها.<br>قد تُطبق الحدود تقريبًا فقط. لضبط المحور بدقة أكبر، انقر "
+"عنوان الرسم حيث يظهر اسم المتغير التابع.<br>ثم اختر «تحرير الصورة» من "
+"القائمة، وانتقل إلى قسمي «المحور x» أو «المحور y»."
+
+msgctxt "raincloudPlots|"
+msgid "from"
+msgstr "من"
+
+msgctxt "raincloudPlots|"
+msgid "to"
+msgstr "إلى"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"Limits may only be applied approximately.\n"
+"For further fine-tuning of the axis, click the title of the plot\n"
+"where it says the name of dependent variable.\n"
+"Then select 'Edit Image' in the drop down menu and\n"
+"then go to the headers 'x-axis' or 'y-axis'."
+msgstr ""
+"قد تُطبَّق الحدود تقريبًا فقط.\n"
+"لضبط المحور بدقة أكبر، انقر عنوان المخطط\n"
+"حيث يظهر اسم المتغير التابع.\n"
+"ثم اختر 'تحرير الصورة' من القائمة المنسدلة،\n"
+"وانتقل إلى قسمي 'المحور x' أو 'المحور y'."
+
+msgctxt "raincloudPlots|"
+msgid "Show caption"
+msgstr "عرض التسمية التوضيحية"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"The caption provides important information about the plot such as warnings, "
+"if there are any.<br>We strongly recommend to leave this checkbox checked "
+"and to only un-check it if you are otherwise happy with the plot and want to "
+"export it."
+msgstr ""
+"يوفر التعليق معلومات مهمة عن الرسم، مثل التحذيرات إن وُجدت.<br>نوصي بشدة "
+"بإبقاء هذا المربع محددًا، وألا تلغي تحديده إلا بعد التأكد من رضاك عن الرسم "
+"ورغبتك في تصديره."
+
+msgctxt "raincloudPlots|"
+msgid "Plot Size: Width and Height"
+msgstr "حجم الرسم: العرض والارتفاع"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"This also includes the legend (if there is color coding) and the caption."
+"<br>While you can also change the size of a JASP plot with your mouse, the "
+"precise specification of width and height allows you to exactly reproduce a "
+"plot."
+msgstr ""
+"يشمل ذلك أيضًا مفتاح الرسم (عند استخدام الترميز اللوني) والتعليق.<br>يمكنك "
+"تغيير حجم رسم JASP بالفأرة، لكن تحديد العرض والارتفاع بدقة يتيح إعادة إنتاج "
+"الرسم بالحجم نفسه تمامًا."
+
+msgctxt "raincloudPlots|"
+msgid "Plot Size"
+msgstr "حجم الرسم"
+
+msgctxt "raincloudPlots|"
+msgid "Advanced"
+msgstr "متقدم"
+
+msgctxt "raincloudPlots|"
+msgid "Mean"
+msgstr "المتوسط"
+
+msgctxt "raincloudPlots|"
+msgid "Whether to also show a mean for each cloud."
+msgstr "ما إذا كان سيُعرض متوسط لكل سحابة أيضًا."
+
+msgctxt "raincloudPlots|"
+msgid "Position"
+msgstr "الموضع"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"Use a 'Custom' position to have the mean placed inside of the box - even if "
+"you do not show the box.<br>In fact, the mean nudge and distance fields are "
+"synchronized with the box nudge and box fields, respectively.<br>Use the 'On "
+"axis ticks' position to have all means for each primary factor level on top "
+"of each other.<br>This can be useful if you want to show the change of "
+"secondary factor levels (e.g. groups) across the primary factor levels (e.g. "
+"time)."
+msgstr ""
+"استخدم الموضع «مخصص» لوضع المتوسط داخل الصندوق، حتى إذا لم يظهر الصندوق."
+"<br>تتزامن حقول إزاحة المتوسط وبعده مع حقول إزاحة الصندوق وبعده، على الترتيب."
+"<br>استخدم موضع «على تدريجات المحور» لتراكب جميع المتوسطات لكل مستوى من "
+"العامل الأساسي.<br>يفيد ذلك في عرض تغير مستويات العامل الثانوي (مثل "
+"المجموعات) عبر مستويات الأساسي (مثل الزمن)."
+
+msgctxt "raincloudPlots|"
+msgid "Try different values to make your plot especially pretty."
+msgstr "جرّب قيمًا مختلفة لتحسين مظهر المخطط."
+
+msgctxt "raincloudPlots|"
+msgid "Mean Lines: Width"
+msgstr "خطوط المتوسطات: العرض"
+
+msgctxt "raincloudPlots|"
+msgid "See outline width of box and violin as well as ID lines width."
+msgstr "انظر أيضًا عرض حدود الصندوق والكمان، وعرض خطوط المعرّفات."
+
+msgctxt "raincloudPlots|"
+msgid "Custom"
+msgstr "مخصص"
+
+msgctxt "raincloudPlots|"
+msgid "Distance"
+msgstr "المسافة"
+
+msgctxt "raincloudPlots|"
+msgid "On axis ticks"
+msgstr "عند تدريجات المحور"
+
+msgctxt "raincloudPlots|"
+msgid "Connect means with lines"
+msgstr "وصل المتوسطات بخطوط"
+
+msgctxt "raincloudPlots|"
+msgid "Interval around mean"
+msgstr "فترة حول المتوسط"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"Whether to also show an interval around the mean.<br>This hides and disables "
+"the box."
+msgstr ""
+"تحديد ما إذا كانت ستُعرض فترة حول المتوسط أيضًا.<br>يؤدي ذلك إلى إخفاء الصندوق "
+"وتعطيله."
+
+msgctxt "raincloudPlots|"
+msgid ""
+"You can choose between a confidence interval, ±1 standard error, or ±1  "
+"standard deviation.<br>For the computation of the confidence interval/se/sd, "
+"within and between factors are determined based on the specifciation of the "
+"ID variable<br><h4>"
+msgstr ""
+"يمكنك الاختيار بين فترة ثقة أو ±1 خطأ معياري أو ±1 انحراف معياري.<br>لحساب "
+"فترة الثقة/الخطأ المعياري/الانحراف المعياري، تُحدد العوامل داخل الأفراد "
+"وبينهم بناءً على تحديد متغير المعرّف.<br><h4>"
+
+msgctxt "raincloudPlots|"
+msgid "Confidence interval"
+msgstr "فترة الثقة"
+
+msgctxt "raincloudPlots|"
+msgid "Standard error"
+msgstr "الخطأ المعياري"
+
+msgctxt "raincloudPlots|"
+msgid "Standard deviation"
+msgstr "الانحراف المعياري"
+
+msgctxt "raincloudPlots|"
+msgid "Interval line width"
+msgstr "عرض خط الفترة"
+
+msgctxt "raincloudPlots|"
+msgid "Determines the thickness of the interval lines."
+msgstr "يحدد سماكة خطوط الفترات."
+
+msgctxt "raincloudPlots|"
+msgid "Width of interval whiskers depends on mean distance."
+msgstr "يعتمد عرض شعيرات الفترة على إعداد المسافة الخاص بالمتوسط."
+
+msgctxt "raincloudPlots|"
+msgid "Custom Cloud Orientation, Mean Interval Limits, and Cloud Color"
+msgstr "تخصيص اتجاه السحابة وحدود فترة المتوسط ولون السحابة"
+
+msgctxt "raincloudPlots|"
+msgid "How many clouds are currently shown?"
+msgstr "كم عدد السحب التي تظهر حالياً؟"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"To apply custom cloud orientation or custom mean intervals, you first must "
+"specify the number of clouds that are currently shown in the plot.<br>If the "
+"number you entered does not match the number of clouds in the plot, the plot "
+"caption will show a warning and you can correct your entry.<br>The number "
+"you specify determines the number of rows in the table."
+msgstr ""
+"لتطبيق اتجاهات سحابية أو فترات متوسط مخصصة، حدّد أولًا عدد السحب المعروضة "
+"حاليًا في الرسم.<br>إذا لم يطابق العدد المدخل عدد السحب، يظهر تحذير في تعليق "
+"الرسم لتصحيح الإدخال.<br>يحدد العدد المدخل عدد صفوف الجدول."
+
+msgctxt "raincloudPlots|"
+msgid ""
+"In the table, you can then specify the custom orientation ('L' vs. 'R') for "
+"each cloud as well as custom lower and upper interval limits for each mean."
+"<br>Make sure to also check the corresponding checkboxes 'Apply custom "
+"orientation' or 'Apply custom mean interval limits'.<br>Otherwise, your "
+"input into the table will not be applied."
+msgstr ""
+"يمكنك تحديد اتجاه مخصص ('L' أو 'R') لكل سحابة في الجدول، وكذلك حدين مخصصين "
+"أدنى وأعلى لفترة كل متوسط.<br>تأكد من تحديد المربع الموافق: «تطبيق الاتجاه "
+"المخصص» أو «تطبيق حدود فترة المتوسط المخصصة».<br>وإلا فلن تُطبق مدخلات الجدول."
+
+msgctxt "raincloudPlots|"
+msgid ""
+"The order in which the rows of the table are mapped to the clouds in the "
+"plot is as follows:<br>Suppose, there are three times of measurement "
+"(primary factor): pre, post, and follow-up.<br>Further, there are two "
+"species (secondary factor): alpha and beta.<br>This means that there are 6 "
+"clouds, in the following order:<br>pre-alpha<br>pre-beta<br>post-"
+"alpha<br>post-beta<br>follow-up-alpha<br>follow-up-beta<br><br>In this "
+"example you could now specify the odd rows as 'L' and the even rows as 'R'."
+"<br>That way, at each time point, the left cloud would be alpha and the "
+"right cloud would be beta."
+msgstr ""
+"تُطابق صفوف الجدول مع السحب في الرسم بالترتيب الآتي:<br>افترض ثلاث مناسبات "
+"قياس (العامل الأساسي): قبل، وبعد، ومتابعة.<br>وافترض نوعين (العامل الثانوي): "
+"ألفا وبيتا.<br>توجد إذن 6 سحب بهذا الترتيب:<br>قبل–ألفا<br>قبل–بيتا<br>بعد–"
+"ألفا<br>بعد–بيتا<br>متابعة–ألفا<br>متابعة–بيتا<br><br>يمكنك تحديد الصفوف "
+"الفردية 'L' والزوجية 'R'.<br>عندئذ تكون السحابة اليسرى ألفا واليمنى بيتا في "
+"كل مناسبة قياس."
+
+msgctxt "raincloudPlots|"
+msgid ""
+"If you have a 2x2 design (e.g. no follow-up in as primary factor), then a "
+"useful custom orientation could be LLRR.<br>That way, both the alpha and the "
+"beta cloud at time point pre would be left and at time point they would be "
+"right.<br>Combine this with ID input to connect the individual observations "
+"over time.<br>They will then run between the two clouds on the left to the "
+"two clouds on the right."
+msgstr ""
+"في تصميم 2x2 (مثل تصميم دون متابعة في العامل الأساسي)، قد يفيد الاتجاه "
+"المخصص LLRR.<br>عندئذ تقع سحابتا ألفا وبيتا عند نقطة «قبل» على اليسار، وعند "
+"النقطة الزمنية التالية على اليمين.<br>ادمج ذلك مع إدخال المعرّف لربط مشاهدات "
+"الأفراد عبر الزمن.<br>تمتد الروابط من السحابتين على اليسار إلى السحابتين على "
+"اليمين."
+
+msgctxt "raincloudPlots|"
+msgid ""
+"Any custom orientation or mean intervals will be applied to the plot of "
+"every dependent variable.<br>How can you specify different custom mean "
+"intervals for two dependent variables?<br>For this, you can duplicate the "
+"analysis (see symbol: white plus on green background),<br>only select one "
+"dependent variable in each version, and specify the custom intervals "
+"separately."
+msgstr ""
+"يُطبق أي اتجاه مخصص أو فترات متوسط مخصصة على رسم كل متغير تابع.<br>كيف تحدد "
+"فترات متوسط مخصصة مختلفة لمتغيرين تابعين؟<br>يمكنك تكرار التحليل (انظر رمز "
+"علامة الجمع البيضاء على خلفية خضراء)،<br>ثم تحديد متغير تابع واحد في كل "
+"نسخة، وتعيين الفترات المخصصة لكل منهما على حدة."
+
+msgctxt "raincloudPlots|"
+msgid ""
+"For custom cloud colors, just enter the hexcode you want. This features only "
+"works when there is no Secondary Factor."
+msgstr ""
+"لتخصيص ألوان السحب، أدخل كود hex المطلوب. تعمل هذه الميزة فقط عند عدم وجود "
+"عامل ثانوي."
+
+msgctxt "raincloudPlots|"
+msgid "Apply custom orientation"
+msgstr "تطبيق اتجاه مخصص"
+
+msgctxt "raincloudPlots|"
+msgid "Apply custom mean interval limits"
+msgstr "تطبيق حدود مخصصة للفترة حول المتوسط"
+
+msgctxt "raincloudPlots|"
+msgid "Apply custom colors"
+msgstr "تطبيق ألوان مخصصة"
+
+msgctxt "raincloudPlots|"
+msgid "Cloud"
+msgstr "سحابة"
+
+msgctxt "raincloudPlots|"
+msgid "Orientation"
+msgstr "الاتجاه"
+
+msgctxt "raincloudPlots|"
+msgid "Lower Limit"
+msgstr "الحد الأدنى"
+
+msgctxt "raincloudPlots|"
+msgid "Upper Limit"
+msgstr "الحد الأعلى"
+
+msgctxt "raincloudPlots|"
+msgid "Color"
+msgstr "اللون"
+
+msgctxt "raincloudPlots|"
+msgid ""
+"For customization, the cloud order is as follows:\n"
+"For each level of the Primary Factor,\n"
+"go through all levels of the Secondary Factor.\n"
+"For example, with a 2 (Primary: X, Y) x 2 (Secondary: i, ii) design,\n"
+"there are four clouds, A to D, with:\n"
+"A = Xi, B = Xii, C = Yi, D = Yii.\n"
+"\n"
+"Custom orientation:\n"
+"Per default, all violins are right of the boxes.\n"
+"To customize this, specify 'L' or 'R' for each cloud.\n"
+"Applying the custom orientation sets Point Nudge to 0.\n"
+"\n"
+"Custom Color:\n"
+"Specify a hexcode. Only works when there is no Secondary Factor."
+msgstr ""
+"للتخصيص، تتبع السحب الترتيب الآتي:\n"
+"لكل مستوى من العامل الأساسي،\n"
+"تُستعرض جميع مستويات العامل الثانوي.\n"
+"مثلًا، في تصميم 2 (الأساسي: X, Y) × 2 (الثانوي: i, ii)،\n"
+"توجد أربع سحب من A إلى D:\n"
+"A = Xi, B = Xii, C = Yi, D = Yii.\n"
+"\n"
+"الاتجاه المخصص:\n"
+"تقع أشكال الكمان افتراضيًا يمين الصناديق.\n"
+"لتخصيص ذلك، حدّد 'L' أو 'R' لكل سحابة.\n"
+"يعيّن تطبيق الاتجاه المخصص إزاحة النقاط إلى 0.\n"
+"\n"
+"اللون المخصص:\n"
+"حدّد رمز لون ست عشريًا. يعمل فقط دون عامل ثانوي."
+
+msgctxt "Descriptives|"
+msgid ""
+"Displays the individual observations as points, jittered horizontally to "
+"reduce overlap; their vertical position is unchanged, so each point still "
+"shows its exact value."
+msgstr ""
+"عرض المشاهدات الفردية كنقاط مزاحة عشوائيًا أفقيًا لتقليل التراكب. لا يتغير "
+"موضعها الرأسي، فتظل كل نقطة تمثل قيمتها الدقيقة."
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid ""
+"Optional. Complete numeric values order observations from smallest to "
+"largest, regardless of gaps. Complete, unambiguous dates and times order "
+"observations chronologically. Use 'YYYY-MM-DD' for dates or 'YYYY-MM-DD "
+"HH:MM:SS' for dates with times; seconds can be omitted. All variables stay "
+"aligned, and spreadsheet row order is unchanged. Tied values retain "
+"spreadsheet row order. If any value is missing or cannot be interpreted, or "
+"dates are ambiguous, Time is ignored for the entire analysis and a warning "
+"is shown. Leave Time empty to use spreadsheet row order. Successive "
+"observations are modeled as equally spaced steps; no rows are added for gaps "
+"in Time."
+msgstr ""
+"اختياري. ترتب القيم العددية المكتملة المشاهدات تصاعديًا بغض النظر عن الفجوات، "
+"وترتبها التواريخ والأوقات المكتملة والواضحة زمنيًا. استخدم 'YYYY-MM-DD' "
+"للتواريخ أو 'YYYY-MM-DD HH:MM:SS' مع الوقت؛ ويمكن حذف الثواني. تبقى "
+"المتغيرات متحاذية وترتيب صفوف الجدول ثابتًا. تحتفظ القيم المتعادلة بترتيب "
+"الصفوف. عند وجود قيمة مفقودة أو غير قابلة للتفسير أو تاريخ ملتبس، يُتجاهل "
+"الزمن للتحليل كله ويظهر تحذير. اتركه فارغًا لاستخدام ترتيب الصفوف. تُنمذج "
+"المشاهدات المتعاقبة كخطوات متساوية التباعد، ولا تُضاف صفوف لفجوات الزمن."
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid ""
+"Selects an inclusive range of observations for analysis. Row number refers "
+"to original spreadsheet rows, even when Time changes the analysis order. "
+"Time index filters numeric Time values, including negative values and "
+"decimals. Date filters interpreted dates and times. Date filters use UTC. A "
+"date-only End includes the entire day; an End with a time uses that exact "
+"cutoff. Time or date filtering requires a usable Time variable; otherwise, "
+"select Row number or disable filtering."
+msgstr ""
+"يحدد مدى مشاهدات شاملًا لحديه للتحليل. يشير رقم الصف إلى صفوف الجدول الأصلية، "
+"حتى إذا غيّر الزمن ترتيب التحليل. يرشّح مؤشر الزمن القيم العددية، بما فيها "
+"السالبة والعشرية؛ ويرشّح التاريخ التواريخ والأوقات المفسَّرة بتوقيت UTC. يشمل "
+"تاريخ النهاية وحده اليوم كله؛ وتحدد النهاية ذات الوقت حدًا دقيقًا. يتطلب ترشيح "
+"الزمن أو التاريخ متغير زمن صالحًا؛ وإلا اختر رقم الصف أو عطّل الترشيح."
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Use the longest complete segment"
+msgstr "استخدام أطول مقطع مكتمل"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid ""
+"Applies only to this calculation. Listwise exclusion removes missing "
+"observations and treats the remaining observations as consecutive time "
+"steps, ignoring any internal gaps. Use the longest complete segment selects "
+"the longest consecutive run without missing values, using the earliest run "
+"when tied. When observations are omitted, a note reports the observations "
+"used and any effect on time spacing. The original data and saved values are "
+"unchanged."
+msgstr ""
+"ينطبق على هذا الحساب فقط. يحذف الاستبعاد بالقائمة المشاهدات المفقودة ويعامل "
+"الباقية كخطوات زمنية متتالية، متجاهلًا الفجوات الداخلية. يختار «أطول مقطع "
+"مكتمل» أطول تسلسل دون قيم مفقودة، والأسبق عند التعادل. عند حذف مشاهدات، تذكر "
+"ملاحظة المشاهدات المستخدمة وأي أثر في التباعد الزمني. تبقى البيانات الأصلية "
+"والقيم المحفوظة دون تغيير."
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Exclude cases listwise"
+msgstr "استبعاد الحالات بالكامل"
+
+msgctxt "DescriptivesTimeSeriesForm|"
+msgid "Missing values"
+msgstr "القيم المفقودة"

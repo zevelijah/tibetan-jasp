@@ -1,0 +1,737 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: jaspFrequencies 0.15.0\n"
+"POT-Creation-Date: 2026-04-11 04:09\n"
+"PO-Revision-Date: 2026-02-12 11:09+0000\n"
+"Last-Translator: Jose Ramon Rueda <joseramon.rueda@ehu.eus>\n"
+"Language-Team: Basque <https://hosted.weblate.org/projects/jasp/"
+"jaspfrequencies-r/eu/>\n"
+"Language: eu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 5.16-dev\n"
+
+#, fuzzy
+msgid "Bayesian A/B Test"
+msgstr "A/B proba bayesiarra"
+
+msgid "Models"
+msgstr "Modeloak"
+
+msgid "P(M)"
+msgstr "P(M)"
+
+msgid "P(M|data)"
+msgstr "P(M|datuak)"
+
+msgid ""
+"A positive log odds ratio means that the success rate in Group 2 is higher "
+"than in Group 1."
+msgstr ""
+"Log odds ratio positiboak esan nahi du 2. taldeko arrakasta-tasa 1. taldekoa "
+"baino handiagoa dela."
+
+msgid "Log odds ratio = 0"
+msgstr "Log odds ratioa = 0"
+
+msgid "Log odds ratio > 0"
+msgstr "Log odds ratioa > 0"
+
+msgid "Log odds ratio < 0"
+msgstr "Log odds ratioa < 0"
+
+#, fuzzy
+msgid "Log odds ratio %s 0"
+msgstr "%s 0 log odds ratioa"
+
+msgid "Descriptives"
+msgstr "Deskribapenak"
+
+msgid "Counts"
+msgstr "Zenbaketak"
+
+msgid "Total"
+msgstr "Guztira"
+
+msgid "Proportion"
+msgstr "Proportzioa"
+
+msgid "Group 1"
+msgstr "1. taldea"
+
+msgid "Group 2"
+msgstr "2. taldea"
+
+msgid "Prior and Posterior"
+msgstr "Aurreko eta ondorengo"
+
+msgid "Sequential Analysis"
+msgstr "Analisi sekuentziala"
+
+msgid "Bayes Factor Robustness Check"
+msgstr "Bayes faktorearen sendotasun egiaztapena"
+
+msgid "Prior"
+msgstr "Aurrekoa"
+
+msgid "n"
+msgstr "n"
+
+msgid "Posterior Probability"
+msgstr "Ondorengo Probabilitatea"
+
+msgid "P(%1$s | data) = %2$.3f"
+msgstr "P(%1$s | datuak) = %2$.3f"
+
+msgid "Cannot test the hypothesis that the test value is greater than 1."
+msgstr ""
+"Ezin da frogatu testaren balioa 1 baino handiagoa dela dioen hipotesia."
+
+msgid "Cannot test the hypothesis that the test value is less than 0."
+msgstr ""
+"Ezin da frogatu saiakuntzaren balioa 0 baino txikiagoa dela dioen hipotesia."
+
+msgid "Binomial Test"
+msgstr "Proba Binomiala"
+
+msgid "Variable"
+msgstr "Aldagaia"
+
+msgid "Level"
+msgstr "Maila"
+
+msgid "p"
+msgstr "p"
+
+msgid "VS-MPR"
+msgstr "VS-MPR"
+
+msgid "Lower"
+msgstr "Beheko"
+
+msgid "%s%% CI for Proportion"
+msgstr "proportziorako %s%% KT"
+
+msgid "Upper"
+msgstr "Goiko"
+
+msgid ""
+"For all tests, the alternative hypothesis specifies that the proportion is "
+"less than %s."
+msgstr ""
+"Proba guztietarako, hipotesi alternatiboak zehazten du proportzioa %s baino "
+"txikiagoa dela."
+
+msgid ""
+"For all tests, the alternative hypothesis specifies that the proportion is "
+"greater than %s."
+msgstr ""
+"Proba guztietarako, hipotesi alternatiboak zehazten du proportzioa %s baino "
+"handiagoa dela."
+
+msgid "Proportions tested against value: %s."
+msgstr "Balioaren arabera probatutako proportzioak: %s."
+
+msgid "Descriptives Plots"
+msgstr "Deskribapen grafikoak"
+
+msgid "Bayesian Binomial Test"
+msgstr "Bayesiar Binomial Testa"
+
+msgid ""
+"%1$s The shape of the prior distribution under the alternative hypothesis is "
+"specified by Beta(%2$s, %3$s)."
+msgstr ""
+"%1$s Aurreko banaketaren forma hipotesi alternatiboarenpean Beta(%2$s, %3$s) "
+"bidez zehazten da."
+
+msgid "Inferential Plots"
+msgstr "Inferentziazko grafikoak"
+
+msgid "Population proportion"
+msgstr "Populazio proportzioa"
+
+msgid "One or more Bayes factors cannot be computed"
+msgstr "Bayes faktore bat edo gehiago ezin dira kalkulatu"
+
+msgid "One or more Bayes factors are infinite"
+msgstr "Bayes faktore bat edo gehiago infinituak dira"
+
+msgid "Undefined hypothesis"
+msgstr "Hipotesi zehaztugabea"
+
+msgid "Contingency Tables"
+msgstr "Kontingentzia-taulak"
+
+msgid "Chi-Squared Tests"
+msgstr "Chi-karratu-probak"
+
+#, fuzzy
+msgid ""
+"Vovk-Sellke Maximum  <em>p</em>-Ratio: Based the <em>p</em>-value,\n"
+"      the maximum possible odds in favor of H%1$s over H%2$s equals %3$s\n"
+"      (Sellke, Bayarri, & Berger, 2001)."
+msgstr ""
+"Vovk-Sellke Maximum  <em>p</em>-Ratio: Based the <em>p</em>-value,\n"
+"      the maximum possible odds in favor of H%1$s over H%2$s equals %3$s\n"
+"      (Sellke, Bayarri, & Berger, 2001)."
+
+msgid "Continuity correction is available only for 2x2 tables."
+msgstr "Jarraitutasun-zuzenketa 2x2 tauletarako bakarrik dago eskuragarri."
+
+#, fuzzy
+msgid "McNemar's test is available only for 2x2 tables."
+msgstr "Jarraitutasun-zuzenketa 2x2 tauletarako bakarrik dago eskuragarri."
+
+msgid "Log Odds Ratio"
+msgstr "Log Odds Ratioa"
+
+msgid "Odds Ratio"
+msgstr "Odds Ratioa"
+
+msgid "%.0f%% Confidence Intervals"
+msgstr "%.0f%% Konfiantza Tarteak"
+
+msgid "Nominal"
+msgstr "Nominala"
+
+msgid "Ordinal Gamma"
+msgstr "Gamma Ordinala"
+
+msgid "95%% Confidence Intervals"
+msgstr "%% 95 Konfiantza-tarteak"
+
+msgid "Gamma"
+msgstr "Gamma"
+
+msgid "Standard Error"
+msgstr "Errore estandarra"
+
+msgid "Kendall's Tau-b"
+msgstr "Kendallen Tau-b"
+
+msgid "Z"
+msgstr "Z"
+
+msgid "VS-MPR%s"
+msgstr "VS-MPR%s"
+
+msgid "Value"
+msgstr "Balioa"
+
+msgid "df"
+msgstr "df"
+
+msgid "Expected count"
+msgstr "Espero zen kopurua"
+
+msgid "%% within row"
+msgstr "%% lerroan"
+
+msgid "%% within column"
+msgstr "%% zutabearen barruan"
+
+msgid "%% of total"
+msgstr "Guztizkoaren %%"
+
+msgid "Unstandardized residuals"
+msgstr "Hondakin estandarizatu gabeak"
+
+msgid "Pearson residuals"
+msgstr "Pearsonen hondakinak"
+
+msgid "Standardized residuals"
+msgstr "Hondakin estandarizatuak"
+
+msgid "Contingency coefficient"
+msgstr "Kontingentzia-koefizientea"
+
+msgid "Phi-coefficient"
+msgstr "Phi-koefizientea"
+
+msgid "Cramer's V"
+msgstr "Crameren V"
+
+msgid "Phi coefficient is only available for 2 by 2 contingency Tables"
+msgstr "Phi koefizientea 2 kontingentzia-taulako soilik erabil daiteke"
+
+msgid ""
+"Value could not be calculated - At least one row or column contains all zeros"
+msgstr ""
+"Ezin da balioa kalkulatu - Lerro edo zutabe batek gutxienez zero guztiak ditu"
+
+msgid "Lambda (rows)"
+msgstr "Lambda (errenkadak)"
+
+msgid "Lambda (columns)"
+msgstr "Lambda (zutabeak)"
+
+msgid "Lambda (symmetric)"
+msgstr "Lambda (simetrikoa)"
+
+msgid ""
+"Odds ratio indicates the following: <br> (Ratio > 1): Group <em>%1$s</em> is "
+"more likely in group <em>%2$s</em><br>(Ratio < 1): Group <em>%1$s</em> is "
+"less likely in group <em>%2$s</em>"
+msgstr ""
+"Odds-Ratioak honako hau adierazten du: <br> (Erlazioa > 1): <em>%1$s</em> "
+"taldea litekeena da <em>%2$s</em> taldean. <br>(Erlazioa < 1): <em>%1$s</em> "
+"taldea litekeena da <em>%2$s</em> taldean"
+
+msgid ""
+"Log odds ratio indicates the following:<br>(Ratio > 0): Group <em>%1$s</em> "
+"is more likely in group <em>%2$s</em> <br>(Ratio < 0): Group <em>%1$s</em> "
+"is less likely in group <em>%2$s</em>"
+msgstr ""
+"Odds-Ratioak honako hau adierazten du:<br>(Erlazioa > 0): <em>%1$s</em> "
+"taldea litekeena da <em>%2$s</em> taldean. <br>(Erlazioa < 0): <em>%1$s</em> "
+"taldea litekeena da <em>%2$s</em> taldean"
+
+msgid "is less than"
+msgstr "baino gutxiago da"
+
+msgid "is greater than"
+msgstr "hau baino handiagoa da"
+
+#, fuzzy
+msgid ""
+"For all tests, the alternative hypothesis specifies that group <em>%1$s</em> "
+"%2$s <em>%3$s</em>."
+msgstr ""
+"Proba guztietarako, hipotesi alternatiboak zehazten du <em>%1$s</em> %2$s "
+"<em>%3$s</em> taldea dela."
+
+msgid "Each cell displays the observed counts"
+msgstr "Gelaxka bakoitzak behatutako zenbaketak erakusten ditu"
+
+msgid "Each cell displays the expected counts"
+msgstr "Gelaxka bakoitzak espero diren zenbaketak erakusten ditu"
+
+msgid "Each cell displays the row percentages"
+msgstr "Gelaxka bakoitzak lerro ehunekoak erakusten ditu"
+
+msgid "Each cell displays column percentages"
+msgstr "Gelaxka bakoitzak zutabeen ehunekoak erakusten ditu"
+
+msgid "Each cell displays total percentages"
+msgstr "Gelaxka bakoitzak ehuneko osoak erakusten ditu"
+
+msgid "Each cell displays unstandardized residuals"
+msgstr "Gelaxka bakoitzak hondakin estandarizatu gabeak erakusten ditu"
+
+msgid "Each cell displays Pearson residuals"
+msgstr "Gelaxka bakoitzak Pearsonen hondarrak erakusten ditu"
+
+#, fuzzy
+msgid "Each cell displays standardized residuals"
+msgstr "Gelaxka bakoitzak hondakin estandarizatuak erakusten ditu"
+
+msgid "Count"
+msgstr "Zenbaketa"
+
+msgid "N"
+msgstr "N"
+
+msgid ""
+"%s could not be calculated - At least one row or column contains all zeros"
+msgstr ""
+"%s ezin izan da kalkulatu - gutxienez errenkada edo zutabe batek ditu zero "
+"guztiak"
+
+#, fuzzy
+msgid "%s continuity correction"
+msgstr "%s jarraitutasun zuzenketa"
+
+#, fuzzy
+msgid "McNemar's %s continuity correction"
+msgstr "%s jarraitutasun zuzenketa"
+
+#, fuzzy
+msgid "Likelihood ratio"
+msgstr "Egiaztasun ratioa"
+
+#, fuzzy
+msgid "Odds ratio restricted to 2 x 2 tables"
+msgstr "Odds ratio murriztua bakarrik  2 x 2 taulentzat"
+
+#, fuzzy
+msgid "Fisher's exact test"
+msgstr "Fisherren proba zehatza"
+
+#, fuzzy
+msgid "Bayesian Contingency Tables Tests"
+msgstr "Bayesiar kontingentzia-tauletako probak"
+
+#, fuzzy
+msgid "%.0f%% Credible Interval"
+msgstr "%.0f%% Tarte sinesgarria"
+
+#, fuzzy
+msgid "Log Odds Ratio Plots"
+msgstr "Log Odds Ratio Grafikoak"
+
+#, fuzzy
+msgid "Odds ratio restricted to 2 x 2 analyses"
+msgstr "Odds ratioa bakarrik 2 x 2 analisitan"
+
+#, fuzzy
+msgid "Odds ratio for this model not yet implemented"
+msgstr "Odds ratioa oraindik ezarri ez den eredu horrentzat??"
+
+#, fuzzy
+msgid "The Bayes factor is undefined"
+msgstr "Bayes faktorea ez dago zehaztuta"
+
+msgid "The Bayes factor is too small"
+msgstr "Bayes faktorea txikiegia da"
+
+msgid "The Bayes factor is infinite"
+msgstr "Bayes faktorea infinitua da"
+
+#, fuzzy
+msgid "median Log OR ="
+msgstr "mediana Log ORa ="
+
+msgid "Poisson"
+msgstr "Poisson"
+
+#, fuzzy
+msgid "Joint multinomial"
+msgstr "Multinomio bateratua"
+
+#, fuzzy
+msgid "Independent multinomial"
+msgstr "Multinomial independentea"
+
+msgid "Hypergeometric"
+msgstr "Hipergeometrikoa"
+
+msgid "Hypergeometric contingency tables test restricted to 2 x 2 tables"
+msgstr "Hipergeometriako kontingentzia-taulen proba 2 x 2 tauletara mugatuta"
+
+msgid "Proportion test restricted to 2 x 2 tables"
+msgstr "Proportzio-proba 2 x 2 tauletara mugatuta"
+
+msgid "is not equal to"
+msgstr "ez da berdina"
+
+msgid "Invalid sampling model selected"
+msgstr "Laginketa-eredu baliogabea hautatu da"
+
+msgid "Odds ratio"
+msgstr "Odds Ratioa"
+
+msgid "Odd ratio for this model not yet implemented"
+msgstr "Eredu honen Odds Ratioa oraindik ez da inplementatu"
+
+msgid "Cramer's V for this model not yet implemented"
+msgstr "Eredu honen Cramer-en V oraindik ez da inplementatu"
+
+msgid "Posterior"
+msgstr "Atzekoa"
+
+msgid ""
+"The `Success` must have two levels if the `Sample Size` is not specified."
+msgstr ""
+"`Arrakasta`-k bi maila izan behar ditu `Laginaren Tamaina` zehaztu gabe "
+"badago."
+
+msgid "Invalid successes: variable must contain only integer values."
+msgstr "Arrakasta baliogabeak: aldagaiak balio osoak bakarrik izan behar ditu."
+
+msgid "Invalid sample size: variable must contain only integer values."
+msgstr "Arrakasta baliogabeak: aldagaiak balio osoak bakarrik izan behar ditu."
+
+msgid "Sample size must be larger then the number of successes."
+msgstr "Laginaren tamaina arrakasta kopurua baino handiagoa izan behar da."
+
+msgid ""
+"Factor must contain unique levels that map the successes to sample size."
+msgstr ""
+"Faktoreak arrakastak laginaren tamainarekin lotzen dituzten maila bakarrak "
+"izan behar ditu."
+
+#, fuzzy
+msgid "Performing sequential analysis."
+msgstr "Analisi sekuentziala"
+
+msgid "Observed counts"
+msgstr "Behatutako zenbaketak"
+
+msgid "Observed proportions"
+msgstr "Behatutako proportzioak"
+
+msgid "Sample size"
+msgstr "Laginaren tamaina"
+
+msgid "Descriptives plot"
+msgstr "Grafiko deskriptiboa"
+
+msgid "Unrestricted posterior plot"
+msgstr "Atzeko grafiko mugagabea"
+
+#, fuzzy
+msgid "Sequential analysis"
+msgstr "Analisi sekuentziala"
+
+msgid "At least two models need to be specified."
+msgstr "Gutxienez bi eredu zehaztu behar dira."
+
+msgid "vs."
+msgstr "vs."
+
+msgid "Observed"
+msgstr "Behatuak"
+
+msgid "Estimated"
+msgstr "Kalkulatua"
+
+msgid "Proportions"
+msgstr "Proportzioak"
+
+msgid ""
+"Prior model probability input for the '%1$s' hypothesis (%2$s) could not be "
+"parsed into a positive number. Please, check the input."
+msgstr ""
+"'%1$s' hipotesirako aurreko ereduaren probabilitate sarrera (%2$s) ezin izan "
+"da zenbaki positibo batean analizatu. Mesedez, egiaztatu sarrera."
+
+msgid "Bayesian evaluation of %1$s order constraints"
+msgstr "%1$s ordena murrizketen ebaluazio bayesiarra"
+
+msgid "BF%1$s%2$s"
+msgstr "BF%1$s%2$s"
+
+msgid "Log(BF%1$s%2$s)"
+msgstr "Erregistroa(BF%1$s%2$s)"
+
+msgid "Log marglik"
+msgstr "Log marglik"
+
+msgid "Error"
+msgstr "Errorea"
+
+msgid "Error %%"
+msgstr "Errorea %%"
+
+msgid "P(M|Data)"
+msgstr "P(M|Datuak)"
+
+msgid "BF<sub>M</sub>"
+msgstr "BF<sub>M</sub>"
+
+msgid ""
+"Please double check if the factor level names in the 'Order Restricted "
+"Hypotheses' section match the factor levels in your data set."
+msgstr ""
+"Mesedez, egiaztatu berriro 'Ordena Mugatutako Hipotesiak' ataleko faktore-"
+"mailen izenak zure datu-multzoko faktore-mailekin bat datozen."
+
+msgid ""
+"Model in each row (denoted as '1') is compared to the %1$s (denoted as 0)."
+msgstr ""
+"Errenkada bakoitzeko eredua ('1' gisa adierazita) %1$s-ekin alderatzen da (0 "
+"gisa adierazita)."
+
+msgid ""
+"Specify informed hypothesis tests in the `Order Restricted Hypotheses` "
+"section."
+msgstr ""
+"Zehaztu hipotesi-proba informatuak `Ordena Mugatutako Hipotesiak` atalean."
+
+msgid "Expected counts not supported without observed counts."
+msgstr "Espero diren zenbaketak ez dira onartzen behatutako zenbaketarik gabe."
+
+msgid "No expected counts entered."
+msgstr "Espero ez diren zenbaketarik sartuta."
+
+msgid ""
+"Invalid counts: variable does not match the number of levels of the factor. "
+"When counts are specified, each row of the data set must represent a unique "
+"level of the factor."
+msgstr ""
+"Zenbaketa baliogabeak: aldagaia ez dator bat faktorearen maila kopuruarekin. "
+"Zenbaketak zehazten direnean, datu-multzoko errenkada bakoitzak faktorearen "
+"maila bakar bat ordezkatu behar du."
+
+msgid ""
+"Invalid expected counts: variable does not match the number of levels of the "
+"factor."
+msgstr ""
+"Espero diren zenbaketa baliogabeak: aldagaia ez dator bat faktorearen maila "
+"kopuruarekin."
+
+msgid "Invalid counts: variable must contain only integer values."
+msgstr "Zenbaketa baliogabeak: aldagaiak balio osoak bakarrik izan behar ditu."
+
+msgid "Invalid counts: less than 1 observation."
+msgstr "Zenbaketa baliogabeak: behaketa 1 baino gutxiago."
+
+msgid "Invalid counts: maximum value (10e7) exceeded."
+msgstr ""
+
+msgid "Confidence intervals are based on independent binomial distributions."
+msgstr ""
+"Konfiantza-tarteak banaketa binomial independenteetan oinarritzen dira."
+
+msgid "Could not compute confidence intervals."
+msgstr "Ezin izan dira konfiantza-tarteak kalkulatu."
+
+msgid "Factor"
+msgstr "Faktorea"
+
+msgid "Expected: %s"
+msgstr "Espero zena: %s"
+
+msgid "Expected"
+msgstr "Espero zena"
+
+msgid "%s%% Confidence Interval"
+msgstr "%s%% Konfiantza-tartea"
+
+msgid "Descriptives Plot"
+msgstr "Deskribapen grafikoa"
+
+msgid "Bayesian Multinomial Test"
+msgstr "Bayesiar multinomial proba"
+
+msgid "Levels"
+msgstr "Mailak"
+
+msgid "Credible"
+msgstr "Sinesgarria"
+
+msgid ""
+"Credible intervals are based on independent binomial distributions with flat "
+"priors."
+msgstr ""
+"Tarte sinesgarriak aurrizki lauak dituzten banaketa binomial "
+"independenteetan oinarritzen dira."
+
+msgid "Confidence"
+msgstr "Konfiantza"
+
+msgid "%1$s%% %2$s Interval"
+msgstr "%1$s%% %2$s Tartea"
+
+msgid "Could not compute %s Intervals."
+msgstr "Ezin izan dira %s tarte kalkulatu."
+
+msgid "Observed Counts"
+msgstr "Behatutako zenbaketak"
+
+msgid "Observed Proportions"
+msgstr "Behatutako proportzioak"
+
+msgid "(Intercept)"
+msgstr "(Ebakidura)  ???"
+
+msgid "ANOVA"
+msgstr "ANOVA"
+
+msgid "Deviance"
+msgstr "Desbideratzea"
+
+msgid "Residual df"
+msgstr "Hondar ag (askatasun graduak)"
+
+msgid "Residual Deviance"
+msgstr "Hondar Desbideratzea"
+
+msgid "Coefficients"
+msgstr "Koefizienteak"
+
+msgid "Estimate"
+msgstr "Estimazioa"
+
+msgid "%s%% Confidence Intervals"
+msgstr "%s%% Konfiantza tarteak"
+
+msgid ""
+"Vovk-Sellke Maximum <em>p</em>-Ratio: Based the <em>p</em>-value, \n"
+"the maximum possible odds in favor of H%1$s over H%2$s equals \n"
+"1/(-e <em>p</em> log(<em>p</em>)) for <em>p</em> %3$s .37 \n"
+"(Sellke, Bayarri, & Berger, 2001)."
+msgstr ""
+"Vovk-Sellke gehienezko <em>p</em>-erlazioa: <em>p</em>-balioan oinarrituta,\n"
+"H%1$s-ren aldeko gehienezko probabilitatea H%2$s-ren gainetik berdina da\n"
+"1/(-e <em>p</em> log(<em>p</em>)) <em>p</em> %3$s-rako .37\n"
+"(Sellke, Bayarri, & Berger, 2001)."
+
+msgid "variables cannot be read"
+msgstr "aldagaiak ezin dira irakurri"
+
+msgid ""
+"Cannot compute the results; a numerical error occurred during sampling. Try "
+"to change (e.g., simplify) the model or adjust priors."
+msgstr ""
+"Emaitzak ezin dira kalkulatu; errore numeriko bat gertatu da laginketan "
+"zehar. Saiatu eredua aldatzen (adibidez, sinplifikatzen) edo aurrekoak "
+"doitzen."
+
+msgid ""
+"R package 'conting' error: %s <br> It is possible that a numerical error "
+"occured during sampling. Try to change (e.g., simplify) the model, adjust "
+"priors, change seed, or change the number of MCMC samples."
+msgstr ""
+"R paketearen 'conting' errorea: %s <br> Baliteke errore numeriko bat gertatu "
+"izana laginketan zehar. Saiatu eredua aldatzen (adibidez, sinplifikatzen), "
+"aurrekoak doitzen, hazia aldatzen edo MCMC laginen kopurua aldatzen."
+
+msgid "R Package error: Cannot retrieve table probabilities"
+msgstr "R paketearen errorea: Ezin dira taularen probabilitateak berreskuratu"
+
+msgid "Total number of models visited = %i"
+msgstr "Bisitatutako modelo kopuru osoa = %i"
+
+msgid "Submodel specified is not within possible submodels"
+msgstr "Zehaztutako azpimodeloa ez dago azpimodelo posibleen artean"
+
+msgid "<em>Model formula:</em>"
+msgstr "<em>Modeloaren formula:</em>"
+
+msgid "<em>Posterior model probability =</em>"
+msgstr "<em>Atzeko modeloaren probabilitatea =</em>"
+
+msgid "Model Comparison"
+msgstr "Ereduen Konparaketa"
+
+msgid "BF<sub>10</sub>"
+msgstr "BF<sub>10</sub>"
+
+msgid "BF<sub>01</sub>"
+msgstr "BF<sub>01</sub>"
+
+msgid "Log(BF<sub>10</sub>)"
+msgstr "Log(BF<sub>10</sub>)"
+
+msgid "Posterior Summary Statistics"
+msgstr "Atzeko laburpen estatistikak"
+
+msgid "P(incl|data)"
+msgstr "P(barne|datuak)"
+
+msgid "Mean"
+msgstr "Batez bestekoa"
+
+msgid "Variance"
+msgstr "Bariantza"
+
+msgid "%s%% Credible intervals"
+msgstr "%s%% Sinesgarritasun tarteak"
+
+msgid "Posterior Summary Statistics For Submodel %s"
+msgstr "%s Azpimodelorako Atzeko Laburpen Estatistikoak"
+
+msgid "%.0f%% Credible intervals"
+msgstr "%.0f%% Sinesgarritasun-tarteak"
+
+#, fuzzy
+#~ msgid ""
+#~ "Attempting to create container name for multiple analyses. Each analysis "
+#~ "has its own container."
+#~ msgstr ""
+#~ "Analisi askotarako edukiontziaren izena sortzen saiatu. Analisi bakoitzak "
+#~ "bere edukiontzia du."

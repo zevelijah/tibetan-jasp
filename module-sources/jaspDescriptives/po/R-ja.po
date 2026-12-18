@@ -1,0 +1,764 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: jaspDescriptives 0.11.0\n"
+"POT-Creation-Date: 2026-11-07 03:18\n"
+"PO-Revision-Date: 2026-11-08 05:51+0000\n"
+"Last-Translator: Koji Kosugi <kosugitti@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Japanese <https://hosted.weblate.org/projects/jasp/"
+"jaspdescriptives-r/ja/>\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 2026.11.2.dev0\n"
+
+msgid "Time Series Plot"
+msgstr "時系列プロット"
+
+msgid "Lag Plot"
+msgstr "ラグプロット"
+
+msgid ""
+"The specified lag, %1$s, is too large given the %2$s observations in the "
+"data. Please choose a smaller lag."
+msgstr ""
+"指定したラグ %1$s は、データの観測数 %2$s に対して大きすぎます。より小さいラ"
+"グを選んでください。"
+
+msgid "Autocorrelation Function"
+msgstr "自己相関関数"
+
+msgid "Partial Autocorrelation Function"
+msgstr "偏自己相関関数"
+
+msgid "Descriptive Statistics"
+msgstr "記述統計"
+
+msgid "Valid"
+msgstr "有効"
+
+msgid "Missing"
+msgstr "欠損値"
+
+msgid "Mean"
+msgstr "平均値"
+
+msgid "Std. Deviation"
+msgstr "標準偏差"
+
+msgid "Variance"
+msgstr "分散"
+
+msgid "Range"
+msgstr "範囲"
+
+msgid "Minimum"
+msgstr "最小値"
+
+msgid "Maximum"
+msgstr "最大値"
+
+msgid "Start"
+msgstr "開始"
+
+msgid "End"
+msgstr "終了"
+
+msgid "Lag 1 Autocorrelation"
+msgstr "ラグ1自己相関"
+
+msgid "The time series data should be equally-spaced."
+msgstr "時系列データは等間隔でなければならない。"
+
+msgid "The time variable should have unique values only."
+msgstr "時間変数は一意の値を持つべき。"
+
+msgid ""
+"The 'Time' variable has a date-like format, please filter by date instead."
+msgstr ""
+"'Time' 変数には日付のような形式であり、代わりに日付でフィルタリングしてくださ"
+"い。"
+
+msgid ""
+"The 'Time' variable is not in a date-like format (e.g., yyyy-mm-dd "
+"hh:mm:ss). Try to filter by time index instead."
+msgstr ""
+"'Time' 変数が、日付型フォーマット (例えば、yyyy-mm-dd hh:mm:ss) ではありませ"
+"ん。 代わりにタイムインデックスでフィルタリングしてみてください。"
+
+msgid "'Start' must be in a date-like format (e.g., yyyy-mm-dd hh:mm:ss)."
+msgstr "'Start'は日付型形式(例：yyyy-mm-dd hh:mm:ss)でなければいけません。"
+
+msgid "The 'Start' value of the filter should be before last observation."
+msgstr "フィルタの'Start'値は、最後の観測値の前にする必要があります。"
+
+msgid "'End' must be in a date-like format (e.g., yyyy-mm-dd hh:mm:ss)."
+msgstr "'End'は、日付型形式(例：yyyy-mm-dd hh:mm:ss)でなければなりません。"
+
+msgid ""
+"The 'End' value of the filter should be larger/later than the 'Start' value."
+msgstr ""
+"フィルターの 'End' 値が 'Start' 値よりも大きい/遅い値である必要があります。"
+
+msgid ""
+"Autocorrelation could not be calculated for the selected observations. "
+"Select a longer complete range with varying values."
+msgstr ""
+"選んだ観測では自己相関を計算できませんでした。値に変動のある、より長い完全な"
+"範囲を選んでください。"
+
+msgid "Lag"
+msgstr "ラグ"
+
+msgid "Association %s"
+msgstr "連関 %s"
+
+msgid "Frequency Tables"
+msgstr "度数分布表"
+
+msgid "Correlation plots"
+msgstr "相関のプロット"
+
+msgid "Correlation plot"
+msgstr "相関のプロット"
+
+msgid "Distribution Plots"
+msgstr "分布のプロット"
+
+msgid "Boxplots"
+msgstr "ボックスプロット"
+
+msgid "Q-Q Plots"
+msgstr "Q-Qプロット"
+
+msgid "Q-Q Plot"
+msgstr "Q-Qプロット"
+
+msgid "Plotting is not possible: Variable only contains NA!"
+msgstr "プロットはできません：変数がNAのみです！"
+
+msgid "Pie charts"
+msgstr "円グラフ"
+
+msgid "Stem and Leaf"
+msgstr "幹葉表示"
+
+msgid "Scatter Plots"
+msgstr "散布図"
+
+msgid "Interval plots"
+msgstr "区間プロット"
+
+msgid "Dot Plots"
+msgstr "ドットプロット"
+
+msgid "Heatmaps"
+msgstr "ヒートマップ"
+
+msgid "Pareto Plots"
+msgstr "パレートプロット"
+
+msgid "Frequency Plots"
+msgstr "度数プロット"
+
+msgid "Likert Plots"
+msgstr "リッカートプロット"
+
+msgid ""
+"Excluded %1$i rows from the analysis that correspond to the missing values "
+"of the split-by variable %2$s"
+msgstr "分割変数%2$sの欠落値に対応する分析から%1$i行を除外しました"
+
+msgid "%s%% Confidence Interval Mean"
+msgstr "%s%% 信頼区間 平均"
+
+msgid "%s%% Confidence Interval Std. Dev."
+msgstr "%s%% 信頼区間 標準偏差"
+
+msgid "%s%% Confidence Interval Variance"
+msgstr "%s%% 信頼区間 分散"
+
+msgid "Upper"
+msgstr "上限"
+
+msgid "Lower"
+msgstr "下限"
+
+msgid "%s%% CI A. Mean Upper"
+msgstr "%s%% 信頼区間 平均 上限"
+
+msgid "%s%% CI A. Mean Lower"
+msgstr "%s%% 信頼区間 平均 下限"
+
+msgid "%s%% CI Std. Dev. Upper"
+msgstr "%s%% 信頼区間 標準偏差 上限"
+
+msgid "%s%% CI Std. Dev. Lower"
+msgstr "%s%% 信頼区間 標準偏差 下限"
+
+msgid "%s%% CI Variance Upper"
+msgstr "%s%% 信頼区間 分散 上限"
+
+msgid "%s%% CI Variance Lower"
+msgstr "%s%% 信頼区間 分散 下限"
+
+msgid "Mode"
+msgstr "最頻値"
+
+msgid "Median"
+msgstr "中央値"
+
+msgid "Mean (arithmetic)"
+msgstr "平均(算術)"
+
+msgid "Std. Error of A. Mean"
+msgstr "平均の標準誤差"
+
+msgid "Mean (geometric)"
+msgstr "平均(幾何)"
+
+msgid "Mean (harmonic)"
+msgstr "平均(調和)"
+
+msgid "Coefficient of variation"
+msgstr "変動係数"
+
+msgid "MAD"
+msgstr "中央絶対偏差"
+
+msgid "MAD robust"
+msgstr "ロバスト中央値絶対偏差"
+
+msgid "IQR"
+msgstr "四分位範囲"
+
+msgid "Skewness"
+msgstr "歪度"
+
+msgid "Std. Error of Skewness"
+msgstr "歪度の標準誤差"
+
+msgid "Kurtosis"
+msgstr "尖度"
+
+msgid "Std. Error of Kurtosis"
+msgstr "尖度の標準誤差"
+
+msgid "Shapiro-Wilk"
+msgstr "シャピロ-ウィルク"
+
+msgid "P-value of Shapiro-Wilk"
+msgstr "シャピロ-ウィルクのP値"
+
+msgid "25th percentile"
+msgstr "25パーセンタイル"
+
+msgid "50th percentile"
+msgstr "50パーセンタイル"
+
+msgid "75th percentile"
+msgstr "75パーセンタイル"
+
+msgid "%gth percentile"
+msgstr "第%gパーセンタイル"
+
+msgid "Error in Percentiles, all values should >=0 and <=100"
+msgstr "パーセンタイルのエラー、すべての値は >=0 と <=100 である必要があります"
+
+msgid "Sum"
+msgstr "総和"
+
+msgid "All values are identical"
+msgstr "すべての値が同一です"
+
+msgid ""
+"Infimum (minimum) of an empty set is %1$s, supremum (maximum) of an empty "
+"set is %2$s."
+msgstr "空のセットの最小値は %1$s、空のセットの最大値は %2$s です。"
+
+msgid ""
+"More than one mode exists. For nominal and ordinal data, the first mode is "
+"reported. For continuous data, the mode with the highest density estimate is "
+"reported but multiple modes may exist. We recommend visualizing the data to "
+"check for multimodality."
+msgstr ""
+"複数のモード(峰)が存在します。名義や順序データでは、最初のモードが報告されま"
+"す。連続データでは、最も高密度の推定値が報告されます。ただし、複数のモードが"
+"存在するかもしれません。データの可視化を行い、多峰性について確認することを推"
+"奨します。"
+
+msgid ""
+"Geometric and harmonic means are defined only for strictly positive "
+"variables, but the data contain some non-positive values."
+msgstr ""
+"幾何平均と調和平均は正の値を持つ変数に対して算出可能であるが, 負の値が含まれ"
+"ている変数があります。"
+
+msgid ""
+"For ordinal variables, quantile type 3 was used because the selected type is "
+"not supported."
+msgstr ""
+"順序変数では、選択した種類がサポートされていないため、分位点の種類3を使いまし"
+"た。"
+
+msgid "Total"
+msgstr "合計"
+
+msgid "All variables have more than %1$s distinct values"
+msgstr "すべての変数が %1$s 個以上の異なる値を持っています"
+
+msgid "Frequencies"
+msgstr "度数"
+
+msgid "Frequencies for %s"
+msgstr "%s の頻度"
+
+msgid "Frequency"
+msgstr "頻度"
+
+msgid "Percent"
+msgstr "パーセント"
+
+msgid "Valid Percent"
+msgstr "有効パーセント"
+
+msgid "Cumulative Percent"
+msgstr "累積パーセント"
+
+msgid "Plotting not possible: %s"
+msgstr "プロットできません: %s"
+
+msgid "Plotting is not possible: No plot type selected!"
+msgstr "プロットできません：プロットタイプが選択されていません！"
+
+msgid "Counts"
+msgstr "カウント"
+
+msgid "Density"
+msgstr "密度"
+
+msgid "No non-missing values!"
+msgstr "欠測値はありません！"
+
+msgid ""
+"Association cannot be computed due to missing values. Try a different 'Use' "
+"setting."
+msgstr ""
+"欠測値があるため連関を計算できません。別の「使用」設定を試してください。"
+
+msgid ""
+"Some associations cannot be computed due to missing values. Try a different "
+"'Use' setting."
+msgstr ""
+"欠測値があるためいくつかの連関が計算できません。別の「使用」設定を試してくだ"
+"さい。"
+
+msgid ""
+"Plotting not possible: Variable '%s' has fewer than 2 valid (non-missing) "
+"observations."
+msgstr ""
+"プロットできません: 変数 '%s' の有効な(欠測でない)観測値が2つ未満です。"
+
+msgid "Stem"
+msgstr "幹"
+
+msgid "Leaf"
+msgstr "葉"
+
+msgid ""
+"A stem and leaf table could not be made because there are fewer than 2 non-"
+"missing observations"
+msgstr "欠落していない観測値が2つ未満であるため、幹葉表を作成できませんでした"
+
+msgid "The decimal point is at the |"
+msgstr "小数点は|にあります"
+
+msgid ""
+"There must be a unique value per combination of levels of horizontal and "
+"vertical axis!"
+msgstr "横軸と縦軸のレベルの組み合わせごとに一意の値が必要です!"
+
+msgid "All categorical variables must have the same number of levels!"
+msgstr "すべてのカテゴリ変数は、同じ水準数でなければなりません!"
+
+msgid "Items must have 2 or more levels!"
+msgstr "項目は、2つ以上の水準である必要があります!"
+
+msgid ""
+"The variable used for counts must be different from the variable used for "
+"categories."
+msgstr "カウントに使う変数は、カテゴリに使う変数とは別である必要があります。"
+
+msgid "Percentage (%%)"
+msgstr "パーセント (%%)"
+
+msgid "Levels within variable require at least two or more data points!"
+msgstr "変数内の水準は少なくとも2つ以上のデータポイントが必要です!"
+
+msgid ""
+"Please assign a variable to every RM factor (defined in Repeated Measures "
+"Factors) within Repeated Measures Cells."
+msgstr ""
+"反復測定セルの中で、反復測定要因で定義したすべての反復測定要因に変数を割り当"
+"ててください。"
+
+msgid "Plots"
+msgstr "プロット"
+
+msgid "Available Plot IDs"
+msgstr "有効なプロットID"
+
+msgid "Plot Grid"
+msgstr "プロットのグリッド"
+
+msgid "Raincloud Plots"
+msgstr "雨雲プロット"
+
+msgid "Not shown are %s observations due to missing data."
+msgstr "欠測値のため、 %s 観測値は表示されません。"
+
+msgid "Interval around mean is custom."
+msgstr "平均周りの間隔はカスタム。"
+
+msgid ""
+"<span style = 'color: darkorange'>Error with custom interval: Specified "
+"number of clouds does not match clouds in plot.</span>"
+msgstr ""
+"<span style = 'color: darkorange'>カスタム間隔でエラーです: 指定された雲の数"
+"が図の雲とあっていません。</span>"
+
+msgid "Interval around mean represents ± 1 standard error"
+msgstr "平均のまわりの区間は ± 1標準誤差を表します"
+
+msgid "Interval around mean represents ± 1 standard deviation"
+msgstr "平均のまわりの区間は ± 1標準偏差を表します"
+
+msgid "Interval around mean represents %d%% confidence interval."
+msgstr "平均のまわりの区間は %d%% 信頼区間を表します。"
+
+msgid "Points are slightly jittered from their true values."
+msgstr "点は真値からわずかにずれている可能性があります。"
+
+msgid ""
+"<span style = 'color: darkorange'> Warning! Some data is not "
+"shown<br>because it lies outside of the interval set by the custom axis "
+"limits.</span>"
+msgstr ""
+"<span style = 'color: darkorange'> 警告! いくつかのデータは表示されません<br>"
+"それらは設定された軸の値の範囲外にあります.</span>"
+
+msgid ""
+"<span style = 'color: darkorange'> Error with custom orientation: Specified "
+"number of clouds does not match clouds in plot.<br>Reverted to default all "
+"'R'. Point nudge set to 0.</span>"
+msgstr ""
+"<span style = 'color: darkorange'> カスタムの向きのエラー: 指定した雲の数がプ"
+"ロット内の雲の数と一致しません。<br>既定のすべて'R'に戻しました。点のナッジは"
+"0に設定しました。</span>"
+
+msgid ""
+"<span style = 'color: darkorange'> Error with custom color: Specified number "
+"of clouds does not match clouds in plot.<br>Ignoring custom color input.</"
+"span>"
+msgstr ""
+"<span style = 'color: darkorange'> カスタムの色のエラー: 指定した雲の数がプ"
+"ロット内の雲の数と一致しません。<br>カスタムの色の入力を無視します。</span>"
+
+msgid "Statistics"
+msgstr "統計量"
+
+msgid "Primary Factor"
+msgstr "第一因子"
+
+msgid "Secondary Factor"
+msgstr "第二因子"
+
+msgid "<i>N</i>"
+msgstr "<i>N</i>"
+
+msgid "Lower Whisker"
+msgstr "低い方のひげ(min-Q1)"
+
+msgid "25th Percentile"
+msgstr "25パーセンタイル"
+
+msgid "75th Percentile"
+msgstr "75パーセンタイル"
+
+msgid "Upper Whisker"
+msgstr "高い方のひげ(Q3-max)"
+
+msgid "%s%% CI for Mean Difference"
+msgstr "平均差の %s%% 信頼区間"
+
+msgid "Standard Error"
+msgstr "標準誤差"
+
+msgid "Standard Deviation"
+msgstr "標準偏差"
+
+msgid "<i>N</i><sub>Total</sub> = %s."
+msgstr "<i>N</i><sub>Total</sub> = %s."
+
+msgid "This excludes %s observations due to missing data."
+msgstr "欠測値のため %s オブザベーションを除外します。"
+
+msgid "<br>Interval around mean is custom."
+msgstr "<br>平均周りの間隔はカスタム。"
+
+msgid "<br>Interval around mean represents %d%% confidence interval."
+msgstr "<br>平均のまわりの区間は %d%% 信頼区間を表します。"
+
+msgid ""
+"Warning: Time could represent decimal numbers or year.month dates, giving "
+"conflicting orders or ties. Time was ignored, and the analysis used "
+"spreadsheet row order. Use a numeric (Scale) variable for decimal indices, "
+"or dates in year-month-day order (YYYY-MM-DD). Leave Time empty to use "
+"spreadsheet row order."
+msgstr ""
+"警告: 「時間」は小数または year.month 形式の日付を表している可能性があり、順"
+"序の矛盾や同順位が生じます。「時間」を無視し、スプレッドシートの行順で分析し"
+"ました。小数のインデックスには数値 (スケール) 変数を、日付には年-月-日の順 "
+"(YYYY-MM-DD) を使ってください。スプレッドシートの行順を使うには「時間」を空の"
+"ままにします。"
+
+msgid ""
+"Warning: Time contains missing or non-finite values. Time was ignored, and "
+"the analysis used spreadsheet row order. Select a complete numeric variable "
+"or one containing complete, unambiguous dates, or leave Time empty to use "
+"spreadsheet row order."
+msgstr ""
+"警告: 「時間」に欠測値または有限でない値が含まれています。「時間」を無視し、"
+"スプレッドシートの行順で分析しました。欠測のない数値変数か、欠測がなく曖昧で"
+"ない日付を含む変数を選ぶか、スプレッドシートの行順を使うには「時間」を空のま"
+"まにしてください。"
+
+msgid ""
+"Warning: Time contains inconsistent day/month ordering. Time was ignored, "
+"and the analysis used spreadsheet row order. Use dates in year-month-day "
+"order (YYYY-MM-DD), for example 2020-10-01 for 1 October 2020, or leave Time "
+"empty to use spreadsheet row order."
+msgstr ""
+"警告: 「時間」の日と月の順序が一貫していません。「時間」を無視し、スプレッド"
+"シートの行順で分析しました。日付は年-月-日の順 (YYYY-MM-DD、例えば2020年10月1"
+"日は 2020-10-01) で入力するか、スプレッドシートの行順を使うには「時間」を空の"
+"ままにしてください。"
+
+msgid ""
+"Warning: The date format in Time is ambiguous. Time was ignored, and the "
+"analysis used spreadsheet row order. Use dates in year-month-day order (YYYY-"
+"MM-DD), for example 2020-10-01 for 1 October 2020, or leave Time empty to "
+"use spreadsheet row order."
+msgstr ""
+"警告: 「時間」の日付の形式が曖昧です。「時間」を無視し、スプレッドシートの行"
+"順で分析しました。日付は年-月-日の順 (YYYY-MM-DD、例えば2020年10月1日は "
+"2020-10-01) で入力するか、スプレッドシートの行順を使うには「時間」を空のまま"
+"にしてください。"
+
+msgid ""
+"Warning: The selected Time variable contains values that cannot be "
+"interpreted as numbers or dates. Time was ignored, and the analysis used "
+"spreadsheet row order. Select a numeric variable or one containing "
+"unambiguous dates, or leave Time empty to use spreadsheet row order."
+msgstr ""
+"警告: 選んだ「時間」の変数に、数値としても日付としても解釈できない値が含まれ"
+"ています。「時間」を無視し、スプレッドシートの行順で分析しました。数値変数か"
+"曖昧でない日付を含む変数を選ぶか、スプレッドシートの行順を使うには「時間」を"
+"空のままにしてください。"
+
+msgid "Affected spreadsheet rows (first few): %s."
+msgstr "該当するスプレッドシートの行 (最初の数件): %s。"
+
+msgid "Warning: Time ignored"
+msgstr "警告: 「時間」を無視しました"
+
+msgid "year-month-day (YYYY-MM-DD), for example 2020-01-10 as 10 January 2020"
+msgstr "年-月-日 (YYYY-MM-DD) の順 (例: 2020-01-10 は2020年1月10日)"
+
+msgid "day-month-year (DD-MM-YYYY), for example 10-01-2020 as 10 January 2020"
+msgstr "日-月-年 (DD-MM-YYYY) の順 (例: 10-01-2020 は2020年1月10日)"
+
+msgid "month-day-year (MM-DD-YYYY), for example 01-10-2020 as 10 January 2020"
+msgstr "月-日-年 (MM-DD-YYYY) の順 (例: 01-10-2020 は2020年1月10日)"
+
+msgid "Time was interpreted in %s."
+msgstr "「時間」は %s として解釈しました。"
+
+msgid "Dates in Time were interpreted using these date orders: %s."
+msgstr "「時間」の日付は次の順序で解釈しました: %s。"
+
+msgid "Date interpretation"
+msgstr "日付の解釈"
+
+msgid "Repeated time values"
+msgstr "繰り返しのある時間の値"
+
+msgid ""
+"Time contains repeated values. Spreadsheet row order is retained within tied "
+"values. Tied observations are analysed as successive steps in that order."
+msgstr ""
+"「時間」に繰り返しの値が含まれています。同じ値の中ではスプレッドシートの行順"
+"を保ちます。同順位の観測はその順に連続するステップとして分析します。"
+
+msgid "Time ordering"
+msgstr "時間の並べ替え"
+
+msgid "Observations were sorted by Time for this analysis."
+msgstr "この分析では観測を「時間」の順に並べ替えました。"
+
+msgid "The selected filter contains no observations. Adjust the filter limits."
+msgstr ""
+"選んだフィルタに観測が含まれていません。フィルタの範囲を調整してください。"
+
+msgid ""
+"Filtering by Time requires a usable numeric or date variable assigned to "
+"Time. Select an appropriate Time variable, choose Row number to filter "
+"spreadsheet rows, or disable filtering."
+msgstr ""
+"「時間」でフィルタするには、使える数値変数か日付変数を「時間」に割り当てる必"
+"要があります。適切な「時間」の変数を選ぶか、スプレッドシートの行でフィルタす"
+"るには行番号を選ぶか、フィルタを無効にしてください。"
+
+msgid ""
+"The selected Time variable contains dates. Choose Date to filter it, or "
+"assign a numeric variable to Time."
+msgstr ""
+"選んだ「時間」の変数には日付が含まれています。フィルタには日付を選ぶか、「時"
+"間」に数値変数を割り当ててください。"
+
+msgid ""
+"Assign a date variable to Time, or choose Time index to filter the selected "
+"numeric variable."
+msgstr ""
+"「時間」に日付変数を割り当てるか、選んだ数値変数でフィルタするには時間イン"
+"デックスを選んでください。"
+
+msgid ""
+"Enter Start in year-month-day order (YYYY-MM-DD), for example 2020-10-01 for "
+"1 October 2020. For a specific time, use YYYY-MM-DD HH:MM:SS."
+msgstr ""
+"開始は年-月-日の順 (YYYY-MM-DD、例えば2020年10月1日は 2020-10-01) で入力して"
+"ください。時刻まで指定するには YYYY-MM-DD HH:MM:SS を使います。"
+
+msgid ""
+"Enter End in year-month-day order (YYYY-MM-DD), for example 2020-10-01 for 1 "
+"October 2020. For a specific time, use YYYY-MM-DD HH:MM:SS."
+msgstr ""
+"終了は年-月-日の順 (YYYY-MM-DD、例えば2020年10月1日は 2020-10-01) で入力して"
+"ください。時刻まで指定するには YYYY-MM-DD HH:MM:SS を使います。"
+
+msgid "Filter limits must be valid, finite values."
+msgstr "フィルタの範囲は有効な有限の値でなければなりません。"
+
+msgid ""
+"No observations have Time values between %1$s and %2$s. The selected Time "
+"variable ranges from %3$s to %4$s. Adjust the limits, or choose Row number "
+"to filter spreadsheet rows."
+msgstr ""
+"「時間」の値が %1$s と %2$s の間にある観測がありません。選んだ「時間」の変数"
+"の範囲は %3$s から %4$s です。範囲を調整するか、スプレッドシートの行でフィル"
+"タするには行番号を選んでください。"
+
+msgid ""
+"No observations have dates within the selected range. The selected Time "
+"variable ranges from %1$s to %2$s (UTC). Adjust the date limits, or choose "
+"Row number to filter spreadsheet rows."
+msgstr ""
+"選んだ範囲内の日付をもつ観測がありません。選んだ「時間」の変数の範囲は %1$s "
+"から %2$s (UTC) です。日付の範囲を調整するか、スプレッドシートの行でフィルタ"
+"するには行番号を選んでください。"
+
+msgid "Warning: Filtering"
+msgstr "警告: フィルタ"
+
+msgid ""
+"Warning: The selected spreadsheet rows skip observations within Time order. "
+"The selected observations are analysed as successive steps. Use a Time or "
+"date filter to select a continuous block in Time order."
+msgstr ""
+"警告: 選んだスプレッドシートの行は、「時間」の順で見ると途中の観測を飛ばして"
+"います。選んだ観測は連続するステップとして分析します。「時間」の順で連続した"
+"区間を選ぶには、時間または日付のフィルタを使ってください。"
+
+msgid ""
+"The series contains infinite values. Resolve these values before calculating "
+"this output."
+msgstr ""
+"系列に無限大の値が含まれています。この出力を計算する前に、これらの値を解消し"
+"てください。"
+
+msgid "The selected series contains no observed values."
+msgstr "選んだ系列には観測値がありません。"
+
+msgid ""
+"The selected observations contain fewer than two values. Select a range with "
+"more observed values."
+msgstr ""
+"選んだ観測に含まれる値が2つ未満です。観測値がより多く含まれる範囲を選んでくだ"
+"さい。"
+
+msgid ""
+"The selected observations contain no variation. This calculation requires "
+"varying observations."
+msgstr "選んだ観測には変動がありません。この計算には変動のある観測が必要です。"
+
+msgid ""
+"Missing observations were omitted for this calculation (%1$s of %2$s "
+"observations retained), so the remaining observations are treated as "
+"consecutive time steps and any internal gaps are ignored."
+msgstr ""
+"この計算では欠測の観測を省きました(%2$s 個の観測のうち %1$s 個を使用)。そのた"
+"め、残りの観測を連続する時間ステップとして扱い、途中の欠落は無視しています。"
+
+msgid ""
+"This calculation uses %1$s of %2$s observation steps: steps %3$s to %4$s in "
+"analysis order. The data and saved values are unchanged."
+msgstr ""
+"この計算では %2$s 個の観測ステップのうち %1$s 個を使っています。分析の順で"
+"ステップ %3$s から %4$s までです。データと保存した値は変わりません。"
+
+msgid "%2$s has more than %1$s distinct values and is omitted."
+msgid_plural ""
+"The following variables have more than %1$s distinct values and are omitted: "
+"%2$s."
+msgstr[0] ""
+"以下の変数には%1$s 点の重複値が含まれるので、省略されています : %2$s。"
+
+msgid "The decimal point is %s digit to the right of the |"
+msgid_plural "The decimal point is %s digits to the right of the |"
+msgstr[0] "|の右にある小数点は %s 桁です"
+
+msgid "The decimal point is %s digit to the left of the |"
+msgid_plural "The decimal point is %s digits to the left of the |"
+msgstr[0] "|の左にある小数点は %s 桁です"
+
+#~ msgid "Theoretical Quantiles"
+#~ msgstr "理論上の分位数"
+
+#~ msgid "Sample Quantiles"
+#~ msgstr "サンプル分位数"
+
+#~ msgid "Density Plots"
+#~ msgstr "密度プロット"
+
+#~ msgid "The mode is computed assuming that variables are discrete."
+#~ msgstr "モードは変数が離散と仮定して算出されます."
+
+#~ msgid "The mode is computed assuming that variables are discreet."
+#~ msgstr "モードは、変数が離散的と仮定して計算されます。"
+
+#~ msgid "Not all values are available for <i>Nominal Text</i> variables"
+#~ msgstr "<i>名義</i>変数に使用できる値はありません"
+
+#~ msgid "Lower Interval Limit"
+#~ msgstr "低間隔限界"
+
+#~ msgid "Upper Interval Limit"
+#~ msgstr "高間隔限界"
+
+#~ msgid "More than one mode exists, only the first is reported"
+#~ msgstr "複数の最頻値が存在するので、最初の最頻値のみ報告します"
+
+#~ msgid "Standardised Residuals"
+#~ msgstr "標準化された残差"

@@ -1,0 +1,1352 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: R 3.6.1\n"
+"Report-Msgid-Bugs-To: github.com/jasp-stats/jasp-issues/issues\n"
+"POT-Creation-Date: 2026-11-28 02:38\n"
+"PO-Revision-Date: 2025-05-03 02:57+0000\n"
+"Last-Translator: Koen Derks <koen-derks@hotmail.com>\n"
+"Language-Team: Dutch <https://hosted.weblate.org/projects/jasp/jaspanova-r/"
+"nl/>\n"
+"Language: nl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n==0 ? 0 : n==1 ? 0 : 1;\n"
+"X-Generator: Weblate 5.12-dev\n"
+
+msgid ""
+"The WLS weights contain negative and/or zero values.<br><br>(only positive "
+"WLS weights allowed)."
+msgstr ""
+"De WLS-gewichten bevatten negatieve en/of nulwaarden.<br><br>(Alleen "
+"positieve WLS-waarden toegestaan)."
+
+msgid ""
+"Singular fit encountered; one or more predictor variables are a linear "
+"combination of other predictor variables"
+msgstr ""
+"Singuliere passing gedetecteerd; een of meer voorspellende variabelen zijn "
+"een lineaire combinatie van andere voorspellende variabelen"
+
+msgid ""
+"Residual sum of squares is 0; this might be due to extremely low variance of "
+"your dependent variable"
+msgstr ""
+"Resterende som van kwadraten is 0, dit kan het gevolg zijn van een extreem "
+"lage variantie van uw afhankelijke variabele"
+
+msgid "An error occurred while computing the ANOVA: %s"
+msgstr "Een fout trad op bij het berekenen van de ANOVA: %s"
+
+#, fuzzy
+msgid ""
+"Your design contains empty cells. Please try a different type of sum of "
+"squares or remove an interaction effect from the model."
+msgstr ""
+"Uw ontwerp bevat lege cellen. Probeer een ander type van de kwadratensom."
+
+msgid ""
+"The Welch correction could not be computed because '%1$s' has zero variance "
+"after grouping on the following level(s) of '%2$s': %3$s"
+msgstr ""
+"De Welch-correctie kon niet worden berekend omdat '%1$s' geen variantie "
+"heeft na groepering op het (de) volgende niveau('s) van '%2$s': %3$s"
+
+msgid ""
+"Due to empty cells in the design, only %1$s of %2$s effects are estimable."
+msgstr ""
+"Door lege cellen in het design zijn slechts %1$s van de %2$s effecten "
+"schatbaar."
+
+msgid ""
+"Some higher-order interaction effects cannot be assessed and are therefore "
+"omitted."
+msgstr ""
+"Sommige hogere-orde interactieeffecten kunnen niet worden beoordeeld en "
+"worden daarom weggelaten."
+
+msgid "ANOVA"
+msgstr "ANOVA"
+
+msgid "ANCOVA"
+msgstr "ANCOVA"
+
+msgid "Homogeneity Correction"
+msgstr "Homogeniteitscorrectie"
+
+msgid "Cases"
+msgstr "Waarnemingen"
+
+msgid "Sum of Squares"
+msgstr "Kwadratensom"
+
+msgid "df"
+msgstr "vg"
+
+msgid "Mean Square"
+msgstr "Gemiddelde kwadratensom"
+
+msgid "F"
+msgstr "F"
+
+msgid "p"
+msgstr "p"
+
+msgid "VS-MPR%s"
+msgstr "VS-MPR%s"
+
+msgid "%s%% CI for η²"
+msgstr "%s%% BI voor η²"
+
+msgid "Lower"
+msgstr "Onder"
+
+msgid "Upper"
+msgstr "Boven"
+
+msgid "%s%% CI for η²ₚ"
+msgstr "%s%% BI voor η²ₚ"
+
+msgid "%s%% CI for ω²"
+msgstr "%s%% BI voor ω²"
+
+msgid "%s%% CI for ω²ₚ"
+msgstr "%s%% BI voor ω²ₚ"
+
+msgid ""
+"The Brown-Forsythe and Welch corrections are only available for one-way ANOVA"
+msgstr ""
+"De Brown-Forsythe en Welch correcties zijn alleen beschikbaar bij een "
+"eenzijdige ANOVA"
+
+msgid "Contrast Tables"
+msgstr "Geplande contrasten"
+
+msgid "%1$s Contrast - %2$s"
+msgstr "%1$s Contrast - %2$s"
+
+msgid ""
+"Insufficient data to estimate full model/contrasts. Likely empty cells in "
+"between-subjects design (i.e., bad data structure)"
+msgstr ""
+"Onvoldoende gegevens om volledig model/contrasten te schatten. "
+"Waarschijnlijk lege cellen in ontwerp tussen proefpersonen (d.w.z. slechte "
+"gegevensstructuur)"
+
+msgid "Please specify an additional contrast."
+msgstr "Specificeer a.u.b. een toegevoegd contrast."
+
+msgid "Wrong number of custom contrast matrix rows."
+msgstr "Onjuist aantal aangepaste contrastmatrixrijen."
+
+msgid "Please specify non-zero contrast weights."
+msgstr "Specificeer contrastgewichten ongelijk aan 0."
+
+msgid "Post Hoc Tests"
+msgstr "Post-Hoc Toetsen"
+
+msgid "Standard (HSD)"
+msgstr "Standaard (HSD)"
+
+msgid "Standard"
+msgstr "Standaard"
+
+msgid "Results are averaged over the levels of: %s"
+msgstr "Resultaten zijn gemiddeld over de levels van: %s"
+
+msgid "Some parameters were not estimable due to missingness."
+msgstr "Sommige parameters konden niet worden geschat omdat er iets ontbreekt."
+
+msgid "Mean Difference and Cohen's d estimates"
+msgstr "Schattingen van gemiddeld verschil en Cohen's d"
+
+#, fuzzy
+msgid "Mean Difference estimates"
+msgstr "Gemiddeld Verschil"
+
+#, fuzzy
+msgid ""
+"Bootstrapping based on %1$s replicates. %2$s are based on the median of the "
+"bootstrap distribution."
+msgstr ""
+"Marginale Gemiddelden schatting is gebaseerd op de mediaan van de "
+"bootstrapverdeling."
+
+msgid "Bias corrected accelerated."
+msgstr "Onzuiverheid gecorrigeerd versneld."
+
+msgid "Bootstrapping Post Hoc Test"
+msgstr "Bootstrapping Post Hoc-Toets"
+
+msgid ""
+"Some confidence intervals could not be computed.\n"
+"Possibly too few bootstrap replicates."
+msgstr ""
+"Sommige betrouwbaarheidsintervallen konden niet worden berekend. \n"
+"Er zijn mogelijk te weinig bootstrap replicaties."
+
+msgid "Games-Howell"
+msgstr "Games-Howell"
+
+msgid "Games-Howell Post Hoc Comparisons - %s"
+msgstr "Games-Howell Post-Hoc Vergelijkingen - %s"
+
+msgid "Comparison"
+msgstr "Vergelijking"
+
+msgid "Mean Difference"
+msgstr "Gemiddeld Verschil"
+
+msgid "%.0f%% CI for Mean Difference"
+msgstr "%.0f%% CI voor Gemiddelde Verschil"
+
+msgid "p<sub>tukey</sub>"
+msgstr "p<sub>tukey</sub>"
+
+msgid "Results based on uncorrected means."
+msgstr "Resultaten gebaseerd op ongecorrigeerde gemiddelden."
+
+msgid "Dunnett"
+msgstr "Dunnett"
+
+msgid "Dunnett Post Hoc Comparisons - %s"
+msgstr "Dunnett Post-Hoc Vergelijkingen - %s"
+
+msgid "%s%% CI for Mean Difference"
+msgstr "%s%% BI voor Gemiddeld Verschil"
+
+#, fuzzy
+msgid "p<sub>Dunnett</sub>"
+msgstr "p<sub>dunnett</sub>"
+
+msgid ""
+"Confidence interval is too narrow, please select a different confidence "
+"level."
+msgstr ""
+"Betrouwbaarheidsinterval is te smal, kies een ander betrouwbaarheidslevel."
+
+msgid "Assumption Checks"
+msgstr "Verificatie van aannames"
+
+msgid "Test for Equality of Variances (Levene's)"
+msgstr "Toets voor Gelijkheid van Varianties (Levene's)"
+
+msgid "df1"
+msgstr "df1"
+
+msgid "df2"
+msgstr "df2"
+
+msgid ""
+"F-value equal to zero indicating perfect fit.<br><br>(Levene's tests on an "
+"essentially perfect fit are unreliable)"
+msgstr ""
+"F-waarde gelijk aan nul geeft een perfecte passing aan.<br><br>(Levene's "
+"toets bij een vrijwel perfecte passing is onbetrouwbaar)"
+
+msgid "Marginal Means"
+msgstr "Marginale Gemiddeldes"
+
+msgid "Bootstrapping Marginal Means"
+msgstr "Bootstrapping Marginale Gemiddelden"
+
+msgid ""
+"Some confidence intervals could not be computed. Possibly too few bootstrap "
+"replicates."
+msgstr ""
+"Sommige betrouwbaarheidsintervallen konden niet worden berekend. Er zijn "
+"mogelijk te weinig bootstrap replicaties."
+
+msgid "Bootstrapping based on %s replicates."
+msgstr "Bootstrapping gebaseerd op %s herhalingen."
+
+msgid "Simple Main Effects"
+msgstr "Hoofdeffecten"
+
+msgid "Simple Main Effects - %s"
+msgstr "Hoofdeffecten - %s"
+
+msgid "Level of %s"
+msgstr "Niveau van %s"
+
+msgid "Not enough observations in cells %s."
+msgstr "Niet genoeg observaties in cellen %s."
+
+msgid "Kruskal-Wallis Test"
+msgstr "Kruskal-Wallis Toets"
+
+msgid "Factor"
+msgstr "Factor"
+
+msgid "Statistic"
+msgstr "Statistiek"
+
+msgid "Rank %s"
+msgstr "Rang %s"
+
+msgid "%1$i%% CI for Rank %2$s"
+msgstr "%1$i%% BI voor Rang %2$s"
+
+#, fuzzy
+msgid ""
+"Tests are conducted separately for each factor, without accounting for the "
+"other factors or covariates."
+msgstr ""
+"Tests worden voor elke variabele afzonderlijk uitgevoerd, zonder rekening te "
+"houden met multivariate effecten."
+
+msgid "Dunn"
+msgstr "Dunn"
+
+msgid "Dunn's Post Hoc Comparisons - %s"
+msgstr "Dunn's Post-Hoc vergelijkingen - %s"
+
+msgid "W<sub>i</sub>"
+msgstr "W<sub>i</sub>"
+
+msgid "W<sub>j</sub>"
+msgstr "W<sub>j</sub>"
+
+msgid "r<sub>rb</sub>"
+msgstr "r<sub>rb</sub>"
+
+#, fuzzy
+msgid "p<sub>Bonf</sub>"
+msgstr "p<sub>bonf</sub>"
+
+#, fuzzy
+msgid "p<sub>Holm</sub>"
+msgstr "p<sub>holm</sub>"
+
+msgid "Rank-biserial correlation based on individual Mann-Whitney tests."
+msgstr ""
+"Rang-biseriële correlatie gebaseerd op individuele Mann-Whitney toetsen."
+
+msgid ""
+"Error while loading data. Please verify your repeated measures observations."
+msgstr ""
+"Fout tijdens laden van gegevens. Controleer uw herhaalde metingen "
+"waarnemingen."
+
+msgid ""
+"Data set too big for univariate follow-up test. Try unselecting \"Pool error "
+"term for follow-up tests\" in the Model tab."
+msgstr ""
+"Dataset te groot voor univariate vervolgtoets. Probeer \"Foutterm "
+"samenvoegen voor vervolgtests\" uit te vinken in het Model tabblad."
+
+msgid ""
+"Some parameters are not estimable, most likely due to empty cells of the "
+"design."
+msgstr ""
+"Sommige parameters kunnen niet worden geschat, waarschijnlijk door lege "
+"cellen in het ontwerp."
+
+msgid "Greenhouse-Geisser"
+msgstr "Greenhouse-Geisser"
+
+msgid "Huynh-Feldt"
+msgstr "Huynh-Feldt"
+
+msgid "None"
+msgstr "Geen"
+
+msgid "Between Subjects Effects"
+msgstr "Tussen-proefpersoon Effecten"
+
+msgid "%s<sub>G</sub>"
+msgstr "%s<sub>G</sub>"
+
+msgid "Within Subjects Effects"
+msgstr "Binnen-proefpersoon Effecten"
+
+msgid "Sphericity Correction"
+msgstr "Sfericiteitscorrectie"
+
+msgid "Sphericity corrections not available for factors with 2 levels."
+msgstr ""
+"Sfericiteitscorrecties zijn niet beschikbaar voor factoren met 2 niveaus."
+
+msgid ""
+"Mauchly's test of sphericity indicates that the assumption of sphericity is "
+"violated (p < .05)."
+msgstr ""
+"Mauchly's toets geeft aan dat de aanname van sfericiteit is geschonden (p < "
+".05)."
+
+msgid ""
+"Cannot perform homogeneity tests because there are no between subjects "
+"factors specified."
+msgstr ""
+"Kan geen toets voor homogeniteit uitvoeren omdat er geen tussen-proefpersoon "
+"factoren zijn gespecificeerd."
+
+msgid "Test of Sphericity"
+msgstr "Toets voor Sfericiteit"
+
+msgid "Mauchly's W"
+msgstr "Mauchly's W"
+
+msgid "Approx. %s"
+msgstr "Geschatte %s"
+
+msgid "p-value"
+msgstr "p-waarde"
+
+msgid "Greenhouse-Geisser %s"
+msgstr "Greenhouse-Geisser %s"
+
+msgid "Huynh-Feldt %s"
+msgstr "Huynh-Feldt %s"
+
+msgid "Lower Bound %s"
+msgstr "Bovengrens %s"
+
+msgid ""
+"Cannot perform sphericity tests because there are only two levels of the RM "
+"factor, or because the SSP matrix is singular."
+msgstr ""
+"Kan geen sfericiteitstoetsen uitvoeren omdat de BP-factor slechts twee "
+"niveaus bevat of omdat de SSP-matrix singulier is."
+
+msgid ""
+"%s corrected p-values are not appropriate for repeated measures post-hoc "
+"tests (Maxwell, 1980; Field, 2012)."
+msgstr ""
+"%s gecorrigeerde p-waarden zijn niet geschikt voor herhaalde metingen post-"
+"hoc toetsen (Maxwell, 1980; Field, 2012)."
+
+msgid "Bootstrapping based on %s successful replicates."
+msgstr "Bootstrapping gebaseerd op %s succesvolle replicaties."
+
+msgid "Nonparametrics"
+msgstr "Niet parametrisch"
+
+msgid "Friedman Test"
+msgstr "Friedman Toets"
+
+msgid "Χ²<sub>F</sub>"
+msgstr "Χ²<sub>F</sub>"
+
+msgid "Kendall's W"
+msgstr "Kendalls W"
+
+#, fuzzy
+msgid "Please specify appropriate terms for the Friedman test."
+msgstr "Specificeer juiste termen voor de Friedman/Durbin toets."
+
+msgid ""
+"Not an unreplicated complete block design. The Friedman test is only "
+"available as an alternative to one-way RM ANOVA."
+msgstr ""
+"Geen niet-herhaald volledig blokkendesign. De Friedman-toets is alleen "
+"beschikbaar als alternatief voor eenweg-herhaalde-metingen-ANOVA."
+
+#, fuzzy
+msgid ""
+"Tests are conducted over all subjects, without accounting for between "
+"subjects factors or covariates."
+msgstr ""
+"Tests worden voor elke variabele afzonderlijk uitgevoerd, zonder rekening te "
+"houden met multivariate effecten."
+
+msgid "Conover Test"
+msgstr "Conover Toets"
+
+msgid "Conover's Post Hoc Comparisons - %s"
+msgstr "Conover's Post-Hoc Vergelijkingen - %s"
+
+msgid "T-Stat"
+msgstr "T-Stat"
+
+msgid "Grouped by %s."
+msgstr "Gegroepeerd met %s."
+
+msgid "Rank-biserial correlation based on individual signed-rank tests."
+msgstr ""
+"Rang-biseriële correlatie gebaseerd op individuele signed-rank toetsen."
+
+msgid "Moderator factors must also appear in the model terms!"
+msgstr "Modererende factoren moeten ook voorkomen in de modeltermen!"
+
+msgid "Infinity found in repeated measures cells."
+msgstr "Oneindig gevonden in de binnenproefpersoon cellen."
+
+msgid "Number of observations is < %s in repeated measures cells"
+msgstr "Het aantal observaties is < %s in de binnenproefpersoon cellen"
+
+msgid "The variance in the repeated measures cells is 0."
+msgstr "De variantie van de binnenproefpersoon cellen is 0."
+
+msgid "Duplicate variables encountered in repeated measures cells, %s"
+msgstr "Duplicate variabelen gevonden in de binnenproefpersoon cellen, %s"
+
+msgid "Duplicate variables encountered in %s"
+msgstr "Duplicate variabelen gevonden in %s"
+
+msgid "Duplicate participant column added to model terms, %s"
+msgstr "Dubbele deelnemerskolom toegevoegd aan modeltermen, %s"
+
+msgid ""
+"The interaction effect of %1$s has no observations for the combination(s): "
+"%2$s. Please adjust the model and remove any interactions with missing cells"
+msgstr ""
+"Het interactie effect van %1$s heeft geen observaties voor de combinatie(s): "
+"%2$s. Pas het model aan en verwijder de interactie effecten die geen "
+"observaties bevatten"
+
+msgid ""
+"The interaction effect of %1$s has no observations for the combination(s): "
+"%2$s. Only the first 10 missing combinations are shown. Please adjust the "
+"model and remove any interactions with missing cells"
+msgstr ""
+"Het interactie effect van %1$s heeft geen observaties voor de combinatie(s): "
+"%2$s. Enkel de eerste 10 ontbrekende combinaties worden getoond. Pas het "
+"model aan en verwijder interactie effecten die geen observaties bevatten"
+
+msgid "Bayes factor is undefined -- all effects are specified as nuisance."
+msgstr ""
+"Bayes factor is niet gedefinieerd -- alle effecten zijn gespecificeerd als "
+"ruis."
+
+msgid "Null model"
+msgstr "Nulmodel"
+
+msgid "Null model (incl. %s)"
+msgstr "Nulmodel (incl. %s)"
+
+msgid "Computing Bayes factors"
+msgstr "Bayes factoren berekenen"
+
+msgid ""
+"The Laplace approximation is faster but also less accurate than the "
+"automatic method. This is fine when exploring the data and obtaining a rough "
+"estimate. However, we recommend using the automatic integration method to "
+"obtain the final results."
+msgstr ""
+"De Laplace-benadering is sneller, maar ook minder nauwkeurig dan de "
+"automatische methode. Dit is prima voor het verkennen van de gegevens en het "
+"verkrijgen van een ruwe schatting. Wij raden echter aan om de automatische "
+"integratiemethode te gebruiken om de uiteindelijke resultaten te verkrijgen."
+
+msgid "The Laplace approximation does not always provide an error estimate."
+msgstr "De Laplace-benadering geeft niet altijd een foutschatting."
+
+msgid ""
+"Bayes factor could not be computed for model: %1$s.\n"
+"The error message was: %2$s."
+msgstr ""
+"Bayes factor kon niet worden berekend voor model: %1$s.\n"
+"Foutbericht: %2$s."
+
+msgid ""
+"All models include %s, and random slopes for all repeated measures factors."
+msgstr ""
+"Alle modellen omvatten %s, en willekeurige hellingen voor alle factoren met "
+"herhaalde metingen."
+
+msgid "Random slopes for repeated measures factors are excluded."
+msgstr ""
+"Willekeurige hellingen voor factoren met herhaalde metingen zijn uitgesloten."
+
+msgid "All models include %s."
+msgstr "Alle modellen bevatten %s."
+
+msgid "Analysis of Effects - %s"
+msgstr "Analyse van Effecten - %s"
+
+msgid "Analysis of Effects"
+msgstr "Analyse van Effecten"
+
+msgid "Log(BF<sub>incl</sub>)"
+msgstr "Log(BF<sub>incl</sub>)"
+
+msgid "BF<sub>excl</sub>"
+msgstr "BF<sub>excl</sub>"
+
+msgid "BF<sub>incl</sub>"
+msgstr "BF<sub>incl</sub>"
+
+msgid "Effects"
+msgstr "Effecten"
+
+msgid "P(incl)"
+msgstr "P(incl)"
+
+msgid "P(excl)"
+msgstr "P(excl)"
+
+msgid "P(incl|data)"
+msgstr "P(incl|data)"
+
+msgid "P(excl|data)"
+msgstr "P(excl|data)"
+
+msgid ""
+"Compares models that contain the effect to equivalent models stripped of the "
+"effect. Higher-order interactions are excluded. Analysis suggested by "
+"Sebastiaan Math%st."
+msgstr ""
+"Vergelijkt modellen die het effect bevatten met vergelijkbare modellen "
+"waarbij het effect is weggenomen. Hogere-orde interacties zijn niet "
+"meegenomen. Analyse voorgesteld door Sebastiaan Math%st."
+
+msgid ""
+"Some Bayes factors could not be calculated. Inclusion probabilities and "
+"Bayes factors are calculated while excluding these models. The results may "
+"be uninterpretable!"
+msgstr ""
+"Sommige Bayes factoren konden niet worden berekend. Inclusiekansen en Bayes "
+"factoren worden berekend zonder deze modellen. Hierdoor kunnen de resultaten "
+"misschien niet goed worden geïnterpreteerd!"
+
+msgid "Model Comparison"
+msgstr "Model Vergelijking"
+
+msgid "BF<sub>M</sub>"
+msgstr "BF<sub>M</sub>"
+
+msgid "BF<sub>10</sub>"
+msgstr "BF<sub>10</sub>"
+
+msgid "BF<sub>01</sub>"
+msgstr "BF<sub>01</sub>"
+
+msgid "Log(BF<sub>M</sub>)"
+msgstr "Log(BF<sub>M</sub>)"
+
+msgid "Log(BF<sub>10</sub>)"
+msgstr "Log(BF<sub>10</sub>)"
+
+msgid "Models"
+msgstr "Modellen"
+
+msgid "P(M)"
+msgstr "P(M)"
+
+msgid "P(M|data)"
+msgstr "P(M|data)"
+
+msgid "error %%"
+msgstr "fout %%"
+
+msgid ""
+"<b><em>Warning.</em></b> Some Bayes factors could not be calculated. Multi "
+"model inference is carried out while excluding these models. The results may "
+"be uninterpretable!"
+msgstr ""
+"<b><em>Waarschuwing.</em></b> Sommige Bayes factoren konden niet worden "
+"berekend. Multimodel inferentie wordt zonder deze modellen toegepast. "
+"Hierdoor kunnen de resultaten misschien niet goed worden geïnterpreteerd!"
+
+msgid "Model Averaged Posterior Summary"
+msgstr "Model Gemiddelde Posterior Samenvatting"
+
+msgid "%s%% Credible Interval"
+msgstr "%s%% Geloofwaardigheidsinterval"
+
+msgid "Variable"
+msgstr "Variabele"
+
+msgid "Level"
+msgstr "Niveau"
+
+msgid "Mean"
+msgstr "Gemiddelde"
+
+msgid "SD"
+msgstr "SD"
+
+msgid "Intercept"
+msgstr "Intercept"
+
+msgid "Model Averaged R%s"
+msgstr "Model Gemiddelde R%s"
+
+msgid "<b><em>Warning: sampling issues encountered!</em></b>"
+msgstr "<b><em>Waarschuwing: problemen met steekproef opgetreden!</em></b>"
+
+msgid "Affected model"
+msgstr "Betroffen model"
+
+msgid "%% useful samples"
+msgstr "%% bruikbare steekproeven"
+
+msgid "Useful samples"
+msgstr "Bruikbare steekproeven"
+
+msgid "Total samples drawn"
+msgstr "Totaal getrokken steekproeven"
+
+msgid ""
+"For some affected models, more than 75%% of the posterior samples failed, or "
+"fewer than 1000 samples remained for subsequent results. All model-averaged "
+"output may be biased and uninterpretable. Check the model specification and "
+"data for any odd patterns."
+msgstr ""
+"Voor sommige betroffen modellen mislukten meer dan 75%% van de posterior-"
+"steekproeven, of bleven er minder dan 1000 steekproeven over voor latere "
+"resultaten. Alle modelgemiddelde uitvoer kan vertekend en oninterpreteerbaar "
+"zijn. Controleer de modelspecificatie en de data op vreemde patronen."
+
+msgid "<b><em>Warning.</em></b>"
+msgstr "<b><em>Waarschuwing.</em></b>"
+
+msgid "Model Averaged Posterior Distributions"
+msgstr "Model Gemiddelde Posterior Verdeling"
+
+msgid "Posterior distribution"
+msgstr "Posterior verdeling"
+
+msgid ""
+"Could not plot posterior distribution. Check if an error occurred for models "
+"including this parameter."
+msgstr ""
+"Kon de posterior verdeling niet plotten. Controleer of er een fout zat in "
+"modellen die deze parameter bevatten."
+
+msgid "Density"
+msgstr "Dichtheid"
+
+msgid "Model Averaged Q-Q Plot"
+msgstr "Model Gemiddeld Q-Q Plot"
+
+msgid "Model Averaged Posterior R%s"
+msgstr "Model Gemiddelde Posterior R%s"
+
+msgid ""
+"The posterior odds have been corrected for multiple testing by fixing to 0.5 "
+"the prior probability that the null hypothesis holds across all comparisons "
+"(Westfall, Johnson, & Utts, 1997). Individual comparisons are based on the "
+"default t-test with a Cauchy (0, r = 1/sqrt(2)) prior. The \"U\" in the "
+"Bayes factor denotes that it is uncorrected."
+msgstr ""
+"De posterior kansen zijn gecorrigeerd voor meerdere toetsen door de prior "
+"kans dat de nulhypothese waar is, vast te zetten op 0.5 over alle "
+"vergelijkingen (Westfall, Johnson, & Utts, 1997). Individuele vergelijkingen "
+"zijn gebaseerd op de standaard t-toets met een Cauchy (0, r = 1/sqrt(2)) "
+"prior. De \"U\" in de Bayes factor geeft aan dat deze niet is gecorrigeerd."
+
+#, fuzzy
+msgid "Post Hoc Comparisons - %s"
+msgstr "Post-Hoc Vergelijkingen -"
+
+msgid "Prior Odds"
+msgstr "Prior Kans"
+
+msgid "Posterior Odds"
+msgstr "Posterior Kans"
+
+msgid ""
+"The repeated measures cell %s has labels that are not numbers. Set its type "
+"to Scale in the data, so that its values are used."
+msgstr ""
+
+msgid "Descriptives"
+msgstr "Beschrijvende statistiek"
+
+msgid "Descriptives - %s"
+msgstr "Beschrijvingen - %s"
+
+msgid "N"
+msgstr "N"
+
+msgid "SE"
+msgstr "Std. Fout"
+
+msgid "Coefficient of variation"
+msgstr "Coefficiënt van Variatie"
+
+msgid ""
+"Some combinations of factors are not observed and hence omitted (%1$g out of "
+"%2$g combinations are unobserved)."
+msgstr ""
+"Sommige combinaties van factoren zijn niet geobserveerd en dus vermeden (%g "
+"van de %g combinaties zijn niet geobserveerd)."
+
+msgid "Descriptives plots"
+msgstr "Beschrijvende diagrammen"
+
+msgid "Descriptives Plot"
+msgstr "Beschrijvende Diagram"
+
+msgid "Bar plots"
+msgstr "Staafdiagrammen"
+
+msgid "Bar Plot"
+msgstr "Staafdiagram"
+
+msgid "Raincloud plots"
+msgstr "Raincloud Plots"
+
+msgid "Dependent"
+msgstr "Afhankelijk"
+
+msgid "Sampling posteriors"
+msgstr "Steekproef posteriors"
+
+msgid ""
+"All predictions had zero variance. Check the predictors/DV for anomalies or "
+"increase the number of posterior samples."
+msgstr ""
+"Alle voorspellingen hadden een variantie van nul. Bekijk de voorspeller/"
+"afhankelijke variabele voor afwijkingen of verhoog het aantal posterior "
+"steekproeven."
+
+msgid "Showing the best %1$d out of %2$d models."
+msgstr "De beste %1$d van de %2$d modellen worden weergegeven."
+
+msgid "The following error occured in BayesFactor::enumerateGeneralModels: %s"
+msgstr ""
+"De volgende fout deed zich voor in BayesFactor::enumerateGeneralModels: %s"
+
+msgid "Single Model Inference"
+msgstr "Enkel Model Inferentie"
+
+msgid ""
+"Error in single model inference:\n"
+"%s"
+msgstr ""
+"Fout in enkel model inferentie: \n"
+"%s"
+
+msgid "Single Model Posterior Summary"
+msgstr "Enkel Model Posterior Samenvatting"
+
+msgid "Single Model Posterior Distributions"
+msgstr "Enkel Model Posterior Verdelingen"
+
+msgid "Q-Q Plot"
+msgstr "Q-Q plot"
+
+msgid "Posterior R%s"
+msgstr "Posterior R%s"
+
+msgid "Single Model R%s"
+msgstr "Enkel Model R%s"
+
+msgid "Estimate"
+msgstr "Schatting"
+
+msgid "t"
+msgstr "t"
+
+msgid "Cohen's d"
+msgstr "Cohen's d"
+
+msgid "%s%% CI for Cohen's d"
+msgstr "%s%% BI voor Cohen's d"
+
+msgid ""
+"Cohen's d is based on contrast weights rescaled so that the absolute weights "
+"sum to 2; it is therefore not affected by the scale of the specified weights."
+msgstr ""
+
+msgid "%1$s Contrast Coefficients - %2$s"
+msgstr "%1$s Contrast Coëfficiënten - %2$s"
+
+msgid "Post Hoc Comparisons -"
+msgstr "Post-Hoc Vergelijkingen -"
+
+msgid "Bootstrapped Post Hoc Comparisons -"
+msgstr "Gebootstrapte Post-Hoc Vergelijkingen -"
+
+msgid "%1$s%% bca%2$s CI"
+msgstr "%1$s%% bca%2$s BI"
+
+msgid "bias"
+msgstr "onzuiverheid"
+
+#, fuzzy
+msgid "p<sub>Tukey</sub>"
+msgstr "p<sub>tukey</sub>"
+
+#, fuzzy
+msgid "p<sub>Scheffe</sub>"
+msgstr "p<sub>scheffe</sub>"
+
+#, fuzzy
+msgid "p<sub>Sidak</sub>"
+msgstr "p<sub>sidak</sub>"
+
+#, fuzzy
+msgid "p<sub>BH</sub>"
+msgstr "p<sub>F</sub>"
+
+msgid "P-value adjusted for comparing a family of %s estimates."
+msgstr "P-waarde aangepast om een familie van %s schattingen te vergelijken."
+
+msgid ""
+"P-value and confidence intervals adjusted for comparing a family of %1$s "
+"estimates (confidence intervals corrected using the %2$s method)."
+msgstr ""
+"P-waarde en betrouwbaarheidsintervallen aangepast om een familie van %1$s "
+"schattingen te vergelijken (betrouwbaarheidsintervallen gecorrigeerd met de "
+"%2$s methode)."
+
+#, fuzzy
+msgid ""
+"P-value and confidence intervals adjusted for comparing a family of %1$s "
+"estimates (ci for mean difference corrected using the %2$s method; ci for "
+"effect size corrected using the Bonferroni method)."
+msgstr ""
+"P-waarde en betrouwbaarheidsintervallen aangepast om een familie van %1$s "
+"schattingen te vergelijken (betrouwbaarheidsintervallen voor gemiddelde "
+"verschil gecorrigeerd met de %2$s methode; betrouwbaarheidsintervallen voor "
+"de effectgrootte gecorrigeerd met de bonferroni methode)."
+
+msgid "The p-value correction is not affected by the bootstrap."
+msgstr "De p-waardecorrectie wordt niet beïnvloed door de bootstrap."
+
+msgid "Marginal Means -"
+msgstr "Marginale Gemiddeldes -"
+
+msgid "Bootstrapped Marginal Means -"
+msgstr "Gebootstrapte Marginale Gemiddeldes -"
+
+msgid "Marginal Mean"
+msgstr "Marginaal Gemiddelde"
+
+msgid "95%% bca%s CI"
+msgstr "95%% bca%s BI"
+
+msgid ""
+"Marginal Means estimate is based on the median of the bootstrap distribution."
+msgstr ""
+"Marginale Gemiddelden schatting is gebaseerd op de mediaan van de "
+"bootstrapverdeling."
+
+msgid "95%% CI for Mean Difference"
+msgstr "95%% BI voor Gemiddeld Verschil"
+
+msgid "Bonferroni CI adjustment"
+msgstr "Bonferroni BI aanpassing"
+
+msgid "Sidak CI adjustment"
+msgstr "Sidak BI aanpassing"
+
+msgid "Type I Sum of Squares"
+msgstr "Type I Kwadratensom"
+
+msgid "Type II Sum of Squares"
+msgstr "Type II Kwadratensom"
+
+msgid "Type III Sum of Squares"
+msgstr "Type III Kwadratensom"
+
+msgid "Order Restricted Hypotheses"
+msgstr "Orderbeperkte Hypothesen"
+
+msgid ""
+"Syntax error found in model %1$s.\n"
+"\n"
+"Some restrictions are duplicate!"
+msgstr ""
+"Syntaxfout gevonden in model %1$s.\n"
+"\n"
+"Sommige beperkingen zijn dubbel!"
+
+msgid ""
+"There are errors in the restriction syntax for %s. The syntax could not be "
+"decoded!"
+msgstr ""
+"Er zijn fouten in de beperkings syntax voor %s. De syntax kon niet "
+"gedecodeerd worden!"
+
+msgid "Bootstrapping unrestricted model"
+msgstr "Bootstrapping voor Beperkte Marginale Gemiddelden"
+
+msgid "Error in %1$s - Could not encode the model syntax! Error message: %2$s"
+msgstr "Fout in %1$s - Kon de modelsyntaxis niet coderen! Foutmelding: %2$s"
+
+msgid "Error in %1$s - Syntax error in the model! Error message: %2$s"
+msgstr "Fout in %1$s - Syntaxfout in het model! Foutmelding: %2$s"
+
+msgid "Error in %1$s - Could not estimate the model! Error message: %2$s"
+msgstr "Fout in %1$s - Kon het model niet schatten! Foutmelding: %2$s"
+
+msgid "Bootstrapping restricted models"
+msgstr "Bootstrapping voor Beperkte Marginale Gemiddelden"
+
+msgid ""
+"Could not fit the unrestricted model. As a result, none of the restricted "
+"models could be estimated. Error message: %s."
+msgstr ""
+"Het onbeperkte model kon niet worden gepast. Als gevolg daarvan kon geen van "
+"de beperkte modellen worden geschat. Foutmelding: %s."
+
+msgid ""
+"Could not obtain bootstrapping for the unrestricted model. As a result, "
+"bootstrapping for the restricted models could not be performed. Error "
+"message: %s."
+msgstr ""
+"Er kon geen bootstrapping worden uitgevoerd voor het onbeperkte model. Als "
+"gevolg daarvan kon bootstrapping voor de beperkte modellen niet worden "
+"uitgevoerd. Foutmelding: %s."
+
+msgid "Could not fit any of the specified restricted models. Reason(s): %s"
+msgstr ""
+"Kan geen van de gespecificeerde beperkte modellen passen. Reden(en): %s"
+
+msgid "Unconstrained"
+msgstr "Onbeperkt"
+
+msgid "Complement"
+msgstr "Complement"
+
+msgid "Syntax information"
+msgstr "Syntax-informatie"
+
+msgid "Available coefficients for restriction syntax"
+msgstr "Beschikbare coëfficiënten voor beperkingssyntaxis"
+
+msgid "Could not compute model comparison! Error message: %s"
+msgstr "Kon geen modelvergelijking berekenen! Foutmelding: %s"
+
+msgid "Model Comparison Table"
+msgstr "Modelvergelijkingstabel"
+
+msgid "Model"
+msgstr "Model"
+
+msgid "Log-likelihood"
+msgstr "Log-waarschijnlijkheid"
+
+msgid "Penalty"
+msgstr "Straf"
+
+msgid "GORIC"
+msgstr "GORIC"
+
+msgid "Weight"
+msgstr "Gewicht"
+
+msgid "GORICA"
+msgstr "GORICA"
+
+msgid "Weights ratio"
+msgstr "Gewichtsverhouding"
+
+msgid ""
+"GORIC = Generalized Order-Restricted Information Criterion (Kuiper, "
+"Hoijtink, & Silvapulle, 2011)."
+msgstr ""
+"GORIC = Generalized Order-Restricted Information Criterion (Kuiper, "
+"Hoijtink, & Silvapulle, 2011)."
+
+msgid ""
+"GORICA = Generalized Order-Restricted Information Criterion Approximation."
+msgstr ""
+"GORICA = Generalized Order-Restricted Information Criterion Approximation."
+
+msgid ""
+"Weights ratios indicate the relative weight for each model against the "
+"\"%1$s\" model. %2$s"
+msgstr ""
+"De ratio's van de gewichten geven het relatieve gewicht voor elk model ten "
+"opzichte van het \"%1$s\" model aan. %2$s"
+
+msgid "Could not compute weights!"
+msgstr "Kon de gewichten niet berekenen!"
+
+msgid "Model '%s' cannot be a reference model as it is empty!"
+msgstr "Model '%s' kan geen referentiemodel zijn, want het is leeg!"
+
+msgid "The following models were excluded: %s."
+msgstr "De volgende modellen werden uitgesloten: %s."
+
+msgid "Relative %s-Weights"
+msgstr "Relatieve %s-gewichten"
+
+msgid ""
+"Only one model in the comparison: Cannot compute relative weights matrix"
+msgstr ""
+"Slechts één model in de vergelijking: Kan relatieve gewichtenmatrix niet "
+"berekenen"
+
+msgid "vs."
+msgstr "vs."
+
+msgid "Coefficients Comparison"
+msgstr "Vergelijking van coëfficiënten"
+
+msgid "Coefficient"
+msgstr "Coëfficiënt"
+
+msgid "Coefficients differ from unconstrained model."
+msgstr "Coëfficiënten verschillen van het model zonder beperkingen."
+
+msgid "Model Summary"
+msgstr "Model Samenvatting"
+
+msgid "Restriction Matrix"
+msgstr "Beperkingsmatrix"
+
+msgid "Left-hand side (lhs)"
+msgstr "Linkerzijde (lhs)"
+
+msgid "Right-hand side (rhs)"
+msgstr "Rechterzijde (rhs)"
+
+msgid "Coefficients"
+msgstr "Coëfficiënten"
+
+msgid "%s%% CI"
+msgstr "%s%% CI"
+
+msgid "Estimates based on %s successful bootstrap replicates."
+msgstr "Schattingen gebaseerd op %s succesvolle bootstrap replicaten."
+
+msgid "Could not compute table of coefficients. Error message: %s"
+msgstr "Kon geen tabel met coëfficiënten berekenen. Foutmelding: %s"
+
+msgid "Informative Hypothesis Tests"
+msgstr "Geïnformeerde Hypothesetoets"
+
+msgid "Hypothesis"
+msgstr "Hypothese"
+
+msgid "Test"
+msgstr "Test"
+
+msgid "Test Statistic"
+msgstr "Toetsstatistiek"
+
+msgid "Type %s"
+msgstr "Type %s"
+
+msgid "Could not compute the informative hypothesis tests. Error message: %s"
+msgstr "Kon de informatieve hypothesetoetsen niet berekenen. Foutmelding: %s"
+
+msgid ""
+"H%1$s: All equality restrictions are active (==), H%2$s: At least one "
+"equality restriction is violated."
+msgstr ""
+"H%1$s: Alle gelijkheidsbeperkingen zijn actief (==), H%2$s: Ten minste één "
+"gelijkheidsbeperking is geschonden."
+
+msgid ""
+"H%1$s: All parameters are restricted to be equal (==), H%2$s: At least one "
+"inequality restriction is strictly true (>)."
+msgstr ""
+"H%1$s: Alle parameters zijn beperkt om gelijk te zijn (==), H%2$s: Ten "
+"minste één ongelijkheidsrestrictie is strikt waar (>)."
+
+msgid ""
+"H%1$s: All restrictions are equalities (==), H%2$s: At least one inequality "
+"restriction is strictly true (>)."
+msgstr ""
+"H%1$s: Alle beperkingen zijn gelijkheden (==), H%2$s: Ten minste één "
+"ongelijkheidsrestrictie is strikt waar (>)."
+
+msgid ""
+"H%1$s: All restrictions hold, H%2$s: At least one restriction is violated."
+msgstr ""
+"H%1$s: Alle beperkingen gelden, H%2$s: Minstens één restrictie is geschonden."
+
+msgid ""
+"H%1$s: At least one restriction is false or active (==), H%2$s: All "
+"restrictions are strictly true (>)."
+msgstr ""
+"H%1$s: Ten minste één restrictie is onwaar of actief (==), H%2$s: Alle "
+"restricties zijn strikt waar (>)."
+
+msgid ""
+"No marginal means terms specified. Please, select model terms in the "
+"'Restricted Marginal Means' section."
+msgstr ""
+"Geen marginale gemiddelden opgegeven. Selecteer a.u.b. modeltermen in de "
+"'Beperkte marginale gemiddelden' sectie."
+
+msgid "Could not compute the marginal means. Error message: %s"
+msgstr "Kon de marginale gemiddelden niet berekenen. Foutmelding: %s"
+
+msgid "Results are averaged over the levels of: %s."
+msgstr "Resultaten zijn gemiddeld over de levels van: %s."
+
+msgid "Covariates (%s) held fixed at their mean values."
+msgstr "Covariaten (%s) zijn op hun gemiddelde waarde gehouden."
+
+msgid "MANOVA"
+msgstr "MANOVA"
+
+msgid ""
+"The design matrix is not invertible. This might be due to collinear "
+"dependent variables."
+msgstr ""
+"De ontwerpmatrix is niet inverteerbaar. Dit kan het gevolg zijn van "
+"collineaire afhankelijke variabelen."
+
+msgid ""
+"Results unavailable due to sample size (must be between 3 and 5000) or "
+"perfect correlations."
+msgstr ""
+"Resultaten niet beschikbaar vanwege steekproefgrootte (moet tussen 3 en 5000 "
+"zijn) of perfecte correlaties."
+
+msgid "Null model (incl. %s and random slopes)"
+msgid_plural "Null model (incl. %s, and random slopes)"
+msgstr[0] "Nulmodel (incl. %s en willekeurige hellingen)"
+msgstr[1] "Nulmodel (incl. %s, en willekeurige hellingen)"
+
+#~ msgid "Factor: <em>%s</em>, contains fewer than two levels."
+#~ msgstr "Factor: <em>%s</em>, bevat minder dan twee niveaus."
+
+#~ msgid "Factors: <em>%s</em>, contain fewer than two levels."
+#~ msgstr "Factoren: <em>%s</em>, bevatten minder dan twee niveaus."
+
+#~ msgid "The repeated measure: <em>%s</em>, contains infinite values."
+#~ msgstr "De herhaalde meting: <em>%s</em>, bevat oneindige waarden."
+
+#~ msgid "The repeated measures: <em>%s</em>, contain infinite values."
+#~ msgstr "De herhaalde metingen: <em>%s</em>, bevatten oneindige waarden."
+
+#~ msgid "The covariate: <em>%s</em>, contains infinite values."
+#~ msgstr "De covariaat: <em>%s</em>, bevat oneindige waarden."
+
+#~ msgid "The covariates: <em>%s</em>, contain infinite values."
+#~ msgstr "De covariaten: <em>%s</em>, bevatten oneindige waarden."
+
+#~ msgid ""
+#~ "Please choose a name for the RM factors that differs from those for the "
+#~ "between subjects factors."
+#~ msgstr ""
+#~ "Kies een naam voor de BP factoren die verschilt van die voor de tussen-"
+#~ "proefpersoon factoren."
+
+#~ msgid "Durbin Test"
+#~ msgstr "Durbin Toets"
+
+#~ msgid "df num"
+#~ msgstr "vg teller"
+
+#~ msgid "df den"
+#~ msgstr "vg noemer"
+
+#~ msgid "p<sub>F</sub>"
+#~ msgstr "p<sub>F</sub>"
+
+#~ msgid "length of samples must be equal to length of weights!"
+#~ msgstr ""
+#~ "lengte van steekproeven moeten gelijk zijn aan de lengte van gewichten!"
+
+#~ msgid ""
+#~ "Mean Difference estimate is based on the median of the bootstrap "
+#~ "distribution."
+#~ msgstr ""
+#~ "Gemiddelde Verschilsschatting is gebaseerd op de mediaan van de "
+#~ "bootstrapverdeling."
+
+#~ msgid "Not an unreplicated complete block design."
+#~ msgstr "Geen ongerepliceerd compleet blokontwerp."
+
+#~ msgid "Rank-Biserial Correlation"
+#~ msgstr "Rang-Biseriële Correlatie"
+
+#~ msgid "Chi-Squared"
+#~ msgstr "Chi-Kwadraat"
+
+#~ msgid "Coefficient of Variation"
+#~ msgstr "Coefficiënt van Variatie"
+
+#~ msgid "Theoretical Quantiles"
+#~ msgstr "Theoretische Kwantielen"
+
+#~ msgid "Standardized Residuals"
+#~ msgstr "Gestandaardiseerde Residuen"
+
+#~ msgid "Unpooled error term only allowed in balanced designs."
+#~ msgstr "Aparte fout term enkel toegestaan bij gebalanceerde designs."
+
+#~ msgid "Computation of Cohen's d based on pooled error."
+#~ msgstr "Berekening van Cohen's d op basis van de gepoolde fout."
+
+#~ msgid ""
+#~ "Unequal variances only available for main effects of within subjects "
+#~ "factors"
+#~ msgstr ""
+#~ "Ongelijke varianties alleen beschikbaar voor hoofdeffecten van binnen-"
+#~ "proefpersoon factoren"
+
+#~ msgid "!all(names(isNuisance) %in% colnames(posterior)) was not true."
+#~ msgstr "!all(names(isNuisance) %in% colnames(posterior)) was niet waar."
+
+#~ msgid ""
+#~ "Syntax error found in model %1$s, line: %2$s.\n"
+#~ "\n"
+#~ "Multiple restrictions on one line.\n"
+#~ "\n"
+#~ "Please use one restriction per line!"
+#~ msgstr ""
+#~ "Syntaxfout gevonden in model %1$s, regel: %2$s.\n"
+#~ "\n"
+#~ "Meerdere beperkingen op één regel.\n"
+#~ "\n"
+#~ "Gelieve één beperking per lijn te gebruiken!"
+
+#~ msgid "Syntax error: %1$s%2$s."
+#~ msgstr "Syntaxisfout: %1$s%2$s."
+
+#~ msgid "LL"
+#~ msgstr "LL"
+
+#~ msgid "Ratio"
+#~ msgstr "Verhouding"
+
+#~ msgid "Model Coefficients Table"
+#~ msgstr "Tabel met modelcoëfficiënten"
+
+#~ msgid "Estimates"
+#~ msgstr "Schattingen"
+
+#~ msgid "Bootstrapping Restricted Marginal Means: %s"
+#~ msgstr "Bootstrapping voor Beperkte Marginale Gemiddelden: %s"
+
+#~ msgid "Restriction Summary"
+#~ msgstr "Samenvatting van beperkingen"
+
+#~ msgid "Reduction Summary"
+#~ msgstr "Vermindering Samenvatting"
+
+#~ msgid "Unrestricted R%s"
+#~ msgstr "Onbeperkte R%s"
+
+#~ msgid "Restricted R%s"
+#~ msgstr "Beperkte R%s"
+
+#~ msgid "Residual df"
+#~ msgstr "Residuele df"
+
+#~ msgid "Classical Test"
+#~ msgstr "Klassieke Test"
+
+#~ msgid "Marginal means"
+#~ msgstr "Marginale Gemiddeldes"
+
+#~ msgid ""
+#~ "Some confidence intervals could not be computed. Possibly too few "
+#~ "successful bootstrap replicates."
+#~ msgstr ""
+#~ "Sommige betrouwbaarheidsintervallen konden niet worden berekend. Er zijn "
+#~ "mogelijk te weinig bootstrap replicaties."
+
+#~ msgid "Bootstrapped SE and CI based on %i samples."
+#~ msgstr "Bootstrapped SE en CI gebaseerd op %i herhalingen."
+
+#~ msgid "Marginal Means Plots"
+#~ msgstr "Marginale Gemiddelden Grafieken"
+
+#~ msgid "Between Subjects"
+#~ msgstr "Tussen-proefpersoon Effecten"
+
+#~ msgid "Within Subjects"
+#~ msgstr "Binnen-proefpersoon Effecten"
+
+#~ msgid "Cohen's d does not correct for multiple comparisons."
+#~ msgstr "Cohen's d corrigeert niet voor meerdere vergelijkingen."
+
+#~ msgid "F̅"
+#~ msgstr "F̅"
+
+#~ msgid "dfSphericity"
+#~ msgstr "dfSfericiteit"

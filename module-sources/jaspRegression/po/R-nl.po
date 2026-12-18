@@ -1,0 +1,1574 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: R 3.6.1\n"
+"Report-Msgid-Bugs-To: github.com/jasp-stats/jasp-issues/issues\n"
+"POT-Creation-Date: 2026-10-10 02:57\n"
+"PO-Revision-Date: 2025-05-03 03:00+0000\n"
+"Last-Translator: Koen Derks <koen-derks@hotmail.com>\n"
+"Language-Team: Dutch <https://hosted.weblate.org/projects/jasp/"
+"jaspregression-r/nl/>\n"
+"Language: nl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n==0 ? 0 : n==1 ? 0 : 1;\n"
+"X-Generator: Weblate 5.12-dev\n"
+
+msgid ""
+"For all tests, the alternative hypothesis specifies that the %s is positive."
+msgstr ""
+"Voor alle toetsen luidt de alternatieve hypothese dat de %s positief is."
+
+msgid ""
+"For all tests, the alternative hypothesis specifies that the %s is negative."
+msgstr ""
+"Voor alle toetsen luidt de alternatieve hypothese dat de %s negatief is."
+
+msgid "Scatterplot"
+msgstr "Spreidingsdiagram"
+
+msgid "Prior and Posterior"
+msgstr "Prior en Posterior"
+
+msgid "Bayes Factor Robustness Check"
+msgstr "Bayes Factor Robuustheidsevaluatie"
+
+msgid "Sequential Analysis"
+msgstr "Sequentiële Analyse"
+
+msgid "Bayesian Pearson Correlations"
+msgstr "Bayesian Pearson correlaties"
+
+msgid "Bayesian Kendall's Tau Correlations"
+msgstr "Bayesian Kendall's Tau correlaties"
+
+msgid "Bayesian Spearman Correlations"
+msgstr "Bayesian Spearman correlaties"
+
+msgid "Bayesian Correlation Table"
+msgstr "Bayesiaanse correlatie tabel"
+
+msgid "Pearson Correlations"
+msgstr "Pearson correlaties"
+
+msgid "Kendall's Tau Correlations"
+msgstr "Kendall's Tau correlaties"
+
+msgid "Spearman Correlations"
+msgstr "Spearman correlaties"
+
+msgid "Correlation Table"
+msgstr "Correlatietabel"
+
+msgid "Pearson's r"
+msgstr "Pearson's r"
+
+msgid "Spearman's rho"
+msgstr "Spearman's rho"
+
+msgid "Kendall's tau B"
+msgstr "Kendall's tau B"
+
+msgid "Pearson"
+msgstr "Pearson"
+
+msgid "Spearman"
+msgstr "Spearman"
+
+msgid "Kendall"
+msgstr "Kendall"
+
+msgid "Density"
+msgstr "Dichtheid"
+
+msgid "Plotting not possible: Number of observations is < 3"
+msgstr "Grafiek maken niet mogelijk: Aantal observaties is < 3"
+
+msgid "Plotting not possible: Infinite value(s)"
+msgstr "Grafiek maken niet mogelijk: oneindige waarde(n)"
+
+msgid "rho"
+msgstr "rho"
+
+msgid "tau"
+msgstr "tau"
+
+msgid "rho[s]"
+msgstr "rho[s]"
+
+msgid "Pearson's"
+msgstr "Pearson's"
+
+msgid "Spearman's"
+msgstr "Spearman's"
+
+msgid "Kendall's"
+msgstr "Kendall's"
+
+msgid "Kendall's tau"
+msgstr "Kendall's tau"
+
+msgid "n"
+msgstr "n"
+
+msgid "Upper %s%% CI"
+msgstr "Boven %s%% BI"
+
+msgid "Lower %s%% CI"
+msgstr "Onder %s%% BI"
+
+msgid "Ranks of %s"
+msgstr "Rangen van %s"
+
+msgid ""
+"The full model could not be fitted to the data, with the following error "
+"message: '%s'"
+msgstr ""
+"Het volledige model kon niet worden gepast op de gegevens, met de volgende "
+"foutmelding: '%s'"
+
+msgid ""
+"The null model could not be fitted to the data, with the following error "
+"message: '%s'"
+msgstr ""
+"Het nulmodel kon niet worden gepast op de gegevens, met de volgende "
+"foutmelding: '%s'"
+
+msgid ""
+"Could not find valid starting values. Check feasibility of the model to fit "
+"the data."
+msgstr ""
+"Kon geen geldige beginwaarden vinden. Controleer of het model geschikt is "
+"voor de gegevens."
+
+msgid "Plotting is not possible: %s"
+msgstr "Grafeken maken niet mogelijk: %s"
+
+msgid "Q-Q Plots"
+msgstr "Q-Q Figuren"
+
+msgid "Q-Q plot: Standardized %1s residuals"
+msgstr "Q-Q figuur: Gestandaardiseerde %1s residuen"
+
+msgid "There are no predictors to test for multicollinearity"
+msgstr "Er zijn geen predictoren om te testen op multicollineariteit"
+
+msgid "P-values correspond to test of null hypothesis against %s."
+msgstr "P-waarden komen overeen met de toetsing van de nulhypothese tegen %s."
+
+msgid "Results are averaged over the levels of: %s."
+msgstr "Resultaten zijn gemiddeld over de levels van: %s."
+
+msgid "P-values are not adjusted."
+msgstr "De p-waarden zijn niet bijgesteld."
+
+msgid "Holm"
+msgstr "Holm"
+
+msgid "Homel"
+msgstr "Homel"
+
+msgid "Hochberg"
+msgstr "Hochberg"
+
+msgid "Multivariate-t"
+msgstr "Multivariate-t"
+
+msgid "Tukey"
+msgstr "Tukey"
+
+msgid "Benjamini-Hochberg"
+msgstr "Benjamini-Hochberg"
+
+msgid "Benjamini-Yekutieli"
+msgstr "Benjamini-Yekutieli"
+
+msgid "Scheffé"
+msgstr "Scheffé"
+
+msgid "Sidak"
+msgstr "Sidak"
+
+msgid "Dunnett"
+msgstr "Dunnett"
+
+msgid "Bonferroni"
+msgstr "Bonferroni"
+
+msgid "P-values are adjusted using %s adjustment."
+msgstr "P-waarden worden aangepast met %s aanpassing."
+
+msgid "Predicted"
+msgstr "Voorspeld"
+
+msgid "(Intercept)"
+msgstr "(Intercept)"
+
+msgid "Influential Cases"
+msgstr "Invloedrijke Gevallen"
+
+msgid "Std. Residual"
+msgstr "Std. Residu"
+
+msgid "Predicted Value"
+msgstr "Voorspelde Waarde"
+
+msgid "Residual"
+msgstr "Residu"
+
+msgid "DFBETAS_%1s"
+msgstr "DFBETAS_%1s"
+
+msgid "DFBETAS:Intercept"
+msgstr "DFBETAS:Intercept"
+
+msgid "DFBETAS:%1s"
+msgstr "DFBETAS:%1s"
+
+msgid "Mahalanobis distance cannot be computed for the intercept only model."
+msgstr ""
+"Mahalanobis-afstand kan niet worden berekend voor het model met alleen "
+"intercept."
+
+msgid "No influential cases found."
+msgstr "Geen invloedrijke gevallen gevonden."
+
+msgid ""
+"Potentially influential case, according to the selected influence measure."
+msgstr ""
+"Potentieel invloedrijk datapunt, volgens de geselecteerde invloedsmaatstaf."
+
+msgid ""
+"Influence measures could not be computed for some cases due to extreme "
+"values, try another measure."
+msgstr ""
+"Invloedmaatstaffen konden voor sommige datapunten niet worden berekend "
+"vanwege extreme waarden, probeer een andere maatstaf."
+
+msgid "VS-MPR%s"
+msgstr "VS-MPR%s"
+
+msgid ""
+"Vovk-Sellke Maximum <em>p</em>-Ratio: Based on the <em>p</em>-value,\n"
+"  the maximum possible odds in favor of H%1$s over H%2$s equals\n"
+"  1/(-e <em>p</em> log(<em>p</em>)) for <em>p</em> %3$s .37\n"
+"  (Sellke, Bayarri, & Berger, 2001)."
+msgstr ""
+"Vovk-Sellke Maximum <em>p</em>-Ratio: Gebaseerd op de <em>p</em>-waarde, \n"
+"  de maximaal mogelijke kansen ten gunste van H%1$s  boven H%2$s is gelijk "
+"aan \n"
+"  1/(-e <em>p</em> log(<em>p</em>)) voor <em>p</em> %3$s .37\n"
+"  (Sellke, Bayarri, & Berger, 2001)."
+
+msgid "Computing Durbin-Watson Statistics"
+msgstr "Durbin-Watson Statistieken Berekenen"
+
+msgid "Kendall's Tau"
+msgstr "Kendall's tau"
+
+msgid "Partial Correlation Table"
+msgstr "Partiële Correlatietabel"
+
+msgid "%s Correlations"
+msgstr "%s Correlaties"
+
+msgid "%s Partial Correlations"
+msgstr "%s Partiële Correlaties"
+
+msgid "All tests one-tailed, for positive correlation."
+msgstr "Alle toetsen eenzijdig, voor positieve correlatie."
+
+msgid ", one-tailed"
+msgstr ", eenzijdig"
+
+msgid "All tests one-tailed, for negative correlation."
+msgstr "Alle toetsen eenzijdig, voor negatieve correlaties."
+
+msgid "p < .05, ** p < .01, *** p < .001%s"
+msgstr "p < .05, ** p < .01, *** p < .001%s"
+
+msgid "Conditioned on variables: %s."
+msgstr "Geconditioneerd op variabelen: %s."
+
+msgid ""
+"Standard error of effect size (Fisher's z) is currently unavailable for non-"
+"parametric partial correlations."
+msgstr ""
+"Standaardfout van effectgrootte (Fisher's z) is momenteel niet beschikbaar "
+"voor non-parametrische partiële correlaties."
+
+msgid ""
+"Analytic confidence intervals for partial correlations are not yet "
+"available, but can be obtained using bootstrapping instead."
+msgstr ""
+"Analytische betrouwbaarheidsintervallen voor partiële correlaties zijn nog "
+"niet beschikbaar, maar kunnen door bootstrapping verkregen worden."
+
+msgid "Confidence intervals based on %i bootstrap replicates."
+msgstr "Betrouwbaarheidsintervallen gebaseerd op %i bootstrapherhalingen."
+
+msgid "p"
+msgstr "p"
+
+msgid "VS-MPR"
+msgstr "VS-MPR"
+
+msgid "Effect size (Fisher's z)"
+msgstr "Effectgrootte (Fisher's z)"
+
+msgid "SE Effect size"
+msgstr "SE Effectgrootte"
+
+msgid "Covariance"
+msgstr "Covariantie"
+
+msgid "r"
+msgstr "r"
+
+msgid "tau B"
+msgstr "tau B"
+
+msgid "Variable"
+msgstr "Variabele"
+
+msgid "Kendall's Tau B"
+msgstr "Kendall's tau B"
+
+msgid "p-value"
+msgstr "p-waarde"
+
+msgid "Number of observations is < %s."
+msgstr "Aantal observaties is < %s."
+
+msgid "Bootstrapping"
+msgstr "Bootstrapping"
+
+msgid ""
+"Partial correlation cannot be computed: covariance matrix is computationally "
+"singular."
+msgstr ""
+"Partiële correlatie kan niet worden berekend: covariantiematrix is "
+"computationeel singulier."
+
+msgid "Assumption checks"
+msgstr "Verificatie van aannames"
+
+msgid "Shapiro-Wilk Test for Multivariate Normality"
+msgstr "Shapiro-Wilk Toets voor Multivariate Normaliteit"
+
+msgid "Shapiro-Wilk"
+msgstr "Shapiro-Wilk"
+
+msgid "Variables"
+msgstr "Variabelen"
+
+msgid "Shapiro-Wilk Test for Bivariate Normality"
+msgstr "Shapiro-Wilk voor Bivariate Normaliteit"
+
+#, fuzzy
+msgid "Scatter Plots"
+msgstr "Spreidingsdiagrammen"
+
+msgid "Correlation plot"
+msgstr "Correlatiediagram"
+
+msgid "Correlation undefined: %s"
+msgstr "Correlatie niet gedefinieerd: %s"
+
+msgid "%1$s%% CI: [%2$s, %3$s]"
+msgstr "%1$s%% BI: [%2$s, %3$s]"
+
+msgid ""
+"Plotting not possible:\n"
+" Number of observations is < 3"
+msgstr ""
+"Grafiek maken niet mogelijk: \n"
+" Aantal observaties < 3"
+
+msgid ""
+"Plotting not possible:\n"
+" Number of observations is < 2"
+msgstr ""
+"Grafiek maken niet mogelijk: \n"
+" Aantal observaties < 2"
+
+msgid "Plotting not possible: %s"
+msgstr "Plotten niet mogelijk: %s"
+
+msgid "Partial Pearson's r"
+msgstr "Partiële Pearson's r"
+
+msgid "Partial Spearman's rho"
+msgstr "Partiële Spearman's rho"
+
+msgid "Partial Kendall's tau B"
+msgstr "Partiële Kendall's tau B"
+
+msgid "%s heatmap"
+msgstr "%s warmtekaart"
+
+msgid "Heatmaps"
+msgstr "Warmtekaarten"
+
+msgid "%1$d%% CI: [%2$d, %3$d]"
+msgstr "%1$d%% CI: [%2$d, %3$d]"
+
+msgid ""
+"Vovk-Sellke Maximum <em>p</em>-Ratio: Based on the <em>p</em>-value, the "
+"maximum possible odds in favor of H%1$s over H%2$s equals 1/(-e <em>p</em> "
+"log(<em>p</em>)) for <em>p</em> %3$s .37 (Sellke, Bayarri, & Berger, 2001)."
+msgstr ""
+"Vovk-Sellke Maximum <em>p</em>-Ratio: Gebaseerd op de <em>p</em>-waarde, de "
+"maximaal mogelijke kansen ten gunste van H%1$s boven H%2$s is gelijk aan 1/(-"
+"e <em>p</em> log(<em>p</em>)) voor <em>p</em> %3$s .37 (Sellke, Bayarri, & "
+"Berger, 2001)."
+
+msgid ""
+"Effect size (Fisher's z): For large correlation coeffiecients (> 0.9) and "
+"small sample sizes (< 10), approximation by Fisher's z transformation "
+"becomes less accurate"
+msgstr ""
+"Effectgrootte (Fisher's z): Voor grote correlatie coefficiënten (<0.9) en "
+"kleine steekproefgroottes (<10), wordt de benadering van Fisher's z "
+"transformatie minder nauwkeurig"
+
+msgid ""
+"Sellke, T., Bayarri, M. J., & Berger, J. O. (2001). Calibration of p Values "
+"for Testing Precise Null Hypotheses. The American Statistician, 55(1), p. "
+"62-71."
+msgstr ""
+"Sellke, T., Bayarri, M. J., & Berger, J. O. (2001). Calibration of p Values "
+"for Testing Precise Null Hypotheses. The American Statistician, 55(1), p. 62–"
+"71."
+
+msgid "Posterior is too peaked"
+msgstr "Posterior is te gepiekt"
+
+msgid "Bayesian Correlation Matrix Plot"
+msgstr "Bayesiaanse Correlatie Matrix Grafiek"
+
+msgid "Could not compute the posteriors"
+msgstr "Kon geen posteriors berekenen"
+
+msgid "Prior"
+msgstr "Prior"
+
+msgid "Posterior"
+msgstr "Posterior"
+
+msgid "%s%% CI:"
+msgstr "%s%% BI:"
+
+msgid "Bayesian Correlation Pairwise Plots"
+msgstr "Bayesiaanse correlatie gepaarde grafieken"
+
+msgid "max %s"
+msgstr "max %s"
+
+msgid "%1$s at kappa==%2$s"
+msgstr "%1$s met kappa==%2$s"
+
+msgid "user prior"
+msgstr "gebruikersprior"
+
+msgid "Stretched beta prior width"
+msgstr "Gerekte beta prior breedte"
+
+msgid "Linearity Test"
+msgstr "Lineariteitstest"
+
+msgid "Pair"
+msgstr "Koppel"
+
+msgid ""
+"For each pair A - B, tests if A is better predicted as a linear function of "
+"B, i.e., l := A ~ 1 + B, or a quadratic function of B, i.e., q := A ~ 1 + B "
+"+ B^2.\n"
+"    Uses the default settings for Bayesian regression, i.e., a JZS-prior "
+"with alpha set to 0.354 and for the model prior a beta binomial distribution "
+"with alpha = 1 and beta = 1. Note that since only two models are considered "
+"the model prior is equivalent to a uniform model prior."
+msgstr ""
+"Test voor elk paar A - B of A beter wordt voorspeld als een lineaire functie "
+"van B, d.w.z., l := A ~ 1 + B, of een kwadratische functie van B, d.w.z., q :"
+"= A ~ 1 + B + B^2.\n"
+"    Gebruikt de standaardinstellingen voor Bayesiaanse regressie, d.w.z. een "
+"JZS-prior met alfa ingesteld op 0,354 en voor de modelprior een binomiale "
+"betaverdeling met alfa = 1 en beta = 1. Merk op dat aangezien er slechts "
+"twee modellen worden beschouwd, de model prior gelijk is aan een uniforme "
+"model prior."
+
+msgid ""
+"Evidence shown in favor of a linear model (l) against a quadratic model (q)."
+msgstr ""
+"Bewijs voor een lineair model (l) ten opzichte van een kwadratisch model (q)."
+
+msgid ""
+"Evidence shown in favor of a quadratic model (q) against a linear model (l)."
+msgstr ""
+"Bewijs voor een kwadratisch model (q) ten opzichte van een lineair model (l)."
+
+msgid ""
+"The Bernoulli family requires the dependent variable to be a factor with 2 "
+"levels."
+msgstr ""
+"De Bernoulli familie vereist dat de afhankelijke variabele een factor is met "
+"2 niveaus."
+
+msgid ""
+"The Binomial family requires the weights variable (i.e. total number of "
+"trials) to be non-zero."
+msgstr ""
+"Voor de Binomiale familie moet de gewichtenvariabele (d.w.z. het totale "
+"aantal proeven) anders dan nul zijn."
+
+msgid ""
+"The Binomial family requires the dependent variable (i.e. proportion of "
+"successes) to be between 0 and 1 (inclusive)."
+msgstr ""
+"De Binomiale familie vereist dat de afhankelijke variabele (d.w.z. de "
+"verhouding van de successen) tussen 0 en 1 ligt (inclusief)."
+
+msgid ""
+"The Binomial family requires the weights variable (i.e. total number of "
+"trials) to be an integer."
+msgstr ""
+"Voor de Binomiale familie moet de gewichtenvariabele (d.w.z. het totale "
+"aantal proeven) een geheel getal zijn."
+
+msgid ""
+"The Gamma family and the Inverse Gaussian family require the dependent "
+"variable to be positive."
+msgstr ""
+"De Gamma familie en de Inverse Gaussian familie vereisen dat de afhankelijke "
+"variabele positief is."
+
+msgid "The Poisson family requires the dependent variable to be an integer."
+msgstr ""
+"De Poisson-familie vereist dat de afhankelijke variabele een geheel getal is."
+
+msgid ""
+"The Gaussian family with the log link requires the dependent variable to be "
+"positive."
+msgstr ""
+"De Gaussische familie met de logica koppeling vereist dat de afhankelijke "
+"variabele positief is."
+
+msgid ""
+"The Gaussian family requires the dependent variable to be a numerical "
+"variable."
+msgstr ""
+"De Gaussiaanse familie vereist dat de afhankelijke variabele een numerieke "
+"variabele is."
+
+msgid ""
+"Multinomial logistic regression requires the dependent variable to be a "
+"factor with at least 3 levels."
+msgstr ""
+"Multinomiale logistische regressie vereist dat de afhankelijke variabele een "
+"factor is met minstens 3 niveaus."
+
+msgid ""
+"Ordinal logistic regression requires the dependent variable to be a factor "
+"with at least 3 levels."
+msgstr ""
+"Ordinale logistische regressie vereist dat de afhankelijke variabele een "
+"factor is met minstens 3 niveaus."
+
+msgid ""
+"Firth logistic regression requires the dependent variable to be a factor "
+"with 2 levels."
+msgstr ""
+"Firth logistische regressie vereist dat de afhankelijke variabele een factor "
+"is met 2 niveaus."
+
+msgid "Model Summary"
+msgstr "Model Samenvatting"
+
+msgid "Model Summary - %s"
+msgstr "Model Samenvatting - %s"
+
+msgid "Model"
+msgstr "Model"
+
+msgid "Deviance"
+msgstr "Afwijking"
+
+#, fuzzy
+msgid "Residual df"
+msgstr "Residu"
+
+msgid "AIC"
+msgstr "AIC"
+
+msgid "BIC"
+msgstr "BIC"
+
+msgid "F"
+msgstr "F"
+
+msgid "df"
+msgstr "df"
+
+msgid "Null model contains nuisance parameters: %s."
+msgstr "Nulmodel bevat ruisparameters: %s."
+
+msgid "The F-test uses df and the residual df of %s as its degrees of freedom."
+msgstr ""
+
+msgid "Model Fit"
+msgstr "Model Fit"
+
+msgid "Statistic"
+msgstr "Statistiek"
+
+msgid "Coefficients"
+msgstr "Coëfficiënten"
+
+msgid "Estimate"
+msgstr "Schatting"
+
+msgid "Standard Error"
+msgstr "Standaardfout"
+
+msgid "Lower Bound"
+msgstr "Ondergrens"
+
+msgid "Upper Bound"
+msgstr "Bovengrens"
+
+msgid "%1$s level '%2$s' coded as class 1."
+msgstr "%1$s niveau '%2$s' gecodeerd als klasse 1."
+
+msgid "%1$s levels: %2$s. '%3$s' is the reference level."
+msgstr "%1$s levels: %2$s. '%3$s' is het referentielevel."
+
+msgid "%1$s levels: %2$s. Linear predictors: %3$s."
+msgstr "%1$s levels: %2$s. Lineaire predictoren: %3$s."
+
+msgid "Diagnostics"
+msgstr "Diagnostieken"
+
+msgid "Residuals vs. Fitted Plots"
+msgstr "Residuen vs. Gemeten grafieken"
+
+msgid "Standardized %1s residuals vs. fitted values"
+msgstr "Gestandaardiseerde %1s residuen vs. gepaste waarden"
+
+msgid "Standardized %1s residual"
+msgstr "Gestandaardiseerd %1s residu"
+
+msgid "%1s Residuals vs. Predictor Plots"
+msgstr "%1s Residuals vs. Predictor Plots"
+
+msgid "Standardized %1$s residuals vs. %2$s"
+msgstr "Gestandaardiseerde %1$s residuen vs. %2$s"
+
+msgid "Partial Residual Plots"
+msgstr "Gedeeltelijke Residu Plots"
+
+msgid "Partial residual plot for %1s"
+msgstr "Gedeeltelijke residuplot voor %1s"
+
+msgid "Partial residual for %1s"
+msgstr "Gedeeltelijke residu voor %1s"
+
+msgid "Plot: Working responses vs. linear predictor"
+msgstr "Plot: Werkreacties vs. lineaire voorspeller"
+
+msgid "Working responses, z"
+msgstr "Werk reacties, z"
+
+msgid "Outliers Tables"
+msgstr "Uitschieters Tabellen"
+
+msgid "Table: Top n outliers based on %1s residuals"
+msgstr "Tabel: Top n van uitschieters op basis van %1s residuen"
+
+msgid "Case Number"
+msgstr "Gevalsnummer"
+
+msgid "Multicollinearity Diagnostics"
+msgstr "Collineariteitsdiagnostieken"
+
+msgid "Tolerance"
+msgstr "Tolerantie"
+
+msgid "VIF"
+msgstr "VIF"
+
+msgid "Estimated Marginal Means and Contrast Analysis"
+msgstr "Geschatte Marginale Gemiddelden en Contrastanalyse"
+
+msgid "Estimated Marginal Means"
+msgstr "Geschatte Marginale Gemiddelden"
+
+msgid "SE"
+msgstr "Std. Fout"
+
+msgid "Lower"
+msgstr "Onder"
+
+msgid "%s%% CI"
+msgstr "%s%% CI"
+
+msgid "Upper"
+msgstr "Boven"
+
+msgid "t"
+msgstr "t"
+
+msgid "z"
+msgstr "z"
+
+msgid "Results are on the response scale."
+msgstr "Resultaten zijn op de antwoordschaal."
+
+msgid "Results are not on the response scale and might be misleading."
+msgstr ""
+"De resultaten zijn niet op de antwoordschaal en kunnen misleidend zijn."
+
+msgid "Contrasts"
+msgstr "Contrasten"
+
+msgid "Odds Ratio"
+msgstr "Odds ratio"
+
+msgid "Ratio"
+msgstr "Ratio"
+
+msgid "ROC curve of %s mostly lying under the diagonal. Switching scores."
+msgstr ""
+"ROC-curve van %s ligt grotendeels onder de diagonaal. Scores worden "
+"gewijzigd."
+
+msgid "trying + %s"
+msgstr "proberen + %s"
+
+msgid "F test assumes 'quasi%s' family"
+msgstr "F toets gaat uit van 'quasi%s' familie"
+
+msgid ""
+"Stepwise procedures are not supported for models containing factors with "
+"more than 2 levels; retry the analysis using dummy variables"
+msgstr ""
+"Stapsgewijze procedures worden niet ondersteund voor modellen met factoren "
+"met meer dan 2 niveaus; probeer de analyse opnieuw met behulp van "
+"dummyvariabelen"
+
+msgid ""
+"Stepwise procedures are not supported for interactions containing more than "
+"1 factor"
+msgstr ""
+"Stapsgewijze procedures worden niet ondersteund voor interacties die meer "
+"dan 1 factor bevatten"
+
+msgid ""
+"Error in Stepping Method Criteria: Entry p-value needs to be smaller than "
+"removal p-value"
+msgstr ""
+"Fout in Methode Specificatie: Entry p-waarde moet kleiner zijn dan "
+"uitsluiting p-waarde"
+
+msgid ""
+"Error in Stepping Method Criteria: Entry F-value needs to be larger than "
+"removal F-value"
+msgstr ""
+"Fout in Methode Specificatie: Entry F-waarde moet groter zijn dan "
+"uitsluiting F-waarde"
+
+msgid "R"
+msgstr "R"
+
+msgid "R%s"
+msgstr "R%s"
+
+msgid "Adjusted R%s"
+msgstr "Aangepaste R%s"
+
+msgid "RMSE"
+msgstr "RMSE"
+
+msgid "R%s Change"
+msgstr "R%s Verandering"
+
+msgid "F Change"
+msgstr "F Verandering"
+
+msgid "df1"
+msgstr "df1"
+
+msgid "df2"
+msgstr "df2"
+
+msgid "Autocorrelation"
+msgstr "Autocorrelatie"
+
+msgid "Durbin-Watson"
+msgstr "Durbin-Watson"
+
+msgid "p-value for Durbin-Watson test is unavailable for weighted regression."
+msgstr ""
+"p-waarde voor Durbin-Watson toets is niet beschikbaar voor gewogen regressie."
+
+msgid "No covariate could be entered in the model"
+msgstr "Er kon geen covariaat in het model worden ingevoerd"
+
+msgid "ANOVA"
+msgstr "ANOVA"
+
+msgid "Sum of Squares"
+msgstr "Kwadratensom"
+
+msgid "Mean Square"
+msgstr "Gemiddelde kwadratensom"
+
+msgid "Regression"
+msgstr "Regressie"
+
+msgid "Total"
+msgstr "Totaal"
+
+msgid "Unstandardized"
+msgstr "Ongestandaardiseerd"
+
+msgid "Standardized"
+msgstr "Gestandaardiseerd"
+
+msgid "%.0f%% CI"
+msgstr "%.0f%% CI"
+
+msgid "Collinearity Statistics"
+msgstr "Collineaire Statistiek"
+
+#, fuzzy
+msgid ""
+"Standardized coefficients can only be computed for continuous, linear "
+"predictors."
+msgstr ""
+"Gestandaardiseerde coëfficiënten kunnen alleen voor continue voorspellers "
+"berekend worden."
+
+msgid ""
+"Standardized coefficients can only be computed for continuous predictors."
+msgstr ""
+"Gestandaardiseerde coëfficiënten kunnen alleen voor continue voorspellers "
+"berekend worden."
+
+msgid ""
+"Missing coefficients are undefined because of singularities. Check the data "
+"for anything out of order!"
+msgstr ""
+"Ontbrekende coëfficiënten zijn ongedefinieerd vanwege singulariteiten. "
+"Controleer de gegevens op alles wat niet in orde is!"
+
+msgid "Bootstrap Coefficients"
+msgstr "Bootstrap Coëfficiënten"
+
+msgid "Bias"
+msgstr "Onzuiverheid"
+
+msgid "%s%% CI*"
+msgstr "%s%% BI*"
+
+msgid "Bootstrapping based on %i replicates."
+msgstr "Bootstrappen gebaseerd op %i replicaties."
+
+msgid ""
+"Coefficient estimate is based on the median of the bootstrap distribution."
+msgstr ""
+"Coëfficiëntschatting is gebaseerd op de mediaan van de bootstrapverdeling."
+
+msgid "Bias corrected accelerated."
+msgstr "Onzuiverheid gecorrigeerd versneld."
+
+msgid "Some bootstrap results could not be computed."
+msgstr "Sommige bootstrapresultaten konden niet worden berekend."
+
+msgid "expecting both arguments to be data.frames"
+msgstr "verwacht dat beide argumenten data.frames zijn"
+
+#, fuzzy
+msgid "Regression Equations"
+msgstr "Regressie"
+
+#, fuzzy
+msgid "Equation"
+msgstr "Ratio"
+
+msgid "Part And Partial Correlations"
+msgstr "Part En Partial Correlaties"
+
+msgid "Partial"
+msgstr "Partieel"
+
+msgid "Part"
+msgstr "Deel"
+
+msgid "Coefficients Covariance Matrix"
+msgstr "Coëfficiënten-Covariantiematrix"
+
+msgid "Collinearity Diagnostics"
+msgstr "Collineariteitsdiagnostieken"
+
+msgid "Dimension"
+msgstr "Dimensie"
+
+msgid "Eigenvalue"
+msgstr "Eigenwaarde"
+
+msgid "Condition Index"
+msgstr "Conditie Index"
+
+msgid "Variance Proportions"
+msgstr "Variantie Proporties"
+
+msgid ""
+"Some collinearity diagnostics could not be computed. This is expected if the "
+"model contains singularities."
+msgstr ""
+"Sommige collineariteitsdiagnoses konden niet worden berekend. Dit is te "
+"verwachten als het model singulariteiten bevat."
+
+msgid "Residuals Statistics"
+msgstr "Residuen Statistiek"
+
+msgid "Minimum"
+msgstr "Minimum"
+
+msgid "Maximum"
+msgstr "Maximum"
+
+msgid "Mean"
+msgstr "Gemiddelde"
+
+msgid "SD"
+msgstr "SD"
+
+msgid "N"
+msgstr "N"
+
+msgid "Residuals vs. Dependent"
+msgstr "Residuen vs. Afhankelijk"
+
+msgid "Residuals"
+msgstr "Residuen"
+
+msgid "Residuals vs. Covariates"
+msgstr "Residuen vs. Covariaten"
+
+msgid "Residuals vs. %s"
+msgstr "Residuen vs. %s"
+
+msgid "Cannot plot residuals versus an interaction with a factor."
+msgstr "Kan residu's niet plotten tegenover een interactie met een factor."
+
+msgid "Residuals vs. Predicted"
+msgstr "Residuen vs. Voorspeld"
+
+msgid "Predicted Values"
+msgstr "Voorspelde Waarden"
+
+msgid "Residuals Histogram"
+msgstr "Residuen Histogram"
+
+msgid "Standardized %s"
+msgstr "Gestandaardiseerde %s"
+
+msgid "Q-Q Plot Standardized Residuals"
+msgstr "Q-Q Plot Gestandaardiseerde Residuen"
+
+msgid "Partial plots are not supported for models containing interaction terms"
+msgstr ""
+"Partiële grafieken worden niet ondersteund voor modellen die "
+"interactietermen bevatten"
+
+msgid "%1$s vs. %2$s"
+msgstr "%1$s vs. %2$s"
+
+msgid "Partial plots are not supported for factors"
+msgstr "Partiële grafieken worden niet ondersteund voor factoren"
+
+msgid "Residuals %s"
+msgstr "Residuen %s"
+
+msgid "Descriptives"
+msgstr "Beschrijvende statistiek"
+
+msgid "M%s"
+msgstr "M%s"
+
+msgid "Std. Predicted Value"
+msgstr "Std. Voorspelde Waarde"
+
+msgid "Standardized Residuals"
+msgstr "Gestandaardiseerde Residuen"
+
+msgid "%1$s includes %2$s"
+msgstr "%1$s bevat %2$s"
+
+msgid ""
+"Vovk-Sellke Maximum <em>p</em>-Ratio: Based on the <em>p</em>-value, the "
+"maximum\n"
+"        possible odds in favor of H%1$s over H%2$s equals 1/(-e <em>p</em> "
+"log(<em>p</em>)) for <em>p</em> %3$s .37 (Sellke, Bayarri, & Berger, 2001)."
+msgstr ""
+"Vovk-Sellke Maximum <em>p</em>-Ratio: Gebaseerd op de <em>p</em>-waarde, de "
+"maximaal\n"
+"        mogelijke kansen ten gunste van H%1$s boven H%2$s is gelijk aan 1/(-"
+"e <em>p</em> log(<em>p</em>)) voor <em>p</em> %3$s .37 (Sellke, Bayarri, & "
+"Berger, 2001)."
+
+msgid ""
+"The intercept model is omitted, as no meaningful information can be shown."
+msgstr ""
+"Het interceptmodel is weggelaten omdat er geen betekenisvolle informatie kan "
+"worden weergegeven."
+
+msgid ""
+"There is only an intercept model, no meaningful information can be shown."
+msgstr ""
+"Er is alleen een intercept model, kan geen betekenisvolle informatie "
+"weergeven."
+
+msgid "Marginal Effects Plots"
+msgstr "Marginale Effecten Grafieken"
+
+msgid "Marginal effect of %1$s on %2$s"
+msgstr "Marginaal effect van %1$s op %2$s"
+
+msgid "Response Optimizer"
+msgstr "Responsoptimalisatie"
+
+msgid "Response Optimizer Settings"
+msgstr "Instellingen Responsoptimalisatie"
+
+msgid "Response"
+msgstr "Respons"
+
+msgid "Goal"
+msgstr "Doel"
+
+msgid "Target"
+msgstr "Doelwaarde"
+
+msgid "Weight"
+msgstr "Gewicht"
+
+msgid "lower and upper bounds and target are"
+msgstr "ondergrens, bovengrens en doelwaarde zijn"
+
+msgid "lower and upper bounds are"
+msgstr "ondergrens en bovengrens zijn"
+
+msgid "target is"
+msgstr "doelwaarde is"
+
+msgid "The %s estimated from data."
+msgstr "De %s geschat op basis van data."
+
+msgid "Response Optimizer Solution"
+msgstr "Oplossing Responsoptimalisatie"
+
+#, fuzzy
+msgid "Desirability"
+msgstr "Voorspelde kans"
+
+msgid "%s fit"
+msgstr "%s pasvorm"
+
+msgid "Optimization Plot"
+msgstr "Optimalisatieplot"
+
+msgid ""
+"Enter values for all predictors to create an optimization plot with manual "
+"input parameters."
+msgstr ""
+"Voer waarden in voor alle predictoren om een optimalisatieplot te maken met "
+"handmatig ingevoerde parameters."
+
+msgid "Enter plausible numeric values for all continuous predictors."
+msgstr "Voer aannemelijke numerieke waarden in voor alle continue predictoren."
+
+msgid ""
+"Value '%1$s' is not a valid level for factor '%2$s'. Allowed values: %3$s."
+msgstr ""
+"Waarde '%1$s' is geen geldig niveau voor factor '%2$s'. Toegestane waarden: "
+"%3$s."
+
+msgid "Optimization Plot Summary (Manual Predictor Values)"
+msgstr "Samenvatting Optimalisatieplot (Handmatig Ingevoerde Predictorwaarden)"
+
+msgid "Optimization Plot Summary"
+msgstr "Samenvatting Optimalisatieplot"
+
+msgid ""
+"One or more input parameters for continuous predictors are outside of the "
+"design space. Extrapolation beyond the design space might not be valid."
+msgstr ""
+"Een of meer invoerparameters voor continue predictoren vallen buiten de "
+"ontwerpruimte. Extrapolatie buiten de ontwerpruimte is mogelijk niet geldig."
+
+#, fuzzy
+msgid "Descriptives Plots"
+msgstr "Beschrijvende statistiek"
+
+msgid "All effects are specified as nuisance"
+msgstr "Alle effecten zijn gespecificeerd als ruis"
+
+msgid "There are nonpositive weights"
+msgstr "Er zijn niet-positieve gewichten"
+
+msgid "Posterior Summary"
+msgstr "Samenvatting Posterior"
+
+msgid "Model Comparison"
+msgstr "Model Vergelijking"
+
+msgid "Model Comparison - %s"
+msgstr "Model Vergelijking - %s"
+
+msgid ""
+"The Wilson model prior corresponds to a beta binomial prior with %1$s = 1 "
+"and %2$s = p * %3$s and \n"
+"corresponds to an approximate penalization equal to log(%3$s + 1) in log-"
+"odds scale for each additional \n"
+"covariate added to the model (Consonni et al., 2018; Wilson et al., 2010)."
+msgstr ""
+"De Wilson model prior komt overeen met een beta binomiaal prior met %1$s = "
+"1en %2$s = p * %3$s en \n"
+"correspondeert met een benaderde straf gelijk aan log(%3$s + 1) in log-odds "
+"schaal voor elke aanvullende \n"
+"Covariaat aan model toegevoegd (Consonni et al., 2018; Wilson et al., 2010)."
+
+msgid ""
+"The Castillo model prior corresponds to a beta binomial prior with %1$s = 1 "
+"and %2$s = p^u and is suitable \n"
+"for sparse regression when there are more covariates than observations "
+"(Castillo et al., 2015)."
+msgstr ""
+"De Castillo model prior correspondeert met een beta binomiaal prior met %1$s "
+"= 1 en %2$s = p^u en deze is geschikt \n"
+"voor sparse regressie wanneer er meer covariaten dan observaties zijn "
+"(Castillo et al., 2015)."
+
+msgid "B denotes the best model."
+msgstr ""
+
+msgid "Models"
+msgstr "Modellen"
+
+msgid "P(M)"
+msgstr "P(M)"
+
+msgid "P(M|data)"
+msgstr "P(M|data)"
+
+msgid "BF<sub>M</sub>"
+msgstr "BF<sub>M</sub>"
+
+msgid "All models include %s."
+msgstr "Alle modellen bevatten %s."
+
+msgid ""
+"%sTable displays only a subset of models; to see all models, select \"No\" "
+"under \"Limit No. Models Shown\"."
+msgstr ""
+"%sTabel geeft alleen een subset van modellen weer; om alle modellen te zien, "
+"selecteer \"Nee\" onder \"Limiteer getoond aantal modellen\"."
+
+msgid "Null model"
+msgstr "Nulmodel"
+
+msgid "Null model (incl. %s)"
+msgstr "Nulmodel (incl. %s)"
+
+msgid "Posterior Summaries of Coefficients"
+msgstr "Posterior Samenvattingen van Coëfficiënten"
+
+msgid "BF<sub>inclusion</sub>"
+msgstr "BF<sub>inclusie</sub>"
+
+msgid "Log(BF<sub>inclusion</sub>)"
+msgstr "Log(BF<sub>inclusie</sub>)"
+
+msgid "%s%% Credible Interval"
+msgstr "%s%% Geloofwaardigheidsinterval"
+
+msgid "Coefficient"
+msgstr "Coëfficiënt"
+
+msgid "P(incl)"
+msgstr "P(incl)"
+
+msgid "P(excl)"
+msgstr "P(excl)"
+
+msgid "P(incl|data)"
+msgstr "P(incl|data)"
+
+msgid "P(excl|data)"
+msgstr "P(excl|data)"
+
+msgid "<em>Warning.</em>"
+msgstr "<em>Waarschuwing.</em>"
+
+msgid "Posterior Coefficients with %s%% Credible Interval"
+msgstr "Posterior Coëfficiënten met %s%% Geloofwaardigheidsinterval"
+
+msgid "Posterior Log Odds"
+msgstr "Posterior Log Odds"
+
+msgid "Cannot display Posterior Log Odds when sampling method is MCMC."
+msgstr "Kan Posterior log odds niet weergeven als steekproefmethode MCMC is."
+
+msgid "Residuals vs Fitted"
+msgstr "Residuen vs Gefit"
+
+msgid "Predictions under BMA"
+msgstr "Voorspellingen onder BMA"
+
+msgid "Model Probabilities"
+msgstr "Modelkansen"
+
+msgid "Cumulative Probability"
+msgstr "Cumulatieve Kansverdeling"
+
+msgid "Model Search Order"
+msgstr "Model zoekvolgorde"
+
+msgid "Log(P(data|M)) vs. Model Size"
+msgstr "Log(P(data|M)) vs. Modelgrootte"
+
+msgid "Log(P(data|M))"
+msgstr "Log(P(data|M))"
+
+msgid "Model Dimension"
+msgstr "Model Dimensie"
+
+msgid "Inclusion Probabilities"
+msgstr "Inclusiekansen"
+
+msgid "Marginal Inclusion Probability"
+msgstr "Marginale Inclusie Kans"
+
+msgid ""
+"Prior\n"
+"Inclusion\n"
+"Probabilities"
+msgstr ""
+"Prior\n"
+"Inclusie\n"
+"Kansen"
+
+msgid "Q-Q Plot"
+msgstr "Q-Q plot"
+
+msgid "Marginal Posterior Distributions"
+msgstr "Marginale Posterior verdelingen"
+
+msgid "Parameters estimates and/or credible intervals could not be calculated."
+msgstr ""
+"Parameterschattingen en/of geloofwaardigheidsintervallen kunnen niet "
+"berekend worden."
+
+msgid "Performance Diagnostics"
+msgstr "Prestatie Diagnostieken"
+
+msgid "McFadden R%s"
+msgstr "McFadden R%s"
+
+msgid "Nagelkerke R%s"
+msgstr "Nagelkerke R%s"
+
+msgid "Tjur R%s"
+msgstr "Tjur R%s"
+
+msgid "Cox & Snell R%s"
+msgstr "Cox & Snell R%s"
+
+msgid "Standardized%s"
+msgstr "Gestandaardiseerd%s"
+
+msgid "Wald Statistic"
+msgstr "Wald statistiek"
+
+msgid "Lower bound"
+msgstr "Ondergrens"
+
+msgid "Upper bound"
+msgstr "Bovengrens"
+
+msgid ""
+"Standardized estimates represent estimates where the continuous predictors "
+"are standardized (X-standardization)."
+msgstr ""
+"Gestandaardiseerde schattingen zijn schattingen waar de continue predictoren "
+"zijn gestandaardiseerd (X-standaardisatie)."
+
+msgid ""
+"Coefficient estimate and robust standard error are based on the median of "
+"the bootstrap distribution."
+msgstr ""
+"Coëfficiëntschatting en robuuste standaardfout zijn gebaseerd op de mediaan "
+"van de bootstrapverdeling."
+
+msgid "Factor Descriptives"
+msgstr "Factorbeschrijvingen"
+
+msgid "Factor"
+msgstr "Factor"
+
+msgid "Confusion matrix"
+msgstr "Verwarringsmatrix"
+
+msgid "Observed"
+msgstr "Geobserveerd"
+
+msgid "%% Correct"
+msgstr "%% Correct"
+
+msgid "Performance metrics"
+msgstr "Prestatiestatistieken"
+
+msgid "Value"
+msgstr "Waarde"
+
+msgid "Bootstrapping based on %i successful replicates."
+msgstr "Bootstrapping gebaseerd op %i succesvolle replicaties."
+
+msgid ""
+"Some confidence intervals could not be computed.\n"
+"Possibly too few bootstrap replicates."
+msgstr ""
+"Sommige betrouwbaarheidsintervallen konden niet worden berekend. \n"
+"Er zijn mogelijk te weinig bootstrap replicaties."
+
+msgid "Diagnostic plots"
+msgstr "Diagnostische figuren"
+
+msgid "Estimates plots"
+msgstr "Benaderingsgrafieken"
+
+msgid "Predicted - residuals plot"
+msgstr "Voorspeld - residuengrafiek"
+
+msgid "Predictor - residuals plots"
+msgstr "Voorspeller - residuengrafieken"
+
+msgid "Squared Pearson residuals plot"
+msgstr "Gekwadrateerde Pearson residuengrafiek"
+
+msgid "Independent - predicted plots"
+msgstr "Onafhankelijk - voorspeld figuren"
+
+msgid "Performance plots"
+msgstr "Prestatiegrafieken"
+
+msgid "ROC plot"
+msgstr "ROC grafiek"
+
+msgid "PR plot"
+msgstr "PR grafiek"
+
+msgid "Predicted Probability"
+msgstr "Voorspelde kans"
+
+msgid "Squared Pearson Residual"
+msgstr "Gekwadrateerd Pearson residu"
+
+msgid "False positive rate"
+msgstr "Fout-positieven"
+
+msgid "True positive rate"
+msgstr "Terecht-positieven"
+
+msgid "Positive predictive value"
+msgstr "Positief voorspellende waarde"
+
+msgid "%1$s%% bca%2$s Confidence interval"
+msgstr "%1$s%% bca%2$s Betrouwbaarheidsinterval"
+
+msgid "%s%% Confidence interval"
+msgstr "%s%% Betrouwbaarheidinterval"
+
+msgid "%s <br> (odds ratio scale)"
+msgstr "%s <br> (odds ratio schaal)"
+
+msgid "Robust <br> %s"
+msgstr "Robuust <br> %s"
+
+msgid "Parameter"
+msgstr "Parameter"
+
+msgid ""
+"Inclusion/exclusion statistics for coefficients within factor(s) %s are the "
+"same as the coefficients are always included or excluded together."
+msgstr ""
+"Opname-/uitsluitingsstatistieken voor coëfficiënten binnen factor(en) %s "
+"zijn hetzelfde omdat de coëfficiënten altijd samen worden opgenomen of "
+"uitgesloten."
+
+msgid "DV/Factor Descriptives"
+msgstr "DV/Factor Beschrijvende Statistieken"
+
+msgid "DV/Factor"
+msgstr "DV/Factor"
+
+msgid "Level"
+msgstr "Niveau"
+
+msgid "Covariate Descriptives"
+msgstr "Beschrijvende Statistiek voor Covariaten"
+
+msgid "Intercept"
+msgstr "Intercept"
+
+msgid "using the %1$d/%2$d row from a combined fit"
+msgid_plural "using the %1$d/%2$d rows from a combined fit"
+msgstr[0] "gebruikt de %1$d/%2$d rij van de gecombineerde passing"
+msgstr[1] "gebruikt de %1$d/%2$d rijen van de gecombineerde passing"
+
+#, fuzzy
+msgid "The following predictor was considered but not included: %s."
+msgid_plural "The following predictors were considered but not included: %s."
+msgstr[0] "De volgende covariaat werd overwogen, maar niet meegenomen: %s."
+msgstr[1] "De volgende covariaten werden overwogen, maar niet meegenomen: %s."
+
+#, fuzzy
+msgid "Regression Plot"
+msgid_plural "Partial Regression Plot"
+msgstr[0] "Regressie"
+msgstr[1] "Regressie"
+
+#~ msgid "BF<sub>10</sub>"
+#~ msgstr "BF<sub>10</sub>"
+
+#~ msgid "BF<sub>01</sub>"
+#~ msgstr "BF<sub>01</sub>"
+
+#~ msgid "Log(BF<sub>10</sub>)"
+#~ msgstr "Log(BF<sub>10</sub>)"
+
+#~ msgid "Partial Regression Plot"
+#~ msgid_plural "Partial Regression Plots"
+#~ msgstr[0] "Partiële Regressiegrafiek"
+#~ msgstr[1] "Partiële Regressiegrafieken"
+
+#~ msgid "italic(r)"
+#~ msgstr "italic(r)"
+
+#~ msgid "italic(rho)"
+#~ msgstr "italic(rho)"
+
+#~ msgid "italic(tau)"
+#~ msgstr "italic(tau)"
+
+#~ msgid "title"
+#~ msgstr "titel"
+
+#~ msgid ""
+#~ "Unknown value provided for modelType, possible values: `alternative`, "
+#~ "`null`"
+#~ msgstr ""
+#~ "Onbekende waarde gegeven voor modelType, mogelijke waarden: "
+#~ "`alternatief`, `null`"
+
+#~ msgid "We need at least one predictor, or an intercept to make a formula"
+#~ msgstr ""
+#~ "We hebben minstens één predictor of een intercept nodig om een formule te "
+#~ "maken"
+
+#~ msgid "Null model includes %s"
+#~ msgstr "Nulmodel bevat %s"
+
+#~ msgid "Casewise Diagnostics"
+#~ msgstr "Gevalswijze Diagnostieken"
+
+#~ msgid "Predicted Group"
+#~ msgstr "Voorspelde Groep"
+
+#~ msgid "Studentized Residual"
+#~ msgstr "Gestudentiseerd Residu"
+
+#~ msgid "Cook's Distance"
+#~ msgstr "Cook's Afstand"
+
+#~ msgid "Null model contains nuisance parameters: %s"
+#~ msgstr "Nulmodel bevat ruisparameters: %s"
+
+#~ msgid "Residual plots"
+#~ msgstr "Residugrafieken"
+
+#~ msgid "Normal Q-Q Plots: Standardized Residuals"
+#~ msgstr "Normale Q-Q Plots: Gestandaardiseerde Residuals"
+
+#~ msgid "H%s"
+#~ msgstr "H%s"
+
+#~ msgid "Theoretical Quantiles"
+#~ msgstr "Theoretische Kwantielen"
+
+#~ msgid ""
+#~ "Standardized coefficients and collinearity statistics can only be "
+#~ "computed for continuous predictors."
+#~ msgstr ""
+#~ "Gestandaardiseerde coëfficiënten en collineariteitsstatistieken kunnen "
+#~ "alleen voor continue voorspellers berekend worden."
+
+#~ msgid "residuals include missing values"
+#~ msgstr "residuen bevatten ontbrekende waarden"
+
+#~ msgid "requires vector of residuals"
+#~ msgstr "vereist vector van residuen"
+
+#~ msgid "there are aliased coefficients in the model"
+#~ msgstr "er zijn aliased coëfficiënten in het model"
+
+#~ msgid "No intercept: vifs may not be sensible."
+#~ msgstr "Geen intercept: vifs zijn misschien niet verstandig."
+
+#~ msgid "model contains fewer than 2 terms"
+#~ msgstr "model bevat minder dan 2 termen"
+
+#~ msgid "no terms in scope"
+#~ msgstr "geen termen in scope"
+
+#~ msgid "no terms in scope for adding to object"
+#~ msgstr "geen termen in scope voor toevoegen object"
+
+#~ msgid "'use.start' cannot be used with R's version of 'glm'"
+#~ msgstr "'use.start' kan niet worden gebruikt met R's versie van 'glm'"
+
+#~ msgid "AIC is not defined for this model, so 'stepAIC' cannot proceed"
+#~ msgstr ""
+#~ "AIC is niet gedefinieerd voor dit model, hierdoor kan 'stepAIC' niet "
+#~ "worden voortgezet"
+
+#~ msgid "AIC is -infinity for this model, so 'stepAIC' cannot proceed"
+#~ msgstr ""
+#~ "AIC is -oneindig voor dit model, dus 'stepAIC' kan niet worden voortgezet"
+
+#~ msgid "0 df terms are changing AIC"
+#~ msgstr "0 vg termen veranderen AIC"
+
+#~ msgid "number of rows in use has changed: remove missing values?"
+#~ msgstr ""
+#~ "aantal rijen in gebruik is veranderd: verwijder ontbrekende waarden?"
+
+#~ msgid "AIC undefined for REML fit"
+#~ msgstr "AIC niet gedefinieerd voor REML fit"
+
+#~ msgid "% Correct"
+#~ msgstr "%s Correct"
+
+#~ msgid "%s%% bca* CI"
+#~ msgstr "%s%% bca* CI"
+
+#~ msgid "Bias corrected accelerated"
+#~ msgstr "Onzuiverheid gecorrigeerd versneld"
+
+#~ msgid "Factors are omitted, as no meaningful information can be shown."
+#~ msgstr ""
+#~ "Factoren worden weggelaten, omdat er geen zinvolle informatie kan worden "
+#~ "weergegeven."

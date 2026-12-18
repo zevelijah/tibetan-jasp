@@ -28,6 +28,8 @@
 #include <map>
 #include "version.h"
 
+namespace Json { class Value; }
+
 /**
  * @brief 		A minimal class for reporting the list active modules, to be used by `loadModules`.
   *
@@ -44,18 +46,21 @@ public:
 		bool			common	= false,
 						bundled	= false;
 		BundleVersion	version;
+		Version			minJaspVersion;
 
 	};
 
 	static std::vector<ModuleInfo> getAllAvailableModules();
 
 	static std::vector<ModuleInfo> getModules();
+	static std::vector<std::string> missingDefaultModules();
 
 	static std::map<std::string, std::string> getInstalledModuleVersions();
 
 private:
 
-	static void parseModuleInfo(const std::string& path, ModuleInfo& info);
+	static void			parseModuleInfo(const std::string& path, ModuleInfo& info);
+	static std::string	_versionAsString(const Json::Value& version);
 
 	static const std::string settingsPath;
 

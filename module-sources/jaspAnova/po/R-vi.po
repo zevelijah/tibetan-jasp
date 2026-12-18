@@ -1,0 +1,1153 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: jaspAnova 0.19.2\n"
+"POT-Creation-Date: 2026-11-28 02:38\n"
+"PO-Revision-Date: 2026-09-24 03:51+0000\n"
+"Last-Translator: quocthinh1709 <hqthinh@outlook.com>\n"
+"Language-Team: Vietnamese <https://hosted.weblate.org/projects/jasp/"
+"jaspanova-r/vi/>\n"
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 2026.10.dev0\n"
+
+msgid ""
+"The WLS weights contain negative and/or zero values.<br><br>(only positive "
+"WLS weights allowed)."
+msgstr ""
+"Các trọng số WLS chứa giá trị âm và/hoặc bằng 0.<br><br>(chỉ chấp nhận trọng "
+"số WLS là số dương)."
+
+msgid ""
+"Singular fit encountered; one or more predictor variables are a linear "
+"combination of other predictor variables"
+msgstr ""
+"Gặp phải hiện tượng khớp đơn trị; một hoặc nhiều biến dự đoán (biến độc lập) "
+"là tổ hợp tuyến tính của các biến dự đoán khác"
+
+msgid ""
+"Residual sum of squares is 0; this might be due to extremely low variance of "
+"your dependent variable"
+msgstr ""
+"Tổng bình phương phần dư bằng 0; điều này có thể do phương sai của biến phụ "
+"thuộc quá nhỏ"
+
+msgid "An error occurred while computing the ANOVA: %s"
+msgstr "Đã xảy ra lỗi khi tính toán phân tích phương sai ANOVA: %s"
+
+msgid ""
+"Your design contains empty cells. Please try a different type of sum of "
+"squares or remove an interaction effect from the model."
+msgstr ""
+"Thiết kế có các ô trống. Hãy thử loại tổng bình phương khác hoặc loại bỏ một "
+"tương tác trong mô hình."
+
+msgid ""
+"The Welch correction could not be computed because '%1$s' has zero variance "
+"after grouping on the following level(s) of '%2$s': %3$s"
+msgstr ""
+"Không thể tính hiệu chỉnh Welch vì biến '%1$s' có phương sai bằng 0 sau khi "
+"nhóm theo cấp độ '%2$s': %3$s"
+
+msgid ""
+"Due to empty cells in the design, only %1$s of %2$s effects are estimable."
+msgstr ""
+"Vì có ô trống trong thiết kế, chỉ %1$s của %2$s hiệu ứng là ước tính được."
+
+#, fuzzy
+msgid ""
+"Some higher-order interaction effects cannot be assessed and are therefore "
+"omitted."
+msgstr ""
+"Một số hiệu ứng tương tác bậc cao không được hỗ trợ bởi dữ liệu và do đó bị "
+"bỏ qua."
+
+msgid "ANOVA"
+msgstr "ANOVA (Phân tích phương sai)"
+
+msgid "ANCOVA"
+msgstr "ANCOVA (Phân tích hiệp phương sai)"
+
+msgid "Homogeneity Correction"
+msgstr "Hiệu chỉnh tính đồng nhất"
+
+msgid "Cases"
+msgstr "Trường hợp"
+
+msgid "Sum of Squares"
+msgstr "Tổng bình phương"
+
+msgid "df"
+msgstr "df"
+
+msgid "Mean Square"
+msgstr "Trung bình của bình phương"
+
+msgid "F"
+msgstr "F"
+
+msgid "p"
+msgstr "p"
+
+msgid "VS-MPR%s"
+msgstr "VS-MPR%s (Tỷ lệ p tối đa theo Vovk–Sellke)"
+
+msgid "%s%% CI for η²"
+msgstr "Khoảng tin cậy %s%% cho η²"
+
+msgid "Lower"
+msgstr "Giới hạn dưới"
+
+msgid "Upper"
+msgstr "Giới hạn trên"
+
+msgid "%s%% CI for η²ₚ"
+msgstr "Khoảng tin cậy %s%% cho η²ₚ"
+
+msgid "%s%% CI for ω²"
+msgstr "Khoảng tin cậy %s%% cho ω²"
+
+msgid "%s%% CI for ω²ₚ"
+msgstr "Khoảng tin cậy %s%% cho ω²ₚ"
+
+msgid ""
+"The Brown-Forsythe and Welch corrections are only available for one-way ANOVA"
+msgstr ""
+"Hiệu chỉnh Brown–Forsythe và Welch chỉ áp dụng cho phân tích phương sai một "
+"chiều (one-way ANOVA)"
+
+msgid "Contrast Tables"
+msgstr "Bảng đối chiếu"
+
+msgid "%1$s Contrast - %2$s"
+msgstr "%1$s Đối chiếu - %2$s"
+
+msgid ""
+"Insufficient data to estimate full model/contrasts. Likely empty cells in "
+"between-subjects design (i.e., bad data structure)"
+msgstr ""
+"Không đủ dữ liệu để ước lượng đầy đủ mô hình hoặc các đối chiếu. Có thể có "
+"các ô trống trong thiết kế giữa các đối tượng (tức là cấu trúc dữ liệu không "
+"phù hợp)"
+
+msgid "Please specify an additional contrast."
+msgstr "Vui lòng chỉ định thêm một đối chiếu."
+
+msgid "Wrong number of custom contrast matrix rows."
+msgstr "Số hàng của ma trận đối chiếu tùy chỉnh không đúng."
+
+msgid "Please specify non-zero contrast weights."
+msgstr "Vui lòng chỉ định trọng số đối chiếu khác 0."
+
+msgid "Post Hoc Tests"
+msgstr "Kiểm định hậu nghiệm (Post Hoc)"
+
+msgid "Standard (HSD)"
+msgstr "Kiểm định tiêu chuẩn (HSD)"
+
+msgid "Standard"
+msgstr "Tiêu chuẩn"
+
+msgid "Results are averaged over the levels of: %s"
+msgstr "Kết quả được tính trung bình trên các mức của biến: %s"
+
+msgid "Some parameters were not estimable due to missingness."
+msgstr "Một số tham số không thể ước lượng được do dữ liệu bị thiếu."
+
+msgid "Mean Difference and Cohen's d estimates"
+msgstr "Chênh lệch trung bình và Ước lượng d của Cohen"
+
+msgid "Mean Difference estimates"
+msgstr "Ước lượng Chênh lệch trung bình"
+
+#, fuzzy
+msgid ""
+"Bootstrapping based on %1$s replicates. %2$s are based on the median of the "
+"bootstrap distribution."
+msgstr ""
+"Ước lượng Chênh lệch Trung bình được dựa trên trung vị của phân phối "
+"bootstrap."
+
+msgid "Bias corrected accelerated."
+msgstr "Khoảng tin cậy hiệu chỉnh sai số và gia tốc."
+
+msgid "Bootstrapping Post Hoc Test"
+msgstr "Kiểm định hậu nghiệm sử dụng phương pháp bootstrap"
+
+msgid ""
+"Some confidence intervals could not be computed.\n"
+"Possibly too few bootstrap replicates."
+msgstr ""
+"Một số khoảng tin cậy không thể được tính toán.\n"
+"Có thể do số lần lặp bootstrap quá ít."
+
+msgid "Games-Howell"
+msgstr "Kiểm định Games–Howell"
+
+msgid "Games-Howell Post Hoc Comparisons - %s"
+msgstr "So sánh hậu nghiệm Games–Howell - %s"
+
+msgid "Comparison"
+msgstr "So sánh"
+
+msgid "Mean Difference"
+msgstr "Chênh lệch trung bình"
+
+msgid "%.0f%% CI for Mean Difference"
+msgstr "Khoảng tin cậy %.0f%% cho chênh lệch trung bình"
+
+msgid "p<sub>tukey</sub>"
+msgstr "p<sub>Tukey</sub>"
+
+msgid "Results based on uncorrected means."
+msgstr "Kết quả dựa trên giá trị trung bình chưa hiệu chỉnh."
+
+msgid "Dunnett"
+msgstr "Kiểm định Dunnett"
+
+msgid "Dunnett Post Hoc Comparisons - %s"
+msgstr "So sánh hậu nghiệm Dunnett - %s"
+
+msgid "%s%% CI for Mean Difference"
+msgstr "Khoảng tin cậy %s%% cho chênh lệch trung bình"
+
+msgid "p<sub>Dunnett</sub>"
+msgstr "p<sub> Dunnett </sub>"
+
+msgid ""
+"Confidence interval is too narrow, please select a different confidence "
+"level."
+msgstr "Khoảng tin cậy quá hẹp, vui lòng chọn mức tin cậy khác."
+
+msgid "Assumption Checks"
+msgstr "Kiểm tra giả định"
+
+msgid "Test for Equality of Variances (Levene's)"
+msgstr "Kiểm định độ đồng nhất phương sai (Levene)"
+
+msgid "df1"
+msgstr "df1 (bậc tự do thứ nhất)"
+
+msgid "df2"
+msgstr "df2 (bậc tự do thứ hai)"
+
+msgid ""
+"F-value equal to zero indicating perfect fit.<br><br>(Levene's tests on an "
+"essentially perfect fit are unreliable)"
+msgstr ""
+"Giá trị F bằng 0 cho thấy mô hình khớp hoàn hảo.<br><br>(Kiểm định Levene "
+"trong trường hợp mô hình gần như khớp hoàn hảo là không đáng tin cậy)"
+
+msgid "Marginal Means"
+msgstr "Trung bình biên"
+
+msgid "Bootstrapping Marginal Means"
+msgstr "Lấy mẫu bootstrap trung bình biên"
+
+msgid ""
+"Some confidence intervals could not be computed. Possibly too few bootstrap "
+"replicates."
+msgstr ""
+"Một số khoảng tin cậy không thể được tính. Có thể do số lần lặp bootstrap "
+"quá ít."
+
+msgid "Bootstrapping based on %s replicates."
+msgstr "Lấy mẫu bootstrap dựa trên %s lần lặp."
+
+msgid "Simple Main Effects"
+msgstr "Hiệu ứng chính đơn giản"
+
+msgid "Simple Main Effects - %s"
+msgstr "Hiệu ứng chính đơn giản - %s"
+
+msgid "Level of %s"
+msgstr "Mức của %s"
+
+msgid "Not enough observations in cells %s."
+msgstr "Không đủ quan sát trong các ô %s."
+
+msgid "Kruskal-Wallis Test"
+msgstr "Kiểm định Kruskal-Wallis"
+
+msgid "Factor"
+msgstr "Nhân tố"
+
+msgid "Statistic"
+msgstr "Thống kê"
+
+msgid "Rank %s"
+msgstr "Thứ hạng %s"
+
+msgid "%1$i%% CI for Rank %2$s"
+msgstr "Khoảng tin cậy %1$i%% cho thứ hạng %2$s"
+
+#, fuzzy
+msgid ""
+"Tests are conducted separately for each factor, without accounting for the "
+"other factors or covariates."
+msgstr ""
+"Các kiểm định được thực hiện riêng biệt cho từng biến, mà không xét đến ảnh "
+"hưởng đa biến."
+
+msgid "Dunn"
+msgstr "Kiểm định Dunn"
+
+msgid "Dunn's Post Hoc Comparisons - %s"
+msgstr "So sánh hậu nghiệm Dunn - %s"
+
+msgid "W<sub>i</sub>"
+msgstr "W<sub>i</sub>"
+
+msgid "W<sub>j</sub>"
+msgstr "W<sub>j</sub>"
+
+msgid "r<sub>rb</sub>"
+msgstr "r<sub>rb</sub> (hệ số tương quan thứ hạng r)"
+
+msgid "p<sub>Bonf</sub>"
+msgstr "p<sub>Bonf</sub> (Giá trị p hiệu chỉnh Bonferroni)"
+
+msgid "p<sub>Holm</sub>"
+msgstr "p<sub>Holm</sub>"
+
+msgid "Rank-biserial correlation based on individual Mann-Whitney tests."
+msgstr ""
+"Tương quan thứ hạng nhị phân được tính dựa trên từng kiểm định Mann–Whitney "
+"riêng biệt."
+
+msgid ""
+"Error while loading data. Please verify your repeated measures observations."
+msgstr "Lỗi khi tải dữ liệu. Vui lòng kiểm tra các quan sát đo lặp của bạn."
+
+msgid ""
+"Data set too big for univariate follow-up test. Try unselecting \"Pool error "
+"term for follow-up tests\" in the Model tab."
+msgstr ""
+"Tập dữ liệu quá lớn cho univariate follow-up test. Hãy bỏ chọn “Pool error "
+"term for follow-up tests” trong thẻ Model."
+
+msgid ""
+"Some parameters are not estimable, most likely due to empty cells of the "
+"design."
+msgstr ""
+"Một số tham số không thể ước lượng (not estimable), nhiều khả năng do có ô "
+"trống trong thiết kế (empty cells of the design)."
+
+msgid "Greenhouse-Geisser"
+msgstr "Hiệu chỉnh Greenhouse–Geisser"
+
+msgid "Huynh-Feldt"
+msgstr "Hiệu chỉnh Huynh–Feldt"
+
+msgid "None"
+msgstr "Không"
+
+msgid "Between Subjects Effects"
+msgstr "Hiệu ứng giữa các đối tượng"
+
+msgid "%s<sub>G</sub>"
+msgstr "%s<sub>G</sub>"
+
+msgid "Within Subjects Effects"
+msgstr "Hiệu ứng nội bộ của các đối tượng"
+
+msgid "Sphericity Correction"
+msgstr "Hiệu chỉnh hình cầu"
+
+msgid "Sphericity corrections not available for factors with 2 levels."
+msgstr "Hiệu chỉnh hình cầu không khả dụng với các yếu tố có 2 mức độ."
+
+msgid ""
+"Mauchly's test of sphericity indicates that the assumption of sphericity is "
+"violated (p < .05)."
+msgstr ""
+"Kiểm định Mauchly về tính cầu phương cho thấy giả định tính cầu phương bị vi "
+"phạm (p < 0,05)."
+
+msgid ""
+"Cannot perform homogeneity tests because there are no between subjects "
+"factors specified."
+msgstr ""
+"Không thể thực hiện kiểm định đồng nhất vì chưa chỉ định yếu tố giữa các đối "
+"tượng."
+
+msgid "Test of Sphericity"
+msgstr "Kiểm định tính cầu phương"
+
+msgid "Mauchly's W"
+msgstr "W của Mauchly"
+
+msgid "Approx. %s"
+msgstr "Xấp xỉ %s"
+
+msgid "p-value"
+msgstr "Giá trị p"
+
+msgid "Greenhouse-Geisser %s"
+msgstr "Greenhouse-Geisser %s"
+
+msgid "Huynh-Feldt %s"
+msgstr "Huynh-Feldt %s"
+
+msgid "Lower Bound %s"
+msgstr "Giới hạn dưới %s"
+
+msgid ""
+"Cannot perform sphericity tests because there are only two levels of the RM "
+"factor, or because the SSP matrix is singular."
+msgstr ""
+"Không thể thực hiện kiểm định tính cầu phương vì yếu tố đo lặp (RM) chỉ có "
+"hai mức, hoặc vì ma trận SSP bị suy biến."
+
+msgid ""
+"%s corrected p-values are not appropriate for repeated measures post-hoc "
+"tests (Maxwell, 1980; Field, 2012)."
+msgstr ""
+"Các giá trị p đã hiệu chỉnh theo %s không phù hợp cho kiểm định hậu nghiệm "
+"trong thiết kế đo lặp (Maxwell, 1980; Field, 2012)."
+
+msgid "Bootstrapping based on %s successful replicates."
+msgstr "Phép lặp bootstrap được thực hiện dựa trên %s lần lặp thành công."
+
+msgid "Nonparametrics"
+msgstr "Phi tham số"
+
+msgid "Friedman Test"
+msgstr "Kiểm định Friedman"
+
+msgid "Χ²<sub>F</sub>"
+msgstr "Χ²<sub>F</sub>"
+
+msgid "Kendall's W"
+msgstr "W của Kendall"
+
+#, fuzzy
+msgid "Please specify appropriate terms for the Friedman test."
+msgstr "Vui lòng chỉ định các thuật ngữ phù hợp cho kiểm định Friedman/Durbin."
+
+msgid ""
+"Not an unreplicated complete block design. The Friedman test is only "
+"available as an alternative to one-way RM ANOVA."
+msgstr ""
+"Không phải thiết kế khối hoàn chỉnh không lặp (không lặp trong khối). Kiểm "
+"định Friedman chỉ dùng như phương án thay thế cho ANOVA đo lặp một nhân tố."
+
+#, fuzzy
+msgid ""
+"Tests are conducted over all subjects, without accounting for between "
+"subjects factors or covariates."
+msgstr ""
+"Các kiểm định được thực hiện riêng biệt cho từng biến, mà không xét đến ảnh "
+"hưởng đa biến."
+
+msgid "Conover Test"
+msgstr "Kiểm định Conover"
+
+msgid "Conover's Post Hoc Comparisons - %s"
+msgstr "So sánh hậu nghiệm của Conover - %s"
+
+msgid "T-Stat"
+msgstr "Giá trị T"
+
+msgid "Grouped by %s."
+msgstr "Phân nhóm theo %s."
+
+msgid "Rank-biserial correlation based on individual signed-rank tests."
+msgstr "Tương quan phân hạng nhị phân dựa trên kiểm định xếp hạng."
+
+msgid "Moderator factors must also appear in the model terms!"
+msgstr "Biến điều tiết cũng phải xuất hiện trong các thuật ngữ mô hình!"
+
+msgid "Infinity found in repeated measures cells."
+msgstr "Phát hiện giá trị vô cực trong các ô đo lặp lại."
+
+msgid "Number of observations is < %s in repeated measures cells"
+msgstr "Số lượng các quan sát là < %s trong các ô đo lường lặp lại"
+
+msgid "The variance in the repeated measures cells is 0."
+msgstr "Phương sai trong các ô đo lường lặp lại là 0."
+
+msgid "Duplicate variables encountered in repeated measures cells, %s"
+msgstr "Các biến trùng lặp gặp phải trong các ô đo lường lặp lại, %s"
+
+msgid "Duplicate variables encountered in %s"
+msgstr "Phát hiện các biến trùng lặp trong %s"
+
+msgid "Duplicate participant column added to model terms, %s"
+msgstr ""
+"Cột đối tượng tham gia trùng lặp đã được thêm vào các thành phần của mô "
+"hình, %s"
+
+msgid ""
+"The interaction effect of %1$s has no observations for the combination(s): "
+"%2$s. Please adjust the model and remove any interactions with missing cells"
+msgstr ""
+"Hiệu ứng tương tác của %1$s không có quan sát nào cho (các) tổ hợp: %2$s. "
+"Vui lòng điều chỉnh mô hình và loại bỏ các tương tác có ô dữ liệu bị thiếu."
+
+msgid ""
+"The interaction effect of %1$s has no observations for the combination(s): "
+"%2$s. Only the first 10 missing combinations are shown. Please adjust the "
+"model and remove any interactions with missing cells"
+msgstr ""
+
+msgid "Bayes factor is undefined -- all effects are specified as nuisance."
+msgstr ""
+"Hệ số Bayes chưa được xác định -- tất cả các hiệu ứng đều được coi là nhiễu."
+
+msgid "Null model"
+msgstr "Mô hình rỗng"
+
+msgid "Null model (incl. %s)"
+msgstr "Mô hình rỗng (bao gồm %s)"
+
+msgid "Computing Bayes factors"
+msgstr "Đang tính các hệ số Bayes"
+
+msgid ""
+"The Laplace approximation is faster but also less accurate than the "
+"automatic method. This is fine when exploring the data and obtaining a rough "
+"estimate. However, we recommend using the automatic integration method to "
+"obtain the final results."
+msgstr ""
+"Phép xấp xỉ Laplace nhanh hơn nhưng kém chính xác hơn phương pháp tự động. "
+"Điều này phù hợp khi khám phá dữ liệu và thu được các ước lượng sơ bộ. Tuy "
+"nhiên, chúng tôi khuyến nghị sử dụng phương pháp tích phân tự động để thu "
+"được kết quả cuối cùng."
+
+msgid "The Laplace approximation does not always provide an error estimate."
+msgstr ""
+
+msgid ""
+"Bayes factor could not be computed for model: %1$s.\n"
+"The error message was: %2$s."
+msgstr ""
+
+msgid ""
+"All models include %s, and random slopes for all repeated measures factors."
+msgstr ""
+
+msgid "Random slopes for repeated measures factors are excluded."
+msgstr ""
+
+msgid "All models include %s."
+msgstr ""
+
+msgid "Analysis of Effects - %s"
+msgstr "Phân tích hiệu ứng - %s"
+
+msgid "Analysis of Effects"
+msgstr "Phân tích hiệu ứng"
+
+msgid "Log(BF<sub>incl</sub>)"
+msgstr ""
+
+msgid "BF<sub>excl</sub>"
+msgstr ""
+
+msgid "BF<sub>incl</sub>"
+msgstr ""
+
+msgid "Effects"
+msgstr "Hiệu ứng"
+
+msgid "P(incl)"
+msgstr ""
+
+msgid "P(excl)"
+msgstr ""
+
+msgid "P(incl|data)"
+msgstr ""
+
+msgid "P(excl|data)"
+msgstr ""
+
+msgid ""
+"Compares models that contain the effect to equivalent models stripped of the "
+"effect. Higher-order interactions are excluded. Analysis suggested by "
+"Sebastiaan Math%st."
+msgstr ""
+
+msgid ""
+"Some Bayes factors could not be calculated. Inclusion probabilities and "
+"Bayes factors are calculated while excluding these models. The results may "
+"be uninterpretable!"
+msgstr ""
+
+msgid "Model Comparison"
+msgstr "So sánh mô hình"
+
+msgid "BF<sub>M</sub>"
+msgstr ""
+
+msgid "BF<sub>10</sub>"
+msgstr ""
+
+msgid "BF<sub>01</sub>"
+msgstr ""
+
+msgid "Log(BF<sub>M</sub>)"
+msgstr ""
+
+msgid "Log(BF<sub>10</sub>)"
+msgstr ""
+
+msgid "Models"
+msgstr "Mô hình"
+
+msgid "P(M)"
+msgstr ""
+
+msgid "P(M|data)"
+msgstr "P(M|dữ liệu)"
+
+msgid "error %%"
+msgstr "lỗi %%"
+
+msgid ""
+"<b><em>Warning.</em></b> Some Bayes factors could not be calculated. Multi "
+"model inference is carried out while excluding these models. The results may "
+"be uninterpretable!"
+msgstr ""
+
+msgid "Model Averaged Posterior Summary"
+msgstr "Tóm tắt trung bình hóa hậu nghiệm theo mô hình"
+
+msgid "%s%% Credible Interval"
+msgstr ""
+
+msgid "Variable"
+msgstr "Biến"
+
+msgid "Level"
+msgstr ""
+
+msgid "Mean"
+msgstr "Trung bình"
+
+msgid "SD"
+msgstr "Độ lệch chuẩn"
+
+msgid "Intercept"
+msgstr "Hệ số chặn"
+
+msgid "Model Averaged R%s"
+msgstr "Trung bình hóa mô hình R%s"
+
+msgid "<b><em>Warning: sampling issues encountered!</em></b>"
+msgstr ""
+
+msgid "Affected model"
+msgstr ""
+
+msgid "%% useful samples"
+msgstr ""
+
+msgid "Useful samples"
+msgstr ""
+
+msgid "Total samples drawn"
+msgstr ""
+
+msgid ""
+"For some affected models, more than 75%% of the posterior samples failed, or "
+"fewer than 1000 samples remained for subsequent results. All model-averaged "
+"output may be biased and uninterpretable. Check the model specification and "
+"data for any odd patterns."
+msgstr ""
+
+msgid "<b><em>Warning.</em></b>"
+msgstr ""
+
+msgid "Model Averaged Posterior Distributions"
+msgstr ""
+
+msgid "Posterior distribution"
+msgstr ""
+
+msgid ""
+"Could not plot posterior distribution. Check if an error occurred for models "
+"including this parameter."
+msgstr ""
+
+msgid "Density"
+msgstr "Mật độ"
+
+msgid "Model Averaged Q-Q Plot"
+msgstr ""
+
+msgid "Model Averaged Posterior R%s"
+msgstr ""
+
+msgid ""
+"The posterior odds have been corrected for multiple testing by fixing to 0.5 "
+"the prior probability that the null hypothesis holds across all comparisons "
+"(Westfall, Johnson, & Utts, 1997). Individual comparisons are based on the "
+"default t-test with a Cauchy (0, r = 1/sqrt(2)) prior. The \"U\" in the "
+"Bayes factor denotes that it is uncorrected."
+msgstr ""
+
+#, fuzzy
+msgid "Post Hoc Comparisons - %s"
+msgstr "So sánh hậu nghiệm Dunn - %s"
+
+msgid "Prior Odds"
+msgstr ""
+
+msgid "Posterior Odds"
+msgstr ""
+
+msgid ""
+"The repeated measures cell %s has labels that are not numbers. Set its type "
+"to Scale in the data, so that its values are used."
+msgstr ""
+
+msgid "Descriptives"
+msgstr ""
+
+msgid "Descriptives - %s"
+msgstr ""
+
+msgid "N"
+msgstr ""
+
+msgid "SE"
+msgstr ""
+
+msgid "Coefficient of variation"
+msgstr ""
+
+msgid ""
+"Some combinations of factors are not observed and hence omitted (%1$g out of "
+"%2$g combinations are unobserved)."
+msgstr ""
+
+msgid "Descriptives plots"
+msgstr ""
+
+msgid "Descriptives Plot"
+msgstr ""
+
+msgid "Bar plots"
+msgstr ""
+
+msgid "Bar Plot"
+msgstr ""
+
+msgid "Raincloud plots"
+msgstr ""
+
+msgid "Dependent"
+msgstr ""
+
+msgid "Sampling posteriors"
+msgstr ""
+
+msgid ""
+"All predictions had zero variance. Check the predictors/DV for anomalies or "
+"increase the number of posterior samples."
+msgstr ""
+"Tất cả các giá trị dự đoán đều có phương sai bằng 0. Vui lòng kiểm tra các "
+"biến dự báo hoặc biến phụ thuộc để phát hiện bất thường, hoặc tăng số lượng "
+"mẫu hậu nghiệm."
+
+msgid "Showing the best %1$d out of %2$d models."
+msgstr "Hiển thị %1$d mô hình tốt nhất trong tổng số %2$d mô hình."
+
+msgid "The following error occured in BayesFactor::enumerateGeneralModels: %s"
+msgstr "Lỗi sau đã xảy ra trong BayesFactor::enumerateGeneralModels: %s"
+
+msgid "Single Model Inference"
+msgstr "Suy luận từ một mô hình duy nhất"
+
+msgid ""
+"Error in single model inference:\n"
+"%s"
+msgstr ""
+"Lỗi trong quá trình suy luận từ mô hình duy nhất:\n"
+"%s"
+
+msgid "Single Model Posterior Summary"
+msgstr "Tóm tắt hậu nghiệm của mô hình duy nhất"
+
+msgid "Single Model Posterior Distributions"
+msgstr "Phân phối hậu nghiệm của mô hình duy nhất"
+
+msgid "Q-Q Plot"
+msgstr "Biểu đồ Q–Q"
+
+msgid "Posterior R%s"
+msgstr "Hậu nghiệm R%s"
+
+msgid "Single Model R%s"
+msgstr "Mô hình duy nhất R%s"
+
+msgid "Estimate"
+msgstr "Ước lượng"
+
+msgid "t"
+msgstr "t"
+
+msgid "Cohen's d"
+msgstr "Cohen's d (Chỉ số hiệu ứng Cohen)"
+
+msgid "%s%% CI for Cohen's d"
+msgstr "Khoảng tin cậy %s%% cho chỉ số Cohen’s d"
+
+msgid ""
+"Cohen's d is based on contrast weights rescaled so that the absolute weights "
+"sum to 2; it is therefore not affected by the scale of the specified weights."
+msgstr ""
+
+msgid "%1$s Contrast Coefficients - %2$s"
+msgstr "%1$s Hệ số Đối chiếu - %2$s"
+
+msgid "Post Hoc Comparisons -"
+msgstr ""
+
+msgid "Bootstrapped Post Hoc Comparisons -"
+msgstr ""
+
+msgid "%1$s%% bca%2$s CI"
+msgstr ""
+
+msgid "bias"
+msgstr ""
+
+#, fuzzy
+msgid "p<sub>Tukey</sub>"
+msgstr "p<sub>Tukey</sub>"
+
+#, fuzzy
+msgid "p<sub>Scheffe</sub>"
+msgstr "p<sub>bonf</sub> (Giá trị p hiệu chỉnh Bonferroni)"
+
+#, fuzzy
+msgid "p<sub>Sidak</sub>"
+msgstr "W<sub>i</sub>"
+
+#, fuzzy
+msgid "p<sub>BH</sub>"
+msgstr "p<sub>Bonf</sub> (Giá trị p hiệu chỉnh Bonferroni)"
+
+msgid "P-value adjusted for comparing a family of %s estimates."
+msgstr ""
+
+msgid ""
+"P-value and confidence intervals adjusted for comparing a family of %1$s "
+"estimates (confidence intervals corrected using the %2$s method)."
+msgstr ""
+
+msgid ""
+"P-value and confidence intervals adjusted for comparing a family of %1$s "
+"estimates (ci for mean difference corrected using the %2$s method; ci for "
+"effect size corrected using the Bonferroni method)."
+msgstr ""
+
+msgid "The p-value correction is not affected by the bootstrap."
+msgstr ""
+
+msgid "Marginal Means -"
+msgstr ""
+
+msgid "Bootstrapped Marginal Means -"
+msgstr ""
+
+msgid "Marginal Mean"
+msgstr ""
+
+msgid "95%% bca%s CI"
+msgstr ""
+
+msgid ""
+"Marginal Means estimate is based on the median of the bootstrap distribution."
+msgstr ""
+
+msgid "95%% CI for Mean Difference"
+msgstr ""
+
+msgid "Bonferroni CI adjustment"
+msgstr ""
+
+msgid "Sidak CI adjustment"
+msgstr ""
+
+msgid "Type I Sum of Squares"
+msgstr ""
+
+msgid "Type II Sum of Squares"
+msgstr ""
+
+msgid "Type III Sum of Squares"
+msgstr ""
+
+msgid "Order Restricted Hypotheses"
+msgstr ""
+
+msgid ""
+"Syntax error found in model %1$s.\n"
+"\n"
+"Some restrictions are duplicate!"
+msgstr ""
+
+msgid ""
+"There are errors in the restriction syntax for %s. The syntax could not be "
+"decoded!"
+msgstr ""
+
+msgid "Bootstrapping unrestricted model"
+msgstr ""
+
+msgid "Error in %1$s - Could not encode the model syntax! Error message: %2$s"
+msgstr ""
+
+msgid "Error in %1$s - Syntax error in the model! Error message: %2$s"
+msgstr ""
+
+msgid "Error in %1$s - Could not estimate the model! Error message: %2$s"
+msgstr ""
+
+msgid "Bootstrapping restricted models"
+msgstr ""
+
+msgid ""
+"Could not fit the unrestricted model. As a result, none of the restricted "
+"models could be estimated. Error message: %s."
+msgstr ""
+
+msgid ""
+"Could not obtain bootstrapping for the unrestricted model. As a result, "
+"bootstrapping for the restricted models could not be performed. Error "
+"message: %s."
+msgstr ""
+
+msgid "Could not fit any of the specified restricted models. Reason(s): %s"
+msgstr ""
+
+msgid "Unconstrained"
+msgstr ""
+
+msgid "Complement"
+msgstr ""
+
+msgid "Syntax information"
+msgstr ""
+
+msgid "Available coefficients for restriction syntax"
+msgstr ""
+
+msgid "Could not compute model comparison! Error message: %s"
+msgstr ""
+
+msgid "Model Comparison Table"
+msgstr ""
+
+msgid "Model"
+msgstr ""
+
+msgid "Log-likelihood"
+msgstr ""
+
+msgid "Penalty"
+msgstr ""
+
+msgid "GORIC"
+msgstr ""
+
+msgid "Weight"
+msgstr ""
+
+msgid "GORICA"
+msgstr ""
+
+msgid "Weights ratio"
+msgstr ""
+
+msgid ""
+"GORIC = Generalized Order-Restricted Information Criterion (Kuiper, "
+"Hoijtink, & Silvapulle, 2011)."
+msgstr ""
+
+msgid ""
+"GORICA = Generalized Order-Restricted Information Criterion Approximation."
+msgstr ""
+
+msgid ""
+"Weights ratios indicate the relative weight for each model against the "
+"\"%1$s\" model. %2$s"
+msgstr ""
+
+msgid "Could not compute weights!"
+msgstr ""
+
+msgid "Model '%s' cannot be a reference model as it is empty!"
+msgstr ""
+
+msgid "The following models were excluded: %s."
+msgstr ""
+
+msgid "Relative %s-Weights"
+msgstr ""
+
+msgid ""
+"Only one model in the comparison: Cannot compute relative weights matrix"
+msgstr ""
+
+msgid "vs."
+msgstr ""
+
+msgid "Coefficients Comparison"
+msgstr ""
+
+msgid "Coefficient"
+msgstr ""
+
+msgid "Coefficients differ from unconstrained model."
+msgstr ""
+
+msgid "Model Summary"
+msgstr ""
+
+msgid "Restriction Matrix"
+msgstr ""
+
+msgid "Left-hand side (lhs)"
+msgstr ""
+
+msgid "Right-hand side (rhs)"
+msgstr ""
+
+msgid "Coefficients"
+msgstr ""
+
+msgid "%s%% CI"
+msgstr ""
+
+msgid "Estimates based on %s successful bootstrap replicates."
+msgstr ""
+
+msgid "Could not compute table of coefficients. Error message: %s"
+msgstr ""
+
+msgid "Informative Hypothesis Tests"
+msgstr ""
+
+msgid "Hypothesis"
+msgstr ""
+
+msgid "Test"
+msgstr ""
+
+msgid "Test Statistic"
+msgstr ""
+
+msgid "Type %s"
+msgstr ""
+
+msgid "Could not compute the informative hypothesis tests. Error message: %s"
+msgstr ""
+
+msgid ""
+"H%1$s: All equality restrictions are active (==), H%2$s: At least one "
+"equality restriction is violated."
+msgstr ""
+
+msgid ""
+"H%1$s: All parameters are restricted to be equal (==), H%2$s: At least one "
+"inequality restriction is strictly true (>)."
+msgstr ""
+
+msgid ""
+"H%1$s: All restrictions are equalities (==), H%2$s: At least one inequality "
+"restriction is strictly true (>)."
+msgstr ""
+
+msgid ""
+"H%1$s: All restrictions hold, H%2$s: At least one restriction is violated."
+msgstr ""
+
+msgid ""
+"H%1$s: At least one restriction is false or active (==), H%2$s: All "
+"restrictions are strictly true (>)."
+msgstr ""
+
+msgid ""
+"No marginal means terms specified. Please, select model terms in the "
+"'Restricted Marginal Means' section."
+msgstr ""
+
+msgid "Could not compute the marginal means. Error message: %s"
+msgstr ""
+
+msgid "Results are averaged over the levels of: %s."
+msgstr ""
+
+msgid "Covariates (%s) held fixed at their mean values."
+msgstr ""
+
+msgid "MANOVA"
+msgstr ""
+
+msgid ""
+"The design matrix is not invertible. This might be due to collinear "
+"dependent variables."
+msgstr ""
+
+msgid ""
+"Results unavailable due to sample size (must be between 3 and 5000) or "
+"perfect correlations."
+msgstr ""
+
+msgid "Null model (incl. %s and random slopes)"
+msgid_plural "Null model (incl. %s, and random slopes)"
+msgstr[0] ""
+msgstr[1] ""
+
+#~ msgid "Factor: <em>%s</em>, contains fewer than two levels."
+#~ msgstr "Yếu tố: <em>%s</em>, chứa ít hơn hai cấp độ."
+
+#~ msgid "Factors: <em>%s</em>, contain fewer than two levels."
+#~ msgstr "Các yếu tố: <em>%s</em>, chứa ít hơn hai cấp độ."
+
+#~ msgid "The repeated measure: <em>%s</em>, contains infinite values."
+#~ msgstr ""
+#~ "Thang đo lặp (repeated measure): <em>%s</em>, chứa giá trị vô hạn "
+#~ "(infinite values)."
+
+#~ msgid "The repeated measures: <em>%s</em>, contain infinite values."
+#~ msgstr ""
+#~ "Các thang đo lặp (repeated measures): <em>%s</em>, chứa giá trị vô hạn "
+#~ "(infinite values)."
+
+#~ msgid "The covariate: <em>%s</em>, contains infinite values."
+#~ msgstr ""
+#~ "Covariate (biến đồng biến): <em>%s</em>, chứa giá trị vô hạn (infinite "
+#~ "values)."
+
+#~ msgid "The covariates: <em>%s</em>, contain infinite values."
+#~ msgstr ""
+#~ "Các covariate (biến đồng biến): <em>%s</em>, chứa giá trị vô hạn "
+#~ "(infinite values)."
+
+#~ msgid ""
+#~ "Please choose a name for the RM factors that differs from those for the "
+#~ "between subjects factors."
+#~ msgstr ""
+#~ "Vui lòng đặt tên cho các RM factors (yếu tố đo lặp) khác với tên của các "
+#~ "between-subjects factors (yếu tố giữa nhóm)."
+
+#~ msgid "Durbin Test"
+#~ msgstr "Kiểm định Durbin"
+
+#~ msgid "df num"
+#~ msgstr "df tử số"
+
+#~ msgid "df den"
+#~ msgstr "df mẫu số"
+
+#, fuzzy
+#~ msgid "p<sub>F</sub>"
+#~ msgstr "p<sub>F</sub>"

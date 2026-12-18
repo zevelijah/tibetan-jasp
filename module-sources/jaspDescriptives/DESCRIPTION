@@ -1,0 +1,34 @@
+Package: jaspDescriptives
+Type: Package
+Title: Descriptives Module for JASP
+Version: 0.98.1
+Date: 2026-04-07
+Author: JASP Team
+Website: jasp-stats.org
+Maintainer: JASP Team <info@jasp-stats.org>
+Description: Explore the data with tables and plots
+License: GPL (>= 2)
+Encoding: UTF-8
+Imports:
+  ggplot2,
+  ggrepel,
+  jaspBase,
+  jaspGraphs,
+  jaspTTests,
+  forecast,
+  flexplot,
+  ggrain,
+  ggh4x,
+  ggpp,
+  ggtext,
+  dplyr,
+  tidyplots,
+  ggpubr,
+  forcats,
+  patchwork
+Remotes:
+  jasp-stats/jaspBase,
+  jasp-stats/jaspGraphs,
+  jasp-stats/jaspTTests,
+  dustinfife/flexplot
+RoxygenNote: 7.3.3

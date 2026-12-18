@@ -103,15 +103,14 @@ if(WINDOWS)
   set_target_properties(JASP PROPERTIES OUTPUT_NAME "JASPDesktop") # https://github.com/jasp-stats/jasp-issues/issues/1030
 endif()
 
-if(INSTALL_R_MODULES AND NOT FLATPAK_USED)
+if(LOCAL_MODULES_BUILD AND NOT FLATPAK_USED)
+  add_dependencies(JASP ModulesBuild)
+elseif(INSTALL_R_MODULES AND NOT FLATPAK_USED)
   add_dependencies(JASP Modules)
-  if(NOT LINUX)
-    add_dependencies(JASPDesktopLib jags)
-  endif()
 endif()
 
-if(LOCAL_MODULES_BUILD)
-  add_dependencies(JASP ModulesBuild)
+if(INSTALL_R_MODULES AND NOT FLATPAK_USED AND NOT LINUX)
+  add_dependencies(JASPDesktopLib jags)
 endif()
 
 if(APPLE)
@@ -199,12 +198,18 @@ target_link_libraries(
 )
 
 target_link_libraries(JASPDesktopLib PRIVATE Qt::QmlPrivate) #Only qmlgcrescan.cpp uses Qt's private QML API
+target_link_libraries(JASPDesktopLib PRIVATE Qt6::QuickEffectsPrivate) #Only scriptnodeitem's type chooser uses the effects shadow (RectangularShadow)
 
 target_link_libraries(
     JASP
 	PUBLIC
     JASPDesktopLib
   )
+
+if(WINDOWS)
+  # AppContainer profile/SID/ACL/JobObject APIs in Desktop/utilities/wincontainermanager.cpp
+  target_link_libraries(JASPDesktopLib PRIVATE userenv advapi32)
+endif()
 
 if(APPLE)
   # Keychain backend in Desktop/auth/secretvault.cpp (SecItemAdd et al.)

@@ -1,0 +1,713 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: jaspDescriptives 0.18.3\n"
+"POT-Creation-Date: 2026-11-07 03:18\n"
+"PO-Revision-Date: 2026-06-04 12:01+0000\n"
+"Last-Translator: Mert Şişmanoğlu <me@mertsismanoglu.com>\n"
+"Language-Team: Turkish <https://hosted.weblate.org/projects/jasp/"
+"jaspdescriptives-r/tr/>\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.6\n"
+
+msgid "Time Series Plot"
+msgstr "Zaman Serisi Grafiği"
+
+msgid "Lag Plot"
+msgstr "Gecikme Grafiği"
+
+msgid ""
+"The specified lag, %1$s, is too large given the %2$s observations in the "
+"data. Please choose a smaller lag."
+msgstr ""
+"Belirtilen gecikme (%1$s), verideki %2$s gözlem için çok büyüktür. Lütfen "
+"daha küçük bir gecikme seçin."
+
+msgid "Autocorrelation Function"
+msgstr "Otokorelasyon Fonksiyonu"
+
+msgid "Partial Autocorrelation Function"
+msgstr "Kısmi Otokorelasyon Fonksiyonu"
+
+msgid "Descriptive Statistics"
+msgstr "Tanımlayıcı İstatistikler"
+
+msgid "Valid"
+msgstr "Geçerli"
+
+msgid "Missing"
+msgstr "Eksik(Yok)"
+
+msgid "Mean"
+msgstr "Ortalama"
+
+msgid "Std. Deviation"
+msgstr "Std. Sapma"
+
+msgid "Variance"
+msgstr "Varyans"
+
+msgid "Range"
+msgstr "Açıklık"
+
+msgid "Minimum"
+msgstr "Minimum"
+
+msgid "Maximum"
+msgstr "Maksimum"
+
+msgid "Start"
+msgstr "Başla"
+
+msgid "End"
+msgstr "Son"
+
+msgid "Lag 1 Autocorrelation"
+msgstr "Lag 1 Otokorelasyon"
+
+msgid "The time series data should be equally-spaced."
+msgstr "Zaman serisi verileri eşit aralıklarla olmalıdır."
+
+msgid "The time variable should have unique values only."
+msgstr "Zaman değişkeni yalnızca benzersiz değerlere sahip olmalıdır."
+
+msgid ""
+"The 'Time' variable has a date-like format, please filter by date instead."
+msgstr ""
+"'Time' değişkeni tarih benzeri bir biçime sahiptir, lütfen bunun yerine "
+"tarihe göre filtreleme yapın."
+
+msgid ""
+"The 'Time' variable is not in a date-like format (e.g., yyyy-mm-dd "
+"hh:mm:ss). Try to filter by time index instead."
+msgstr ""
+"'Time' değişkeni tarih benzeri bir biçimde değil (örn. yyyy-mm-dd hh:mm:ss). "
+"Bunun yerine zaman dizinine göre filtrelemeyi deneyin."
+
+msgid "'Start' must be in a date-like format (e.g., yyyy-mm-dd hh:mm:ss)."
+msgstr ""
+"'Başlangıç' tarih benzeri bir biçimde olmalıdır (örneğin, yyyy-aa-gg "
+"ss:dd:ss)."
+
+msgid "The 'Start' value of the filter should be before last observation."
+msgstr "Filtrenin 'Başlangıç' değeri son gözlemden önce olmalıdır."
+
+msgid "'End' must be in a date-like format (e.g., yyyy-mm-dd hh:mm:ss)."
+msgstr ""
+"'Son' tarih benzeri bir biçimde olmalıdır (örneğin, yyyy-aa-gg ss:dd:ss)."
+
+msgid ""
+"The 'End' value of the filter should be larger/later than the 'Start' value."
+msgstr "Filtrenin 'Bitiş' değeri 'Başlangıç' değerinden büyük/sonra olmalıdır."
+
+msgid ""
+"Autocorrelation could not be calculated for the selected observations. "
+"Select a longer complete range with varying values."
+msgstr ""
+
+msgid "Lag"
+msgstr "Gecikme"
+
+msgid "Association %s"
+msgstr "İlişki %s"
+
+msgid "Frequency Tables"
+msgstr "Frekans Tabloları"
+
+msgid "Correlation plots"
+msgstr "Korelasyon grafikleri"
+
+msgid "Correlation plot"
+msgstr "Korelasyon grafiği"
+
+msgid "Distribution Plots"
+msgstr "Dağılım Grafikleri"
+
+msgid "Boxplots"
+msgstr "Kutu grafikleri"
+
+msgid "Q-Q Plots"
+msgstr "Q-Q Grafikleri"
+
+msgid "Q-Q Plot"
+msgstr "Q-Q Grafiği"
+
+msgid "Plotting is not possible: Variable only contains NA!"
+msgstr "Çizim mümkün değil: Değişken sadece NA içeriyor!"
+
+msgid "Pie charts"
+msgstr "Pasta grafikleri"
+
+msgid "Stem and Leaf"
+msgstr "Dal ve yaprak"
+
+msgid "Scatter Plots"
+msgstr "Dağılım Grafikleri"
+
+msgid "Interval plots"
+msgstr "Aralık grafikleri"
+
+msgid "Dot Plots"
+msgstr "Nokta Grafikleri"
+
+msgid "Heatmaps"
+msgstr "Isı Haritaları"
+
+msgid "Pareto Plots"
+msgstr "Pareto Grafikleri"
+
+msgid "Frequency Plots"
+msgstr "Frekans Grafikleri"
+
+msgid "Likert Plots"
+msgstr "Likert Grafikleri"
+
+msgid ""
+"Excluded %1$i rows from the analysis that correspond to the missing values "
+"of the split-by variable %2$s"
+msgstr ""
+"Bölünmüş değişken %2$s'nin eksik değerlerine karşılık gelen %1$i satır "
+"analizi dışında tutuldu"
+
+msgid "%s%% Confidence Interval Mean"
+msgstr "%s%% Güven Aralığı Ortalaması"
+
+msgid "%s%% Confidence Interval Std. Dev."
+msgstr "%s%% Güven Aralığı Standart Sapması."
+
+msgid "%s%% Confidence Interval Variance"
+msgstr "%s%% Güven Aralığı Varyansı"
+
+msgid "Upper"
+msgstr "Üst"
+
+msgid "Lower"
+msgstr "Alt"
+
+#, fuzzy
+msgid "%s%% CI A. Mean Upper"
+msgstr "%s%% CI Ortalaması Üst"
+
+#, fuzzy
+msgid "%s%% CI A. Mean Lower"
+msgstr "%s%% CI Ortalaması Daha Düşük"
+
+msgid "%s%% CI Std. Dev. Upper"
+msgstr "%s%% CI Std. Sapma Üst"
+
+msgid "%s%% CI Std. Dev. Lower"
+msgstr "%s%% CI Std. Sapma Daha Düşük"
+
+msgid "%s%% CI Variance Upper"
+msgstr "%s%% CI Varyansı Üst"
+
+msgid "%s%% CI Variance Lower"
+msgstr "%s%% CI Varyansı Daha Düşük"
+
+msgid "Mode"
+msgstr "Mod"
+
+msgid "Median"
+msgstr "Medyan"
+
+msgid "Mean (arithmetic)"
+msgstr "Ortalama (aritmetik)"
+
+#, fuzzy
+msgid "Std. Error of A. Mean"
+msgstr "Ortalamanın Standart Hatası"
+
+msgid "Mean (geometric)"
+msgstr "Ortalama (geometrik)"
+
+msgid "Mean (harmonic)"
+msgstr "Ortama (harmonik)"
+
+msgid "Coefficient of variation"
+msgstr "Değişim katsayısı"
+
+msgid "MAD"
+msgstr "OMS"
+
+msgid "MAD robust"
+msgstr "OMS güveni"
+
+msgid "IQR"
+msgstr "IQR(Çeyrekler Arası Aralık)"
+
+msgid "Skewness"
+msgstr "Çarpıklık"
+
+msgid "Std. Error of Skewness"
+msgstr "Çarpıklık Standart Hatası"
+
+msgid "Kurtosis"
+msgstr "Basıklık"
+
+msgid "Std. Error of Kurtosis"
+msgstr "Basıklık Standart Hatası"
+
+msgid "Shapiro-Wilk"
+msgstr "Shapiro-Wilk"
+
+msgid "P-value of Shapiro-Wilk"
+msgstr "Shapiro-Wilk P-değeri"
+
+msgid "25th percentile"
+msgstr "25. yüzdelik"
+
+msgid "50th percentile"
+msgstr "50. yüzdelik"
+
+msgid "75th percentile"
+msgstr "75. yüzdelik"
+
+msgid "%gth percentile"
+msgstr "%g. yüzdelik"
+
+msgid "Error in Percentiles, all values should >=0 and <=100"
+msgstr "Yüzdeliklerde Hata, tüm değerler >=0 ve <=100 olmalıdır"
+
+msgid "Sum"
+msgstr "Toplam"
+
+msgid "All values are identical"
+msgstr "Tüm değerler aynı"
+
+msgid ""
+"Infimum (minimum) of an empty set is %1$s, supremum (maximum) of an empty "
+"set is %2$s."
+msgstr ""
+"Boş kümenin en küçük (minimum) değeri %1$s, en büyük (supremum) değeri "
+"%2$s'dir."
+
+msgid ""
+"More than one mode exists. For nominal and ordinal data, the first mode is "
+"reported. For continuous data, the mode with the highest density estimate is "
+"reported but multiple modes may exist. We recommend visualizing the data to "
+"check for multimodality."
+msgstr ""
+"Birden fazla mod mevcuttur. Nominal ve sıralı veriler için ilk mod "
+"raporlanır. Sürekli veriler için en yüksek yoğunluk tahminine sahip mod "
+"raporlanır ancak birden fazla mod mevcut olabilir. Çok modluluğu kontrol "
+"etmek için verileri görselleştirmenizi öneririz."
+
+msgid ""
+"Geometric and harmonic means are defined only for strictly positive "
+"variables, but the data contain some non-positive values."
+msgstr ""
+
+msgid ""
+"For ordinal variables, quantile type 3 was used because the selected type is "
+"not supported."
+msgstr ""
+
+msgid "Total"
+msgstr "Toplam"
+
+msgid "All variables have more than %1$s distinct values"
+msgstr "Tüm değişkenlerin %1$s'den fazla farklı değeri var"
+
+msgid "Frequencies"
+msgstr "Frekanslar"
+
+msgid "Frequencies for %s"
+msgstr "%s için frekanslar"
+
+msgid "Frequency"
+msgstr "Frekans"
+
+msgid "Percent"
+msgstr "Yüzde"
+
+msgid "Valid Percent"
+msgstr "Geçerli Yüzde"
+
+msgid "Cumulative Percent"
+msgstr "Birikimli Yüzde"
+
+msgid "Plotting not possible: %s"
+msgstr "Grafik çizilemiyor: %s"
+
+msgid "Plotting is not possible: No plot type selected!"
+msgstr "Çizim mümkün değil: Grafik türü seçilmedi!"
+
+msgid "Counts"
+msgstr "Sayımlar"
+
+msgid "Density"
+msgstr "Yoğunluk"
+
+msgid "No non-missing values!"
+msgstr "Eksik olmayan değer yok!"
+
+msgid ""
+"Association cannot be computed due to missing values. Try a different 'Use' "
+"setting."
+msgstr ""
+"Eksik değerler nedeniyle ilişkilendirme hesaplanamıyor. Farklı bir "
+"'Kullanım' ayarı deneyin."
+
+msgid ""
+"Some associations cannot be computed due to missing values. Try a different "
+"'Use' setting."
+msgstr ""
+"Eksik değerler nedeniyle bazı ilişkiler hesaplanamıyor. Farklı bir "
+"'Kullanım' ayarı deneyin."
+
+#, fuzzy
+msgid ""
+"Plotting not possible: Variable '%s' has fewer than 2 valid (non-missing) "
+"observations."
+msgstr ""
+"Eksik olmayan gözlem sayısı 2'den az olduğundan bir dal ve yaprak tablosu "
+"oluşturulamadı"
+
+msgid "Stem"
+msgstr "Dal"
+
+msgid "Leaf"
+msgstr "Yaprak"
+
+msgid ""
+"A stem and leaf table could not be made because there are fewer than 2 non-"
+"missing observations"
+msgstr ""
+"Eksik olmayan gözlem sayısı 2'den az olduğundan bir dal ve yaprak tablosu "
+"oluşturulamadı"
+
+msgid "The decimal point is at the |"
+msgstr "Ondalık nokta |"
+
+msgid ""
+"There must be a unique value per combination of levels of horizontal and "
+"vertical axis!"
+msgstr ""
+"Yatay ve dikey eksen seviyelerinin her kombinasyonu için benzersiz bir değer "
+"olmalıdır!"
+
+msgid "All categorical variables must have the same number of levels!"
+msgstr "Tüm kategorik değişkenlerin aynı sayıda seviyeye sahip olması gerekir!"
+
+msgid "Items must have 2 or more levels!"
+msgstr "Öğelerin seviyesi 2 veya daha fazlaolmalıdır!"
+
+msgid ""
+"The variable used for counts must be different from the variable used for "
+"categories."
+msgstr ""
+
+#, fuzzy
+msgid "Percentage (%%)"
+msgstr "Yüzde"
+
+msgid "Levels within variable require at least two or more data points!"
+msgstr ""
+"Değişken içindeki seviyeler en az iki veya daha fazla veri noktası "
+"gerektirir!"
+
+msgid ""
+"Please assign a variable to every RM factor (defined in Repeated Measures "
+"Factors) within Repeated Measures Cells."
+msgstr ""
+"Lütfen, Tekrarlı Ölçümler Hücrelerindeki her TÖ faktörüne (Tekrarlı Ölçümler "
+"Faktörlerinde tanımlanan) bir değişken atayın."
+
+msgid "Plots"
+msgstr "Grafikler"
+
+msgid "Available Plot IDs"
+msgstr "Mevcut Grafik Kimlikleri"
+
+msgid "Plot Grid"
+msgstr "Grafik Izgarası"
+
+msgid "Raincloud Plots"
+msgstr "Yağmur Bulutu Grafikleri"
+
+msgid "Not shown are %s observations due to missing data."
+msgstr "Eksik veriler nedeniyle %s gözlemi gösterilmiyor."
+
+msgid "Interval around mean is custom."
+msgstr "Ortalama civarındaki aralık özeldir."
+
+msgid ""
+"<span style = 'color: darkorange'>Error with custom interval: Specified "
+"number of clouds does not match clouds in plot.</span>"
+msgstr ""
+"<span style = 'color: darkorange'>Özel aralıkta hata: Belirtilen bulut "
+"sayısı, grafikteki bulutlarla uyuşmuyor.</span>"
+
+msgid "Interval around mean represents ± 1 standard error"
+msgstr "Ortalama civarındaki aralık ± 1 standart hatayı temsil eder"
+
+msgid "Interval around mean represents ± 1 standard deviation"
+msgstr "Ortalama civarındaki aralık, ± 1 standart sapmayı temsil eder"
+
+msgid "Interval around mean represents %d%% confidence interval."
+msgstr "Ortalama civarındaki aralık %d%% güven aralığını temsil eder."
+
+msgid "Points are slightly jittered from their true values."
+msgstr "Puanlar gerçek değerlerinden biraz sapmış durumda."
+
+msgid ""
+"<span style = 'color: darkorange'> Warning! Some data is not "
+"shown<br>because it lies outside of the interval set by the custom axis "
+"limits.</span>"
+msgstr ""
+"<span style = 'color: darkorange'> Uyarı! Bazı veriler "
+"gösterilmiyor<br>çünkü özel eksen sınırları tarafından ayarlanan aralığın "
+"dışında yer alıyor.</span>"
+
+msgid ""
+"<span style = 'color: darkorange'> Error with custom orientation: Specified "
+"number of clouds does not match clouds in plot.<br>Reverted to default all "
+"'R'. Point nudge set to 0.</span>"
+msgstr ""
+"<span style = 'color: darkorange'> Özel yönlendirmede hata: Belirtilen bulut "
+"sayısı çizimdeki bulutlarla uyuşmuyor.<br>Varsayılan tüm 'R'ye geri "
+"döndürüldü. Nokta öteleme 0 olarak ayarlandı.</span>"
+
+msgid ""
+"<span style = 'color: darkorange'> Error with custom color: Specified number "
+"of clouds does not match clouds in plot.<br>Ignoring custom color input.</"
+"span>"
+msgstr ""
+"<span style = 'color: darkorange'> Özel renkle ilgili hata: Belirtilen bulut "
+"sayısı çizimdeki bulutlarla uyuşmuyor.<br>Özel renk girişi göz ardı ediliyor."
+"</span>"
+
+msgid "Statistics"
+msgstr "İstatistikler"
+
+msgid "Primary Factor"
+msgstr "Birincil Faktör"
+
+msgid "Secondary Factor"
+msgstr "İkincil Faktör"
+
+msgid "<i>N</i>"
+msgstr "<i>N</i>"
+
+msgid "Lower Whisker"
+msgstr "Alt Bıyık"
+
+msgid "25th Percentile"
+msgstr "25. Yüzdelik"
+
+msgid "75th Percentile"
+msgstr "75. Yüzdelik"
+
+msgid "Upper Whisker"
+msgstr "Üst Bıyık"
+
+msgid "%s%% CI for Mean Difference"
+msgstr "Ortalama Fark için %s%% CI"
+
+msgid "Standard Error"
+msgstr "Standart Hata"
+
+msgid "Standard Deviation"
+msgstr "Standart Sapma"
+
+msgid "<i>N</i><sub>Total</sub> = %s."
+msgstr "<i>N</i><sub>Toplam</sub> = %s."
+
+msgid "This excludes %s observations due to missing data."
+msgstr "Bu, eksik veriler nedeniyle %s gözlemini hariç tutar."
+
+msgid "<br>Interval around mean is custom."
+msgstr "<br>Ortalama etrafındaki aralık özeldir."
+
+msgid "<br>Interval around mean represents %d%% confidence interval."
+msgstr "<br>Ortalama etrafındaki aralık %d%% güven aralığını temsil eder."
+
+msgid ""
+"Warning: Time could represent decimal numbers or year.month dates, giving "
+"conflicting orders or ties. Time was ignored, and the analysis used "
+"spreadsheet row order. Use a numeric (Scale) variable for decimal indices, "
+"or dates in year-month-day order (YYYY-MM-DD). Leave Time empty to use "
+"spreadsheet row order."
+msgstr ""
+
+msgid ""
+"Warning: Time contains missing or non-finite values. Time was ignored, and "
+"the analysis used spreadsheet row order. Select a complete numeric variable "
+"or one containing complete, unambiguous dates, or leave Time empty to use "
+"spreadsheet row order."
+msgstr ""
+
+msgid ""
+"Warning: Time contains inconsistent day/month ordering. Time was ignored, "
+"and the analysis used spreadsheet row order. Use dates in year-month-day "
+"order (YYYY-MM-DD), for example 2020-10-01 for 1 October 2020, or leave Time "
+"empty to use spreadsheet row order."
+msgstr ""
+
+msgid ""
+"Warning: The date format in Time is ambiguous. Time was ignored, and the "
+"analysis used spreadsheet row order. Use dates in year-month-day order (YYYY-"
+"MM-DD), for example 2020-10-01 for 1 October 2020, or leave Time empty to "
+"use spreadsheet row order."
+msgstr ""
+
+msgid ""
+"Warning: The selected Time variable contains values that cannot be "
+"interpreted as numbers or dates. Time was ignored, and the analysis used "
+"spreadsheet row order. Select a numeric variable or one containing "
+"unambiguous dates, or leave Time empty to use spreadsheet row order."
+msgstr ""
+
+msgid "Affected spreadsheet rows (first few): %s."
+msgstr ""
+
+msgid "Warning: Time ignored"
+msgstr ""
+
+msgid "year-month-day (YYYY-MM-DD), for example 2020-01-10 as 10 January 2020"
+msgstr ""
+
+msgid "day-month-year (DD-MM-YYYY), for example 10-01-2020 as 10 January 2020"
+msgstr ""
+
+msgid "month-day-year (MM-DD-YYYY), for example 01-10-2020 as 10 January 2020"
+msgstr ""
+
+msgid "Time was interpreted in %s."
+msgstr ""
+
+msgid "Dates in Time were interpreted using these date orders: %s."
+msgstr ""
+
+msgid "Date interpretation"
+msgstr ""
+
+msgid "Repeated time values"
+msgstr ""
+
+msgid ""
+"Time contains repeated values. Spreadsheet row order is retained within tied "
+"values. Tied observations are analysed as successive steps in that order."
+msgstr ""
+
+msgid "Time ordering"
+msgstr ""
+
+msgid "Observations were sorted by Time for this analysis."
+msgstr ""
+
+msgid "The selected filter contains no observations. Adjust the filter limits."
+msgstr ""
+
+msgid ""
+"Filtering by Time requires a usable numeric or date variable assigned to "
+"Time. Select an appropriate Time variable, choose Row number to filter "
+"spreadsheet rows, or disable filtering."
+msgstr ""
+
+msgid ""
+"The selected Time variable contains dates. Choose Date to filter it, or "
+"assign a numeric variable to Time."
+msgstr ""
+
+msgid ""
+"Assign a date variable to Time, or choose Time index to filter the selected "
+"numeric variable."
+msgstr ""
+
+msgid ""
+"Enter Start in year-month-day order (YYYY-MM-DD), for example 2020-10-01 for "
+"1 October 2020. For a specific time, use YYYY-MM-DD HH:MM:SS."
+msgstr ""
+
+msgid ""
+"Enter End in year-month-day order (YYYY-MM-DD), for example 2020-10-01 for 1 "
+"October 2020. For a specific time, use YYYY-MM-DD HH:MM:SS."
+msgstr ""
+
+msgid "Filter limits must be valid, finite values."
+msgstr ""
+
+msgid ""
+"No observations have Time values between %1$s and %2$s. The selected Time "
+"variable ranges from %3$s to %4$s. Adjust the limits, or choose Row number "
+"to filter spreadsheet rows."
+msgstr ""
+
+msgid ""
+"No observations have dates within the selected range. The selected Time "
+"variable ranges from %1$s to %2$s (UTC). Adjust the date limits, or choose "
+"Row number to filter spreadsheet rows."
+msgstr ""
+
+msgid "Warning: Filtering"
+msgstr ""
+
+msgid ""
+"Warning: The selected spreadsheet rows skip observations within Time order. "
+"The selected observations are analysed as successive steps. Use a Time or "
+"date filter to select a continuous block in Time order."
+msgstr ""
+
+msgid ""
+"The series contains infinite values. Resolve these values before calculating "
+"this output."
+msgstr ""
+
+msgid "The selected series contains no observed values."
+msgstr ""
+
+msgid ""
+"The selected observations contain fewer than two values. Select a range with "
+"more observed values."
+msgstr ""
+
+msgid ""
+"The selected observations contain no variation. This calculation requires "
+"varying observations."
+msgstr ""
+
+msgid ""
+"Missing observations were omitted for this calculation (%1$s of %2$s "
+"observations retained), so the remaining observations are treated as "
+"consecutive time steps and any internal gaps are ignored."
+msgstr ""
+
+msgid ""
+"This calculation uses %1$s of %2$s observation steps: steps %3$s to %4$s in "
+"analysis order. The data and saved values are unchanged."
+msgstr ""
+
+msgid "%2$s has more than %1$s distinct values and is omitted."
+msgid_plural ""
+"The following variables have more than %1$s distinct values and are omitted: "
+"%2$s."
+msgstr[0] "%2$s, %1$s'den fazla farklı değere sahip olduğundan atlanmıştır."
+msgstr[1] ""
+"Aşağıdaki değişkenlerin %1$s'den fazla farklı değeri vardır ve bunlar "
+"atlanmıştır: %2$s."
+
+msgid "The decimal point is %s digit to the right of the |"
+msgid_plural "The decimal point is %s digits to the right of the |"
+msgstr[0] "Ondalık nokta | işaretinin sağındaki %s rakamıdır"
+msgstr[1] "Ondalık nokta | işaretinin sağındaki %s basamaktır"
+
+msgid "The decimal point is %s digit to the left of the |"
+msgid_plural "The decimal point is %s digits to the left of the |"
+msgstr[0] "Ondalık nokta | işaretinin solundaki %s rakamıdır"
+msgstr[1] "Ondalık nokta | işaretinin solundaki %s basamaktır"
+
+#~ msgid "Theoretical Quantiles"
+#~ msgstr "Teorik Kuantiller"
+
+#~ msgid "Sample Quantiles"
+#~ msgstr "Örneklem Kuantilleri"
+
+#~ msgid "Density Plots"
+#~ msgstr "Yoğunluk Grafikleri"
+
+#~ msgid "The mode is computed assuming that variables are discrete."
+#~ msgstr "Mod, değişkenlerin ayrık olduğu varsayılarak hesaplanır."
